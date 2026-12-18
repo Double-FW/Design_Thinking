@@ -2,11 +2,15 @@
 
 **Designing for the reality in which people live.**
 
-Design Thinking will bring together Double FW's design philosophy, multimodal methodology, design practice, experience quality and Synchronistic Design operating model. It starts with people's intentions, needs, preferences and context, and considers emotional, functional and technical design together. It is design-led, not a compliance checklist.
+Design Thinking brings together Double FW's design philosophy, multimodal methodology, design practice, experience quality and Synchronistic Design operating model. It starts with people's intentions, needs, preferences and context, and considers emotional, functional and technical design together. It is design-led, not a compliance checklist.
 
-**Status: editorial direction agreed; knowledge-base development pending (18 December 2026).** This repository does not yet contain approved consolidated design guidance, deployed knowledge services or migrated datasets. The five source repositories continue to own their material until migration is approved.
+**Status: Batch 1 foundations drafted for review (18 December 2026).** Six proposed consolidated guides are available. No consolidated guidance has yet been approved for production use, no knowledge service is deployed and no dataset or live reference has been migrated. The five source repositories continue to own their material until migration is approved.
 
-## Review the foundation
+## Explore the design foundations
+
+Start with the [foundation knowledge and task index](foundations/README.md): Rams's ten multimodal design principles, indifference and design responsibility, human needs and preferences, emotional/functional/technical quality and POURS, barriers and comparable experience, and the ten principles of Synchronistic Design. Each guide retains its review state and [section-level provenance](sources/batch-01-source-map.json).
+
+## Review the repository development
 
 1. [Repository specification](SPECIFICATION.md) — aims, 23 purposes, conceptual and information architecture.
 2. [Content consolidation and gap analysis](planning/Content_Consolidation_and_Gap_Analysis.md) — complete source-file inventory and proposed dispositions.
@@ -14,6 +18,6 @@ Design Thinking will bring together Double FW's design philosophy, multimodal me
 4. [Proposed content register](planning/Proposed_Content_Register.md) — 38 planned knowledge assets and source relationships.
 5. [Source inventory](planning/source_inventory.json) — machine-readable, pinned provenance for 86 source files.
 
-Start with the specification and agreed decisions, then complete the detailed section/claim audit and author the canonical assets. The [reference cutover plan](planning/Reference_Migration_Plan.md) governs future changes to wider Double-FW links. The five original repositories will remain operational pending a separate decision about their longer-term role. The [agent instructions](AGENTS.md) govern the planning stage.
+Use the specification and agreed decisions to review the [Batch 1 foundation record](planning/Batch_01_Foundation_Review.md), then continue the detailed section/claim audit and author the remaining assets. The [reference cutover plan](planning/Reference_Migration_Plan.md) governs future changes to wider Double-FW links. The five original repositories will remain operational pending a separate decision about their longer-term role. The [agent instructions](AGENTS.md) govern draft knowledge development and retrieval.
 
 The foundation is Double FW's interpretive adaptation of Dieter Rams's principles, not a claim of exact reproduction of Rams's wording. Specialist repositories remain independent. The [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) framework will govern future structured knowledge and evidence, subject to pinned adoption and review. Original material is subject to the [MIT licence](LICENSE) and source attribution and rights boundaries.

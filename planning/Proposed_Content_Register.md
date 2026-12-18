@@ -1,12 +1,12 @@
 # Proposed content register
 
-**Version 0.2.0 · 18 December 2026 · Candidate assets informed by agreed decisions; not implemented guidance**
+**Version 0.3.0 · 18 December 2026 · Six draft foundations; 32 proposed assets**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths are proposals, not existing files. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the six foundation drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
-1. Apply the agreed ED-01–ED-19 in the editorial register; establish foundations and multimodal method (DT-01–DT-06, DT-14).
+1. Apply the agreed ED-01–ED-19; develop DT-01–DT-05 and DT-14 (Batch 1 foundation drafts), then the multimodal method (DT-06).
 2. Establish design practice, research, quality and outcome knowledge (DT-07–DT-10, DT-20–DT-22).
 3. Develop discipline and application assets (DT-11–DT-13, DT-15–DT-19, DT-31–DT-33).
 4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
@@ -16,9 +16,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-01
 
-**Foundational philosophy** — foundation · Proposed
+**Foundational philosophy** — foundation · Draft for review
 
-- **Path:** `foundations/good-design/rams-multimodal-principles.md`
+- **Path:** [`foundations/good-design/rams-multimodal-principles.md`](../foundations/good-design/rams-multimodal-principles.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Ten interpreted design principles and their design judgement questions, including multimodal brand expression.
 - **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md)
 - **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04)
@@ -27,9 +28,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-02
 
-**Transferred effort and design ethics** — foundation · Proposed
+**Transferred effort and design ethics** — foundation · Draft for review
 
-- **Path:** `foundations/good-design/indifference-and-design-responsibility.md`
+- **Path:** [`foundations/good-design/indifference-and-design-responsibility.md`](../foundations/good-design/indifference-and-design-responsibility.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Examine burdens created by design choices, lost agency and environmental/human waste.
 - **Sources:** [SRC-PD02](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md)
 - **Related assets:** [DT-01](#dt-01), [DT-15](#dt-15)
@@ -38,9 +40,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-03
 
-**Human reality** — foundation · Proposed
+**Human reality** — foundation · Draft for review
 
-- **Path:** `foundations/human-reality/needs-preferences-and-context.md`
+- **Path:** [`foundations/human-reality/needs-preferences-and-context.md`](../foundations/human-reality/needs-preferences-and-context.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Needs versus preferences, variability, first-person analytical lenses, resources, language, legacy contexts and demographic evidence gaps.
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED03](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** None required for initial reading.
@@ -49,9 +52,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-04
 
-**Experience quality** — foundation · Proposed
+**Experience quality** — foundation · Draft for review
 
-- **Path:** `foundations/experience-quality/three-dimensions-and-pours.md`
+- **Path:** [`foundations/experience-quality/three-dimensions-and-pours.md`](../foundations/experience-quality/three-dimensions-and-pours.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Emotional, functional and technical considerations throughout design; link current POURS and retain independent evidence.
 - **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md), [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-ED18](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
 - **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03)
@@ -60,9 +64,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-05
 
-**Barriers and comparison** — foundation · Proposed
+**Barriers and comparison** — foundation · Draft for review
 
-- **Path:** `foundations/human-reality/barriers-opportunities-and-comparable-experience.md`
+- **Path:** [`foundations/human-reality/barriers-opportunities-and-comparable-experience.md`](../foundations/human-reality/barriers-opportunities-and-comparable-experience.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Separate necessary demands and incidental barriers; compare purpose and contexts, avoid diagnosis inference, preserve variation.
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED03](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md)
 - **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04)
@@ -159,9 +164,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-14
 
-**Synchronistic Design principles** — foundation · Proposed
+**Synchronistic Design principles** — foundation · Draft for review
 
-- **Path:** `foundations/synchronistic-design/aligning-promise-intention-and-experience.md`
+- **Path:** [`foundations/synchronistic-design/aligning-promise-intention-and-experience.md`](../foundations/synchronistic-design/aligning-promise-intention-and-experience.md)
+- **Batch 1 provenance:** [Section-level source map](../sources/batch-01-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** One canonical ten-theme guide; promise, intention, state, timing, anticipation, recoverability, comparability, organisational seams and evidence.
 - **Sources:** [SRC-KB04](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-SO02](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md)
 - **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04), [DT-05](#dt-05)
