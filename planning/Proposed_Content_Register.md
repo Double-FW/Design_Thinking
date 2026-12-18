@@ -1,0 +1,441 @@
+# Proposed content register
+
+**Draft 0.1.0 · 18 December 2026 · Candidate assets, not implemented guidance**
+
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths are proposals, not existing files. The register can evolve when the owner approves the editorial decisions and migration plan. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+
+## Build order
+
+1. Read and approve ED-01–ED-19 in the editorial register; establish foundations and multimodal method (DT-01–DT-06, DT-14).
+2. Establish design practice, research, quality and outcome knowledge (DT-07–DT-10, DT-20–DT-22).
+3. Develop discipline and application assets (DT-11–DT-13, DT-15–DT-19, DT-31–DT-33).
+4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
+5. Prepare the approved knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
+
+## Assets
+
+### DT-01
+
+**Foundational philosophy** — foundation · Proposed
+
+- **Path:** `foundations/good-design/rams-multimodal-principles.md`
+- **Purpose:** Ten interpreted design principles and their design judgement questions, including multimodal brand expression.
+- **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md)
+- **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-02
+
+**Transferred effort and design ethics** — foundation · Proposed
+
+- **Path:** `foundations/good-design/indifference-and-design-responsibility.md`
+- **Purpose:** Examine burdens created by design choices, lost agency and environmental/human waste.
+- **Sources:** [SRC-PD02](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md)
+- **Related assets:** [DT-01](#dt-01), [DT-15](#dt-15)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-03
+
+**Human reality** — foundation · Proposed
+
+- **Path:** `foundations/human-reality/needs-preferences-and-context.md`
+- **Purpose:** Needs versus preferences, variability, first-person analytical lenses, resources, language, legacy contexts and demographic evidence gaps.
+- **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED03](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** None required for initial reading.
+- **Specialist dependencies:** Accessibility_Demographics (existing linked dependency; verify before adopting)
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-04
+
+**Experience quality** — foundation · Proposed
+
+- **Path:** `foundations/experience-quality/three-dimensions-and-pours.md`
+- **Purpose:** Emotional, functional and technical considerations throughout design; link current POURS and retain independent evidence.
+- **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md), [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-ED18](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
+- **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03)
+- **Specialist dependencies:** POUR-for-Branding-Systems-and-CX; Accessible_Branding_Systems
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-05
+
+**Barriers and comparison** — foundation · Proposed
+
+- **Path:** `foundations/human-reality/barriers-opportunities-and-comparable-experience.md`
+- **Purpose:** Separate necessary demands and incidental barriers; compare purpose and contexts, avoid diagnosis inference, preserve variation.
+- **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED03](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md)
+- **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-06
+
+**Multimodal design method** — method · Proposed
+
+- **Path:** `methodology/multimodal-design/meaning-input-output-and-continuity.md`
+- **Purpose:** Meaning, capability, inputs/outputs, state, timing, handovers, modality transitions, control, recovery and overload.
+- **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03), [DT-04](#dt-04)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-07
+
+**General design practice** — method · Proposed
+
+- **Path:** `methodology/design-practice/from-intent-to-design.md`
+- **Purpose:** Frame meaningful capability and experience, explore options, prototype, evaluate and iterate across roles.
+- **Sources:** [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED13](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Thinking.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md)
+- **Related assets:** [DT-01](#dt-01), [DT-02](#dt-02), [DT-03](#dt-03), [DT-06](#dt-06)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-08
+
+**Research and co-design** — method · Proposed
+
+- **Path:** `methodology/research-and-co-design/research-planning-and-participation.md`
+- **Purpose:** Recruit by need/context, plan accessible participation, neutral questions, observation and co-design influence, separate synthetic scenarios from research.
+- **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED04](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Codesign.md)
+- **Related assets:** [DT-03](#dt-03), [DT-05](#dt-05)
+- **Specialist dependencies:** Cognitive-UX-Design
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-09
+
+**Comparative design evaluation** — method · Proposed
+
+- **Path:** `methodology/comparative-evaluation/comparing-design-approaches.md`
+- **Purpose:** Compare realistic task variants, modes and change; define evidence, thresholds, trade-offs and retest before claiming equivalence.
+- **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** [DT-05](#dt-05), [DT-06](#dt-06), [DT-08](#dt-08), [DT-20](#dt-20), [DT-21](#dt-21)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-10
+
+**Brand and communication design** — discipline · Proposed
+
+- **Path:** `design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md`
+- **Purpose:** Connect signal, behaviour, meaning, recognition, visual/verbal/sensory expression, reading, and brand promises to outcomes.
+- **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md), [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED01](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md), [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED18](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
+- **Related assets:** [DT-01](#dt-01), [DT-04](#dt-04), [DT-06](#dt-06)
+- **Specialist dependencies:** Accessible_Branding_Systems; POUR-for-Branding-Systems-and-CX; Accessible-Typography-for-UX-and-Brand-Systems
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-11
+
+**Content, semantics and reading** — discipline · Proposed
+
+- **Path:** `design-disciplines/content-and-information/meaning-structure-and-reading.md`
+- **Purpose:** Information hierarchy, language, naming, text alternatives, semantic structure, visual/nonvisual reading; route specialist type choices.
+- **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-ED01](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED17](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM04](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md)
+- **Related assets:** [DT-03](#dt-03), [DT-06](#dt-06), [DT-07](#dt-07)
+- **Specialist dependencies:** Accessible-Typography-for-UX-and-Brand-Systems; Cognitive-UX-Design; Accessible_Branding_Systems
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-12
+
+**Interaction and usability** — discipline · Proposed
+
+- **Path:** `design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md`
+- **Purpose:** Affordances, signifiers, conventions, controls, feedback, focus, choices, forms, state, correction, recovery, learning and cognitive effort.
+- **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED05](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Cognitive%20Design%20Principles.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM04](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md)
+- **Related assets:** [DT-03](#dt-03), [DT-05](#dt-05), [DT-06](#dt-06), [DT-11](#dt-11)
+- **Specialist dependencies:** Cognitive-UX-Design
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-13
+
+**Product and service architecture** — discipline · Proposed
+
+- **Path:** `design-disciplines/product-and-service/capability-and-whole-experience.md`
+- **Purpose:** Capabilities, journeys, wider system, interruption, low resources and environment; preserve useful complexity and intended experience.
+- **Sources:** [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md)
+- **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03), [DT-04](#dt-04), [DT-06](#dt-06)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-14
+
+**Synchronistic Design principles** — foundation · Proposed
+
+- **Path:** `foundations/synchronistic-design/aligning-promise-intention-and-experience.md`
+- **Purpose:** One canonical ten-theme guide; promise, intention, state, timing, anticipation, recoverability, comparability, organisational seams and evidence.
+- **Sources:** [SRC-KB04](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-SO02](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md)
+- **Related assets:** [DT-03](#dt-03), [DT-04](#dt-04), [DT-05](#dt-05)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-15
+
+**Ethical interaction** — discipline · Proposed
+
+- **Path:** `design-disciplines/ethical-interaction/choice-integrity-and-agency.md`
+- **Purpose:** Honest choice, no deceptive pressures or misleading defaults, consent, effort symmetry, ability to refuse, change and leave.
+- **Sources:** [SRC-PD02](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md)
+- **Related assets:** [DT-02](#dt-02), [DT-05](#dt-05), [DT-12](#dt-12)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-16
+
+**Web and mobile** — application · Proposed
+
+- **Path:** `applications/web-and-mobile/experience-application.md`
+- **Purpose:** Contextualise standard elements, semantic structure, responsive presentation, media, platform input and outcome validation.
+- **Sources:** [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** [DT-06](#dt-06), [DT-11](#dt-11), [DT-12](#dt-12)
+- **Specialist dependencies:** Specialist technical guidance as verified
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-17
+
+**Customer and commercial journeys** — application · Proposed
+
+- **Path:** `applications/customer-and-commercial-experience/whole-relationship.md`
+- **Purpose:** Map awareness, choice, purchase, use, fulfilment, support, renewal and leaving; apply promise and honest choice.
+- **Sources:** [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md)
+- **Related assets:** [DT-10](#dt-10), [DT-13](#dt-13), [DT-14](#dt-14), [DT-15](#dt-15)
+- **Specialist dependencies:** Accessible_Branding_Systems; POUR-for-Branding-Systems-and-CX; existing linked customer lifecycle and Fair Trade UX sources
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-18
+
+**Media and connected products** — application · Proposed
+
+- **Path:** `applications/media-and-connected-products/experience-application.md`
+- **Purpose:** Access-service discovery, playback and controls, hardware/connected interfaces, social/shared/private contexts.
+- **Sources:** [SRC-ED02](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Interactive_Media_Control.md), [SRC-ED06](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Connected_TV.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** [DT-06](#dt-06), [DT-12](#dt-12), [DT-13](#dt-13)
+- **Specialist dependencies:** Inclusive-Media-Interfaces
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-19
+
+**XR and spatial experiences** — application · Proposed
+
+- **Path:** `applications/immersive-and-spatial-experiences/experience-application.md`
+- **Purpose:** Spatial meaning, comfort and control, combined devices/senses, orientation, tracking and recovery; route specialised safety/evidence.
+- **Sources:** [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
+- **Related assets:** [DT-06](#dt-06), [DT-12](#dt-12), [DT-13](#dt-13)
+- **Specialist dependencies:** VR_XR_and_AR_Accessibility
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-20
+
+**IDSO outcome framework** — outcome · Proposed
+
+- **Path:** `outcomes-and-evidence/outcome-framework/service-outcomes.md`
+- **Purpose:** Migrate IDSO-01–20 verbatim/faithfully with IDs, relevant context, status, measures and stop conditions, distinguish outcome from compliance.
+- **Sources:** [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md)
+- **Related assets:** [DT-04](#dt-04), [DT-05](#dt-05)
+- **Specialist dependencies:** Terminology-and-Principles; POUR-for-Branding-Systems-and-CX
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-21
+
+**Measurement** — evidence · Proposed
+
+- **Path:** `outcomes-and-evidence/measurement/meaningful-measurement.md`
+- **Purpose:** Technical, behavioural, experiential and equity evidence; sampling and privacy, thresholds, effort, commercial hypotheses, user needs.
+- **Sources:** [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)
+- **Related assets:** [DT-04](#dt-04), [DT-05](#dt-05), [DT-08](#dt-08), [DT-20](#dt-20)
+- **Specialist dependencies:** POUR-for-Branding-Systems-and-CX
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-22
+
+**Evidence and claims** — evidence · Proposed
+
+- **Path:** `outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md`
+- **Purpose:** Distinguish evidence, finding, interpretation, recommendation, decision and outcome. Keep contradiction, limitations, unknowns and legal boundary explicit.
+- **Sources:** [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md), [SRC-ED08](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md), [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)
+- **Related assets:** [DT-20](#dt-20), [DT-21](#dt-21)
+- **Specialist dependencies:** Terminology-and-Principles; QA and EAA sources already linked in parents (verify before use)
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-23
+
+**Operating cycle** — operating model · Proposed
+
+- **Path:** `operating-model/alignment-and-routing/synchronistic-operating-cycle.md`
+- **Purpose:** Orient, frame, route, evaluate, decide, learn; independent QA and governance roles; integration with existing systems, not authority override.
+- **Sources:** [SRC-KB04](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED15](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Integrated_Accessibility_and_Inclusion_%20Organisational%20Implementation%20Guidance.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md), [SRC-SO02](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md)
+- **Related assets:** [DT-14](#dt-14), [DT-20](#dt-20), [DT-22](#dt-22)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-24
+
+**Governance and decision rights** — operating model · Proposed
+
+- **Path:** `operating-model/roles-and-decision-rights/authority-and-responsibilities.md`
+- **Purpose:** Constitutional hierarchy, applicability, owners, decision rights, escalation, risks, exceptions and source obligations.
+- **Sources:** [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED08](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md), [SRC-ED09](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Leadership.md), [SRC-ED10](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Management.md), [SRC-ED12](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Strategy.md), [SRC-ED15](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Integrated_Accessibility_and_Inclusion_%20Organisational%20Implementation%20Guidance.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
+- **Related assets:** [DT-22](#dt-22), [DT-23](#dt-23)
+- **Specialist dependencies:** Terminology-and-Principles; linked programme/policy/QA repositories
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-25
+
+**Organisation adapters** — operating model · Proposed
+
+- **Path:** `operating-model/organisational-adapters/design-governance-and-capability.md`
+- **Purpose:** Values, brand, policy, delivery, technology and measurement adapters; design teams, capability, handoffs and strategy.
+- **Sources:** [SRC-ED09](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Leadership.md), [SRC-ED10](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Management.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED12](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Strategy.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
+- **Related assets:** [DT-23](#dt-23), [DT-24](#dt-24)
+- **Specialist dependencies:** Accessible_Branding_Systems; linked programme/policy sources
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-26
+
+**Maturity and development** — operating model · Proposed
+
+- **Path:** `operating-model/maturity-and-development/multimodal-maturity.md`
+- **Purpose:** Five reflection levels and seven dimensions, coaching and improvement actions; no composite validated score.
+- **Sources:** [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM01](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_Design_Maturity_Model.md)
+- **Related assets:** [DT-06](#dt-06), [DT-25](#dt-25)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-27
+
+**Execution playbook** — playbook · Proposed
+
+- **Path:** `playbooks/design-execution/design-brief-and-review.md`
+- **Purpose:** Task-specific prompt routing, requirements/specification, alternatives, source limits, meaningful design critique, implementation and acceptance/evaluation.
+- **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM02](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md)
+- **Related assets:** [DT-07](#dt-07), [DT-08](#dt-08), [DT-09](#dt-09), [DT-11](#dt-11), [DT-12](#dt-12), [DT-15](#dt-15), [DT-22](#dt-22)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-28
+
+**Process design playbook** — playbook · Proposed
+
+- **Path:** `playbooks/process-design/process-and-journey.md`
+- **Purpose:** Produce journey, dependency, handoff, owner and review contracts using synchronistic operating cycle.
+- **Sources:** [SRC-MM02](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
+- **Related assets:** [DT-14](#dt-14), [DT-23](#dt-23), [DT-24](#dt-24), [DT-25](#dt-25)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-29
+
+**Reusable record templates** — template · Proposed
+
+- **Path:** `templates/design-and-evidence-records.md`
+- **Purpose:** Project brief, meaning map, criteria, research evidence, recommendation, decision and retest; align object types to constitution.
+- **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
+- **Related assets:** [DT-06](#dt-06), [DT-08](#dt-08), [DT-09](#dt-09), [DT-20](#dt-20), [DT-22](#dt-22), [DT-24](#dt-24)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-30
+
+**Illustrative design applications** — example · Proposed
+
+- **Path:** `examples/paired-perspective-and-design-exercises.md`
+- **Purpose:** Preserve analytical first-person lenses and exercises as hypotheses/teaching, not participant data or outcome evidence.
+- **Sources:** [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md)
+- **Related assets:** [DT-03](#dt-03), [DT-07](#dt-07), [DT-08](#dt-08), [DT-09](#dt-09)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-31
+
+**Games and play** — application · Proposed
+
+- **Path:** `applications/games-and-play/experience-application.md`
+- **Purpose:** Meaningful challenge versus incidental barriers, player choices, enjoyment and participation; settings, social play and purchases.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-01](#dt-01), [DT-04](#dt-04), [DT-06](#dt-06), [DT-13](#dt-13), [DT-15](#dt-15)
+- **Specialist dependencies:** Inclusive-Games-Design
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-32
+
+**Human-agent design** — application · Proposed
+
+- **Path:** `applications/people-and-agents/experience-application.md`
+- **Purpose:** Optional support and delegation, legibility, governability, interpretability, robustness, satisfactory outcomes; direct routes and privacy.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-04](#dt-04), [DT-06](#dt-06), [DT-14](#dt-14), [DT-22](#dt-22), [DT-24](#dt-24)
+- **Specialist dependencies:** LGIR-S-Agentic-Experience-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-33
+
+**Learning and feedback** — evidence · Proposed
+
+- **Path:** `outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md`
+- **Purpose:** Complaints, recovery, support, negative evidence, actual changes and review triggers across a service.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-20](#dt-20), [DT-21](#dt-21), [DT-22](#dt-22), [DT-23](#dt-23)
+- **Specialist dependencies:** POUR-for-Branding-Systems-and-CX; Accessible_Branding_Systems
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-34
+
+**Governance playbook** — playbook · Proposed
+
+- **Path:** `playbooks/governance/design-governance.md`
+- **Purpose:** Develop policy/strategy proposals and evidence controls, decision records, exception review and capability improvement with human authority.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-23](#dt-23), [DT-24](#dt-24), [DT-25](#dt-25), [DT-26](#dt-26), [DT-29](#dt-29)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-35
+
+**Knowledge routing registry** — infrastructure · Proposed
+
+- **Path:** `knowledge/registry/task-routing.json`
+- **Purpose:** Versioned task/discipline/context routes; source and section identity with review status; no free-standing duplicate guidance.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03), [DT-06](#dt-06), [DT-20](#dt-20), [DT-23](#dt-23), [DT-24](#dt-24)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-36
+
+**Local record contract and validation** — infrastructure · Proposed
+
+- **Path:** `knowledge/schemas/README.md`
+- **Purpose:** Pin constitutional framework, select schemas, specify local source/guide metadata and scoped extensions, no new rival ontology.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-22](#dt-22), [DT-24](#dt-24), [DT-35](#dt-35)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-37
+
+**Retrieval, publishing and validation design** — infrastructure · Proposed
+
+- **Path:** `tooling/README.md`
+- **Purpose:** Propose deterministic indexes, section chunks, exact MCP resources, archive exclusion, evidence limits and public-source export allowlist. No deployed server.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-35](#dt-35), [DT-36](#dt-36)
+- **Specialist dependencies:** Terminology-and-Principles
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+### DT-38
+
+**Historical source archive** — infrastructure · Proposed
+
+- **Path:** `historical-reference/README.md`
+- **Purpose:** Preserve 26 substantive standalone source articles in one folder with source commit/path/blob, original attribution and supersession metadata; separate pointer inventory from live retrieval.
+- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Related assets:** [DT-35](#dt-35)
+- **Specialist dependencies:** No additional specialist owner identified at this stage.
+- **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
+
+## Root and knowledge-system assets
+
+The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern only planning. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
+
+## Coverage and status
+
+Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31 through DT-38 have no direct mapped substantive source document and represent specialist application, derived learning/governance, or infrastructure proposals. Their support must be verified through named source routes before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
