@@ -37,7 +37,7 @@ The principles apply across brand expression, information and content, interacti
 5. Explore aesthetic character, innovation and restraint as means to support the intended experience rather than ends in themselves.
 6. Compare alternatives in context; state assumptions, research questions, evidence and what remains uncertain. Revisit the decision after delivery and change.
 
-This is a useful order of attention, not a mandatory linear lifecycle. The methodology batch will develop the detailed design and research process.
+This is a useful order of attention, not a mandatory linear lifecycle. The proposed [multimodal method](../../methodology/multimodal-design/meaning-input-output-and-continuity.md), [design practice](../../methodology/design-practice/from-intent-to-design.md) and [research and co-design](../../methodology/research-and-co-design/research-planning-and-participation.md) develop the detailed design and research process.
 
 ## 1. Innovation should create meaningful capability
 
