@@ -1,7 +1,7 @@
 ---
 title: Design Thinking — Repository Specification
-version: 0.1.0
-status: draft_for_owner_review
+version: 0.2.0
+status: editorial_direction_agreed_implementation_pending
 date: 2026-12-18
 language: en-GB
 repository: Double-FW/Design_Thinking
@@ -12,11 +12,11 @@ proposed_authority: guidance
 
 ## Repository specification
 
-**Draft 0.1.0 — 18 December 2026**
+**Version 0.2.0 — 18 December 2026 · Editorial direction agreed; implementation pending**
 
 Repository: `Double-FW/Design_Thinking`.
 
-This specification defines the purpose, scope, conceptual architecture, information architecture, knowledge management and adoption requirements of a new design knowledge base. It is a proposal for review, not an instruction to merge, publish or retire existing repositories. The target repository was created by the owner and this is a planning draft. No source GitHub repositories have been changed.
+This specification defines the purpose, scope, conceptual architecture, information architecture, knowledge management and adoption requirements of a new design knowledge base. Its editorial direction was agreed in 19 numbered decisions by the owner; the design knowledge base, infrastructure and publication remain to be implemented and reviewed. The target repository exists. No source GitHub repositories have been changed. See [agreed editorial decisions](planning/Editorial_Decisions_and_Resolutions.md).
 
 ## 1. Proposition and positioning
 
@@ -28,7 +28,7 @@ Good design is not defined solely by regulatory compliance, technical correctnes
 
 The foundation is Double FW's interpretation of Dieter Rams's ten principles for digital, multimodal design and the accompanying critique of indifference. Multimodality is the methodology through which the principles are put into practice. Synchronistic Design connects the resulting design decisions across the organisation and across the journey.
 
-The repository is digital-first, but the principles are relevant to physical, connected, hybrid, immersive and agent-mediated experiences. Detailed coverage beyond the source material must be developed, not assumed. For physical controls and XR ergonomics, use the specialist sources identified below; the merged material does not yet constitute a complete industrial design discipline.
+The philosophy is product-, service- and technology-agnostic; the initial practical knowledge base is digital-first, with principles relevant to physical, connected, hybrid, immersive and agent-mediated experiences. Detailed coverage beyond the source material must be developed, not assumed. For physical controls and XR ergonomics, use the specialist sources identified below; the merged material does not yet constitute a complete industrial design discipline.
 
 The title and main navigation should use the language of design, experience, needs, choice, quality and outcomes. Do not remove accurate references to disability, disabled people, accessibility, assistive technology, inclusion, standards or rights where they are necessary to understanding, research, technical specification, legal responsibility or evidence. Removing those subjects would contradict the purpose of designing for the widest possible audience.
 
@@ -122,7 +122,7 @@ Start with meaning and intention before choosing interface form or technology.
 - Let people select and change suitable methods, retain progress and preferences, understand state and recover. Do not force adaptation or assume a single mode from a diagnosis.
 - Evaluate complete tasks and contexts, including combined needs, interruptions, transitions, low resources and errors.
 
-Visual-first and audio-first/nonvisual-first perspectives are analytical viewpoints, not user types. Use the authored first-person accounts to identify research questions; never represent them as participant evidence or as the preferences of a population.
+Visual-first and audio-first/nonvisual-first perspectives are analytical viewpoints, not user types. Use the authored first-person accounts to identify research questions; never present them as participant evidence or as the preferences of a population. Distinguish hypothetical personas, research-informed personas and data-driven collective personas (see section 4.6).
 
 ### 4.3 Three dimensions of design quality
 
@@ -134,14 +134,14 @@ These are co-equal concerns to be considered throughout a design, not three cons
 | Functional | Can people perceive, understand, choose, act, achieve the intended purpose and recover, with reasonable effort and autonomy? | Task observations, errors, time, comprehension, interaction comparison, recovery and support evidence |
 | Technical | Does the actual implementation deliver and sustain these capabilities across relevant technologies, settings, languages, environments and states? | Declared technical inspection, interoperability, performance, resilience, manual and applicable standards tests |
 
-A failure in one dimension is not cancelled by strengths in another. Emotional quality is not merely decorative polish. Technical support is not the entirety of functional performance. Emotional reports cannot demonstrate security, comprehension, task success or compliance.
+A failure in one dimension is not cancelled by strengths in another. People's needs, preferences, expectations and experiences inform decisions, but satisfaction must not be the sole measure of quality. Explore meaningful capabilities and experiences beyond existing expectations. Emotional quality is not merely decorative polish. Technical support is not the entirety of functional performance. Emotional reports cannot demonstrate security, comprehension, task success or compliance.
 
 Designers should explore alternatives that improve multiple dimensions together. Where legitimate competing needs remain, protect binding requirements and essential capabilities, then compare options with affected people and accountable owners. Document differences, rationale, compensating work and evidence gaps; do not use an aggregate score to hide a failure.
 
 ### 4.4 Quality and outcome lenses
 
 - **POUR+S (POURS):** use the linked current framework for functional access and wider experience. WCAG has four POUR principles; Satisfactory is a proposed Double FW experience principle, not WCAG. Feeling Seen, Capable, Confident, Safe and Valued are associated emotional research lenses, not guaranteed feelings or conformance indicators. Preserve the owning source's five emotional passages and qualifications rather than reauthoring them.
-- **IDSO-01–20:** retain the canonical outcome identifiers and their definitions, evidence considerations and misuse warnings. These outcomes cover functional access (01–08), task and service quality (09–15), and experience and relationships (16–20). Select outcomes with rationale; don't transform this Layer 2 resource into a legal checklist.
+- **IDSO-01–20:** retain the canonical outcome identifiers and their definitions, evidence considerations and misuse warnings. These outcomes cover functional access (01–08), task and service quality (09–15), and experience and relationships (16–20). Select outcomes with rationale; extend the framework through explicitly related and scoped outcomes where intended value requires it (such as creative freedom, enjoyment, meaningful challenge or agentic agency) without changing IDSO identifiers, definitions or their status. Do not transform this Layer 2 resource into a legal checklist.
 - **Comparable Experience:** define same or equivalent purpose, measures, contexts, people/conditions and thresholds before evaluating. Compare completion, understanding, control, choice, independence (including chosen support), effort, privacy, dignity and relevant enjoyment. Use “equivalent” only for a scoped and evidenced judgement; comparable is the act of meaningfully comparing, not automatic equivalence.
 - **LGIR+S:** apply the linked draft to contexts where agents participate. Keep agentic Robust distinct from WCAG Robust. Satisfactory is overarching in LGIR+S. No forced delegation, unsupported claims about an agent's capability, or silent consequential action.
 
@@ -152,6 +152,16 @@ A well-designed journey keeps organisational promises, product capability, inter
 Preserve the ten Synchronistic Design themes: promise and experience; human intention; timing; orientation; equivalent experience; communicating change; anticipation without loss of control; recovery; organisational seams; and measuring alignment failures.
 
 Apply its flexible operating cycle: **Orient → Frame → Route → Evaluate → Decide → Learn**. Revisit earlier steps when context or evidence changes. The operating model connects the design capability with testing and organisation governance; it is an orchestration layer, not a replacement authority for them. Its assessment spine of scope/applicability, outcomes, and evidence/conformity/monitoring remains distinct from the design methodology and from the three design-quality dimensions.
+
+### 4.6 Evidence-informed perspectives and collective personas
+
+Use three distinct persona types: hypothetical (planning and test hypotheses), research-informed (grounded in observed or reported experiences), and data-driven collective (a bounded expression of existing customer opinions, needs, preferences and experience findings supported by appropriately sampled and analysed quantitative and qualitative evidence).
+
+Segment by relevant functional performance criteria in EAA Annex I, Section VII, and other justified customer characteristics, rather than assume a diagnosis or one preference for a group. Functional criteria are useful contexts for analysis, not demographic rates or a legal conformity result. For each segment, measure relevant aspects of experience — navigation, successful task completion, task time, content consumption or engagement, expected UX behaviours, support for preferences, confidence, independence, control and satisfaction. Record method, context, measures, sample sizes, coverage, selection, overlap and underrepresented groups, statistical uncertainty and negative evidence. Statistical significance does not itself establish representativeness or meaningful differences; avoid unsupported aggregation and protect participant privacy. Use only suitable, lawfully obtained and permissioned data. An aggregate persona's claims must be traceable to its actual evidence. A simulation conditioned on such a persona is a hypothesis or scenario, not new participant feedback or measured satisfaction. Do not present generated quotations as verbatim customer research.
+
+### 4.7 Brand resonance and the relationship
+
+Treat emotional resonance as an intended design outcome throughout a customer relationship. Derive the meanings from the organisation's actual brand values — for example trust, value, quality, belonging, confidence, respect, relevance or enjoyment — instead of requiring every brand or person to express the same feelings. Design signals, behaviours and customer touchpoints to express those values and investigate actual interpretation through quantitative and qualitative evidence. Compare relevant findings by functional needs and other justified contexts, with the same coverage and privacy conditions as section 4.6. Keep differences, negative experiences and missing evidence visible; satisfaction or a positive average is not proof of brand value delivery or absence of a barrier. Connect the current POURS and Branding Systems specialist guidance to the Synchronistic Design operating model.
 
 ## 5. Scope and boundaries
 
@@ -167,7 +177,7 @@ The Double FW repositories are the source of design guidance; this specification
 
 ## 6. High-level information architecture
 
-Organise current guidance by concept and design task, not by the names of the five source repositories. Treat the historical collection as a source archive and the machine layer as a structured view of the same current knowledge. The human-readable navigation and agent routing must point to the same owning records.
+Organise current guidance by concept and design task, not by the names of the five source repositories. Treat the standalone historical-reference collection as reusable minimally aligned articles, separate from current canonical knowledge and the machine layer as a structured view of the same current knowledge. The human-readable navigation and agent routing must point to the same owning records.
 
 Proposed paths below are illustrative until approved. Each main folder has a README/index with scope, owning topics, inputs/outputs and routes. Avoid creating thousands of tiny files without a genuine retrieval need.
 
@@ -230,7 +240,7 @@ Design_Thinking/
 │   ├── consolidation-map.*          # Legacy path -> owning record, disposition and reason
 │   ├── specialist-routing.*
 │   └── conflict-register.*
-├── historical-reference/             # Unchanged standalone guides/articles from the five repos
+├── historical-reference/             # Minimally aligned standalone guides/articles from the five repos
 │   ├── README.md
 │   ├── manifest.*
 │   └── [source-repository]/[original-relative-path]
@@ -244,7 +254,7 @@ The folder boundaries are intentional:
 - **Outcomes and evidence** own evaluation definitions and practices, separate from the historical articles explaining why.
 - **Operating model** owns coordination, decision and review rights; **playbooks** translate it into task workflows.
 - **Knowledge** contains versioned structured objects, indexes and relationships, not a parallel essay library. A published object and its rendered view have one authoring owner.
-- **Historical reference** contains original standalone articles and guides organised by source, with attribution, source revision and supersession status. Do not place multiple duplicate current versions in the active guidance. Source notices and any superseded stubs can be retained as migration metadata rather than treated as design guidance.
+- **Historical reference** contains the 26 standalone articles and guides organised by source, with attribution, pinned original source revision, applicable scope and edit provenance. Keep the original argument, ideas, style and authorship: make only the minimum edits needed to remove contradictions with agreed decisions, align terminology and correct outdated framework/guidance references. Record changes against the original version; do not silently rewrite. The revised standalone collection remains usable for future publication/adaptation, but is excluded from default canonical retrieval. Source notices and superseded stubs are migration metadata, not active guidance.
 - **Sources** records dependencies and conflicts; **tooling** validates and serves approved content. Keep live research, commercial project data, personal preferences and private decision records outside the public knowledge repository.
 
 ## 7. Source-to-architecture consolidation plan
@@ -253,9 +263,9 @@ The five repositories were inspected at their current main-tree snapshots (secti
 
 | Repository | Contribution to the new repository | Proposed treatment |
 |---|---|---|
-| [Inclusive Product Design Principles](https://github.com/Double-FW/Inclusive-Product-Design-Principles) | Rams multimodal principles; indifference; visual/nonvisual perspectives; brand experience; affordance/signifier/convention, practical research and co-design | Foundational philosophy, human reality and UX methods. Archive the seven substantive standalone articles; derive current knowledge in foundations/methodology/disciplines. Preserve perspective limitations. |
+| [Inclusive Product Design Principles](https://github.com/Double-FW/Inclusive-Product-Design-Principles) | Rams multimodal principles; indifference; visual/nonvisual perspectives; brand experience; affordance/signifier/convention, practical research and co-design | Foundational philosophy, human reality and UX methods. Retain the seven substantive standalone articles under ED-11; derive current knowledge in foundations/methodology/disciplines. Preserve perspective limitations. |
 | [Accessibility and Inclusive Design Knowledge Base](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base) | Socioeconomic and cultural contexts; mobile-first; four-layer measurement; synchronicity; connected but distinct UX/accessibility; dark patterns and interaction exclusion | Extract people/context, mobile, evidence, ethical and service design knowledge. Consolidate the duplicate Synchronistic principles. Retain authored context and source limitations; migrate source routing and structured agent rules, not separate AGENTS hierarchies. |
-| [Inclusive and Effective Design](https://github.com/Double-FW/Inclusive_and_Effective_Design) | IDSO outcome framework; practitioner roles, creativity, communication; forms; typography; e-commerce; emotional lenses | Preserve IDSO identities; integrate relevant design rules and method material. Link typography, POURS and already-migrated specialist topics. Archive substantive articles and preserve pointer metadata. Do not recover the superseded EAA dataset as live guidance. |
+| [Inclusive and Effective Design](https://github.com/Double-FW/Inclusive_and_Effective_Design) | IDSO outcome framework; practitioner roles, creativity, communication; forms; typography; e-commerce; emotional lenses | Preserve IDSO identities; integrate relevant design rules and method material. Link typography, POURS and already-migrated specialist topics. Retain minimally aligned standalone articles under ED-11 and preserve pointer metadata. Do not recover the superseded EAA dataset as live guidance. |
 | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) | Meaning-first design, interaction modes, feedback, continuity, semantic structure, prompts, maturity | Own the general methodology and cross-modal structure. Adapt prompts as playbooks, maturity as operating capability; route platform-specific material outward. |
 | [Synchronistic Design Formal Operating Model](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model) | Ten alignment principles; three assessment layers; cycle, roles, controlled states, adapters, route contracts, reasoning and learning | Adopt as the conceptual operating model while adapting the capability called Inclusive and Effective Design to Design Thinking. Preserve independent QA and organisation-governance connections, model's draft status and its original rationale. |
 
@@ -281,7 +291,7 @@ Additional already-linked Double FW dependencies may be routed when appropriate:
 |---|---|
 | Synchronistic principles appear in both the Knowledge Base and Formal Operating Model, with the same ten themes and different source metadata. | Create one current canonical guide after a section-level comparison. Preserve both originals, source locators and any genuinely distinct detail. |
 | The Effective Design repo already replaced multimodal, cognitive, TV, co-design and related content with migration pointers; its old Design Thinking file routes to Practice. | Do not re-import superseded material or treat migration pointers as evidence. Redirect both existing paths and new tasks to the definitive source; preserve provenance. |
-| Product Design perspective essays describe Feeling Valued as optional; current POURS 2.0 retains five emotional descriptions and proposes Satisfactory. The Effective Design essay is another emotional lens. | Preserve historical wording in archive; use current POURS as owning source and record distinction between functional Satisfactory and emotional Feeling Valued. Do not rename WCAG principles. |
+| Product Design perspective essays describe Feeling Valued as optional; current POURS 2.0 retains five emotional descriptions and proposes Satisfactory. The Effective Design essay is another emotional lens. | Preserve the original wording through pinned provenance; minimally align standalone articles under ED-11; use current POURS as owning source and record distinction between functional Satisfactory and emotional Feeling Valued. Do not rename WCAG principles. |
 | Rams's ten themes, Synchronistic ten themes and Cognitive UX ten principles overlap, and the constitution has its own principle registry. | Maintain separate identities and question sets, map relationships, never assert one-to-one equivalence or create a rival constitutional registry. |
 | IDSO uses outcome result vocabulary, Synchronistic Model uses alignment states, LGIR+S has its assessment states and constitutional objects have lifecycle states. | Do not merge enums. Declare the record type, task, status and source vocabulary; crosswalk only explicitly equivalent meanings. Missing, contradicted and not evaluated remain distinct; none is a pass. |
 | The operating model's authority hierarchy predates the current constitutional hierarchy, and its three capabilities refer to repositories now proposed for merger. | Adopt the constitutional precedence model for conflicts, retain applicability and decision rights, map the design capability to this repo, preserve independent testing and governance roles. |
@@ -376,20 +386,20 @@ A person wants to compare an event's available tickets and commit to a choice pr
 
 ## 11. Implementation roadmap and acceptance gates
 
-**Phase 1 — approve specification.** Confirm positioning, scope, architecture, owner, canonicalisation approach and naming. The target public repository now exists. Do not change source repositories, publish canonical guidance or claim adoption until approved.
+**Phase 1 — agree editorial direction.** All 19 decisions are agreed, including amendments to ED-11, ED-16, ED-17 and ED-19. The target public repository exists. Detailed content and implementation still require review.
 
-**Phase 2 — inventory and audit.** Pin source commits and licences; inventory every file (including non-Markdown, links, exporter manifests, workflows, schemas and IDs). Identify substantive knowledge, pointers, near-duplicates, exact duplicates, claims requiring qualification, dependencies and gaps. Produce a source-to-destination and conflict register for owner review. Maintain archive provenance.
+**Phase 2 — inventory and audit.** The document-level inventory and proposed source/asset map are complete at pinned snapshots. Complete section- and claim-level audit of the unique knowledge, qualifiers, citations, requirements and contradictions before migration. Retain original source commits, licences and an edit log for minimally aligned standalone articles.
 
 **Phase 3 — develop canonical guidance.** Start with the Rams foundation, human reality, multimodal methodology, quality dimensions, brand/CX bridge and IDSO outcome framework. Integrate the Synchronistic philosophy and operating model, then discipline/application routes and playbooks. Preserve source limits and unique content. Validate the architecture with designers and representative agent tasks.
 
 **Phase 4 — structured knowledge and interoperability.** Add the pinned constitutional manifest, record bundles, registry, routing index, templates, schema validation, generation/export and tests. Use actual query tests and sample task traces; do not imply the MCP adapter or HF sync exists until implemented and verified.
 
-**Phase 5 — migration and publication.** Audit all reciprocal links and dependent Double FW repositories, dataset consumers and public URLs. Propose redirects, deprecation notices and source mappings, including Hugging Face dataset and workflow transition where relevant. Obtain separate owner approval before retiring, archiving, changing or disabling source repos or their syncs. Preserve releases/commits for reproducibility. Publish the new repository under approved status/licence and maintain a changelog.
+**Phase 5 — publication and reference cutover.** Validate and publish the current Design Thinking knowledge; audit the wider Double-FW ecosystem's operational references to all five original repositories, including document paths, section anchors, agent guidance, registries and retrieval/export consumers. Map references to validated destination sections, verify topic/anchor/authority equivalence and update affected repositories through reviewed PRs. Preserve immutable original source/provenance references. Plan the new Design Thinking dataset after validation. Maintain the five originals and their existing HF syncs until a separate decision: they may be updated to align with Design Thinking, retained or later archived. There is no decision to retire them. Do not create deprecation notices, change their workflows or datasets, or archive them without separate authorisation. See [reference cutover plan](planning/Reference_Migration_Plan.md).
 
 Acceptance criteria for the first usable release:
 
 - Clear proposition, audience, purpose and scope; design-led navigation.
-- Every substantive merged source has an explicit disposition and traceable destination; original guides and articles are preserved in the single archive with revision and rights metadata.
+- Every substantive merged source has an explicit disposition and traceable destination; standalone guides and articles are retained with minimum approved alignment edits, original revision, change records and rights metadata.
 - Each active topic has one owner, current version and an explicit specialist route when needed; no circular routing or stale migration pointers. No unreviewed contradiction presented as settled fact.
 - Rams and multimodality visibly underpin the design guidance, including brand and service applications; emotional, functional and technical dimensions are all represented with separate evidence.
 - Canonical IDs, glossary scope, status and evidence boundaries preserved; all known conflicts recorded with decision/escalation status and qualification.
@@ -419,14 +429,10 @@ The review used only the named Double FW repositories. Their default branches we
 | Link | [Cognitive-UX-Design — 4b6190e](https://github.com/Double-FW/Cognitive-UX-Design/tree/4b6190eca7a89b03f6ce13ed59683e784559004f) |
 | Link | [Accessible-Typography-for-UX-and-Brand-Systems — 12b23c2](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/tree/12b23c2231a9da037e6ec8bfb5798d054c302c31) |
 
-## 13. Decisions for owner review
+## 13. Editorial decisions and outstanding implementation choices
 
-1. Approve the name and proposition: Design Thinking — Designing for the reality in which people live. This is broader than a conventional named design-thinking process; should the README explicitly distinguish the two?
-2. Confirm that the central philosophy is Rams, the methodology is multimodality, and the operating model is Synchronistic Design — rather than treating all these frameworks as the same type of principle.
-3. Confirm brand, product, service, content and interaction are co-equal core design disciplines; specialist applications should route to their independent sources.
-4. Approve the historical-reference folder and default exclusion of its content from current agent retrieval. Preserve original article text and attribution.
-5. Confirm digital-first scope with connected, physical and immersive applications where supported; explicitly commission broader physical/service design knowledge only if intended and source-backed.
-6. Approve canonical ownership: conserve IDSO IDs; use the current POURS and the independent LGIR+S frameworks without duplicating them; adopt terminology constitution at a pinned edition with review status.
-7. Confirm that the next deliverable is the source-level consolidation and contradiction audit, including exact migration mapping and a staged implementation proposal, before developing active guidance or modifying the five originals.
+The [19 editorial decisions](planning/Editorial_Decisions_and_Resolutions.md) were agreed on 18 December 2026 and constitute the direction for authoring. The four amended decisions address minimally aligned standalone articles (ED-11), evidence-based collective personas (ED-16), emotional resonance and segmented brand evidence (ED-17), and ecosystem reference cutover without deciding the original repositories' future (ED-19).
+
+The precise content releases, record manifests, constitutional adoption validation, external dependency/section mapping, dataset publication and changes to other repositories remain implementation and review tasks. The long-term status of the five original repositories is expressly undecided.
 
 **End of specification.**

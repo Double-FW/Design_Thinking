@@ -1,12 +1,12 @@
 # Proposed content register
 
-**Draft 0.1.0 · 18 December 2026 · Candidate assets, not implemented guidance**
+**Version 0.2.0 · 18 December 2026 · Candidate assets informed by agreed decisions; not implemented guidance**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths are proposals, not existing files. The register can evolve when the owner approves the editorial decisions and migration plan. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths are proposals, not existing files. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
-1. Read and approve ED-01–ED-19 in the editorial register; establish foundations and multimodal method (DT-01–DT-06, DT-14).
+1. Apply the agreed ED-01–ED-19 in the editorial register; establish foundations and multimodal method (DT-01–DT-06, DT-14).
 2. Establish design practice, research, quality and outcome knowledge (DT-07–DT-10, DT-20–DT-22).
 3. Develop discipline and application assets (DT-11–DT-13, DT-15–DT-19, DT-31–DT-33).
 4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
@@ -96,7 +96,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 **Research and co-design** — method · Proposed
 
 - **Path:** `methodology/research-and-co-design/research-planning-and-participation.md`
-- **Purpose:** Recruit by need/context, plan accessible participation, neutral questions, observation and co-design influence, separate synthetic scenarios from research.
+- **Purpose:** Recruit by need/context, plan accessible participation, neutral questions, observation and co-design influence; distinguish hypothetical, research-informed and data-driven collective personas; preserve actual evidence, meaningful segmentation and statistical limitations; separate simulated responses from research (ED-16).
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED04](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Codesign.md)
 - **Related assets:** [DT-03](#dt-03), [DT-05](#dt-05)
 - **Specialist dependencies:** Cognitive-UX-Design
@@ -118,7 +118,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 **Brand and communication design** — discipline · Proposed
 
 - **Path:** `design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md`
-- **Purpose:** Connect signal, behaviour, meaning, recognition, visual/verbal/sensory expression, reading, and brand promises to outcomes.
+- **Purpose:** Connect signal, behaviour, meaning, recognition, visual/verbal/sensory expression, reading and brand promises to outcomes; investigate actual brand values and emotional resonance through quantitative/qualitative research and appropriate needs-based segmentation (ED-17).
 - **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md), [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED01](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md), [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED18](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
 - **Related assets:** [DT-01](#dt-01), [DT-04](#dt-04), [DT-06](#dt-06)
 - **Specialist dependencies:** Accessible_Branding_Systems; POUR-for-Branding-Systems-and-CX; Accessible-Typography-for-UX-and-Brand-Systems
@@ -239,7 +239,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 **Measurement** — evidence · Proposed
 
 - **Path:** `outcomes-and-evidence/measurement/meaningful-measurement.md`
-- **Purpose:** Technical, behavioural, experiential and equity evidence; sampling and privacy, thresholds, effort, commercial hypotheses, user needs.
+- **Purpose:** Technical, behavioural, experiential and equity evidence; task completion/time, navigation, consumption and engagement, expected UX behaviour, preferences, satisfaction, emotional/brand interpretation, sampling and privacy, meaningful segmentation and uncertainty (ED-16–17).
 - **Sources:** [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)
 - **Related assets:** [DT-04](#dt-04), [DT-05](#dt-05), [DT-08](#dt-08), [DT-20](#dt-20)
 - **Specialist dependencies:** POUR-for-Branding-Systems-and-CX
@@ -423,10 +423,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-38
 
-**Historical source archive** — infrastructure · Proposed
+**Standalone article collection and historical provenance** — infrastructure · Proposed
 
 - **Path:** `historical-reference/README.md`
-- **Purpose:** Preserve 26 substantive standalone source articles in one folder with source commit/path/blob, original attribution and supersession metadata; separate pointer inventory from live retrieval.
+- **Purpose:** Retain 26 substantive standalone source articles in one folder, minimally amended under ED-11 to remove agreed contradictions, align terminology and correct outdated framework references. Preserve original argument, style, authorship, source commit/path/blob, edit rationale, attribution and supersession metadata. Exclude from default current retrieval; keep pointers separate.
 - **Sources:** New integration / infrastructure; see specialist routes and dependencies.
 - **Related assets:** [DT-35](#dt-35)
 - **Specialist dependencies:** No additional specialist owner identified at this stage.
@@ -434,7 +434,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ## Root and knowledge-system assets
 
-The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern only planning. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
+The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; a [reference cutover plan](Reference_Migration_Plan.md) and eventual verified inbound-link register; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern only planning. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
 
 ## Coverage and status
 

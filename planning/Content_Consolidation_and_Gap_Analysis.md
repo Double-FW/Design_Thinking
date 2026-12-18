@@ -1,6 +1,6 @@
 # Content consolidation and gap analysis
 
-**Draft 0.1.0 · 18 December 2026 · Planning material only**
+**Version 0.2.0 · 18 December 2026 · Agreed editorial direction; detailed audit pending**
 
 This is the source-level audit for [Design Thinking](../README.md), supporting [the specification](../SPECIFICATION.md). It inventories the existing authorised source repositories and proposes dispositions. It neither adopts new guidance nor alters the sources.
 
@@ -30,7 +30,7 @@ The following is a document-level semantic/editorial review. Further claim-level
 - **Withdrawn pointer:** retain the withdrawal/supersession and owning route; never restore withdrawn data or guidance as current.
 - **Repository infrastructure:** reconcile README/AGENTS, retain licence/provenance, defer workflow/export migration.
 
-Every substantive original (26) is eligible for a single historical archive, under its source repository and original relative path; exact Git details and any third-party rights/attribution follow it. Pointer notices are indexed as migration metadata, not standalone active design articles. No original article has yet been copied. The proposed asset identifiers below are planning identifiers, not constitutional principles or new normative requirements.
+All 26 substantive standalone documents are eligible for the single historical-reference collection under their source repository and original relative path. Following ED-11, retain the original arguments, ideas, wording/style and authorship while making only necessary alignment edits (agreed contradictions, terminology, outdated framework references); retain exact original Git details, edit provenance and any third-party rights/attribution. Pointer notices are indexed as migration metadata, not standalone active design articles. No original article has yet been copied. The proposed asset identifiers below are planning identifiers, not constitutional principles or new normative requirements.
 
 ## 3. Document-by-document consolidation map
 
@@ -111,7 +111,7 @@ All source licences fetched in this review match the existing target MIT licence
 | Inclusive-Multimodal-UX | [GarethFW/Inclusive_Multimodal_UX](https://huggingface.co/datasets/GarethFW/Inclusive_Multimodal_UX) | Keep existing workflow/configuration unchanged; evaluate consumers and managed files before transition. |
 | Synchronistic-Design-Formal-Operating-Model | [GarethFW/Design_Synchronicity](https://huggingface.co/datasets/GarethFW/Design_Synchronicity) | Keep existing workflow/configuration unchanged; evaluate consumers and managed files before transition. |
 
-The presence of workflow/configuration does not prove a successful run, current dataset content or consumer migration. No credentials, workflow controls or dataset files were accessed or changed. Source files also contain reciprocal links; before retirement, enumerate inbound paths and preserve references by pinned snapshots/approved routes. The new export must use a reviewed allowlist excluding historical copies and planning drafts to prevent conflicts in retrieval.
+The presence of workflow/configuration does not prove a successful run, current dataset content or consumer migration. No credentials, workflow controls or dataset files were accessed or changed. Source files also contain reciprocal links; before reference cutover, enumerate inbound operational paths and map to validated Design Thinking sections; retain pinned provenance. The originals' future status is undecided, not an approved retirement. See the [reference cutover plan](Reference_Migration_Plan.md). The new export must use a reviewed allowlist excluding historical copies and planning drafts to prevent conflicts in retrieval.
 
 ## 5. Gap analysis and development priorities
 
@@ -130,4 +130,4 @@ The presence of workflow/configuration does not prove a successful run, current 
 
 ## 6. Approval and next step
 
-Review [editorial decisions](Editorial_Decisions_and_Resolutions.md) and [the proposed content register](Proposed_Content_Register.md). After approval, do a section-by-section migration (including section locators, unique examples, scope qualifiers, framework IDs, citations and changes) before writing each canonical asset. Validate with real design prompts and review; no source deprecation or publishing change until independently authorised.
+Apply the [agreed editorial decisions](Editorial_Decisions_and_Resolutions.md) and [proposed content register](Proposed_Content_Register.md). Now undertake a section-by-section audit and migration (including section locators, unique examples, scope qualifiers, framework IDs, citations and changes) before writing each canonical asset. Validate with real design prompts and review; no source deprecation or publishing change until independently authorised.
