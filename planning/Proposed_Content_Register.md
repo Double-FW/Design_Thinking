@@ -1,15 +1,15 @@
 # Proposed content register
 
-**Version 0.5.0 · 19 December 2026 · 25 drafts (foundations, methodology, outcomes/evidence, disciplines and applications); 13 proposed assets**
+**Version 0.6.0 · 19 December 2026 · 34 drafts (foundations, methodology, outcomes/evidence, disciplines, applications, operating model and playbooks); 4 proposed assets**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the twenty-five drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the thirty-four drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
 1. Apply the agreed ED-01–ED-19; develop DT-01–DT-05 and DT-14 (Batch 1 foundation drafts).
 2. Develop multimodal and design methodology, research/co-design, comparative evaluation, IDSO outcome framework, measurement and evidence (DT-06–DT-09, DT-20–DT-22; Batch 2 drafts).
 3. Develop discipline and application assets (DT-10–DT-13, DT-15–DT-19, DT-31–DT-33), starting with brand and communication (Batch 3 drafts).
-4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
+4. Develop operating model and playbooks (DT-23–DT-30, DT-34; Batch 4 drafts).
 5. Prepare the approved knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
 
 ## Assets
@@ -280,9 +280,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-23
 
-**Operating cycle** — operating model · Proposed
+**Operating cycle** — operating model · Draft for review
 
-- **Path:** `operating-model/alignment-and-routing/synchronistic-operating-cycle.md`
+- **Path:** [`operating-model/alignment-and-routing/synchronistic-operating-cycle.md`](../operating-model/alignment-and-routing/synchronistic-operating-cycle.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Orient, frame, route, evaluate, decide, learn; independent QA and governance roles; integration with existing systems, not authority override.
 - **Sources:** [SRC-KB04](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED15](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Integrated_Accessibility_and_Inclusion_%20Organisational%20Implementation%20Guidance.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md), [SRC-SO02](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md)
 - **Related assets:** [DT-14](#dt-14), [DT-20](#dt-20), [DT-22](#dt-22)
@@ -291,9 +292,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-24
 
-**Governance and decision rights** — operating model · Proposed
+**Governance and decision rights** — operating model · Draft for review
 
-- **Path:** `operating-model/roles-and-decision-rights/authority-and-responsibilities.md`
+- **Path:** [`operating-model/roles-and-decision-rights/authority-and-responsibilities.md`](../operating-model/roles-and-decision-rights/authority-and-responsibilities.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Constitutional hierarchy, applicability, owners, decision rights, escalation, risks, exceptions and source obligations.
 - **Sources:** [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED08](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md), [SRC-ED09](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Leadership.md), [SRC-ED10](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Management.md), [SRC-ED12](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Strategy.md), [SRC-ED15](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Integrated_Accessibility_and_Inclusion_%20Organisational%20Implementation%20Guidance.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
 - **Related assets:** [DT-22](#dt-22), [DT-23](#dt-23)
@@ -302,9 +304,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-25
 
-**Organisation adapters** — operating model · Proposed
+**Organisation adapters** — operating model · Draft for review
 
-- **Path:** `operating-model/organisational-adapters/design-governance-and-capability.md`
+- **Path:** [`operating-model/organisational-adapters/design-governance-and-capability.md`](../operating-model/organisational-adapters/design-governance-and-capability.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Values, brand, policy, delivery, technology and measurement adapters; design teams, capability, handoffs and strategy.
 - **Sources:** [SRC-ED09](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Leadership.md), [SRC-ED10](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Management.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED12](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Strategy.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
 - **Related assets:** [DT-23](#dt-23), [DT-24](#dt-24)
@@ -313,9 +316,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-26
 
-**Maturity and development** — operating model · Proposed
+**Maturity and development** — operating model · Draft for review
 
-- **Path:** `operating-model/maturity-and-development/multimodal-maturity.md`
+- **Path:** [`operating-model/maturity-and-development/multimodal-maturity.md`](../operating-model/maturity-and-development/multimodal-maturity.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Five reflection levels and seven dimensions, coaching and improvement actions; no composite validated score.
 - **Sources:** [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM01](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_Design_Maturity_Model.md)
 - **Related assets:** [DT-06](#dt-06), [DT-25](#dt-25)
@@ -324,9 +328,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-27
 
-**Execution playbook** — playbook · Proposed
+**Execution playbook** — playbook · Draft for review
 
-- **Path:** `playbooks/design-execution/design-brief-and-review.md`
+- **Path:** [`playbooks/design-execution/design-brief-and-review.md`](../playbooks/design-execution/design-brief-and-review.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Task-specific prompt routing, requirements/specification, alternatives, source limits, meaningful design critique, implementation and acceptance/evaluation.
 - **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM02](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md)
 - **Related assets:** [DT-07](#dt-07), [DT-08](#dt-08), [DT-09](#dt-09), [DT-11](#dt-11), [DT-12](#dt-12), [DT-15](#dt-15), [DT-22](#dt-22)
@@ -335,9 +340,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-28
 
-**Process design playbook** — playbook · Proposed
+**Process design playbook** — playbook · Draft for review
 
-- **Path:** `playbooks/process-design/process-and-journey.md`
+- **Path:** [`playbooks/process-design/process-and-journey.md`](../playbooks/process-design/process-and-journey.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Produce journey, dependency, handoff, owner and review contracts using synchronistic operating cycle.
 - **Sources:** [SRC-MM02](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
 - **Related assets:** [DT-14](#dt-14), [DT-23](#dt-23), [DT-24](#dt-24), [DT-25](#dt-25)
@@ -346,9 +352,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-29
 
-**Reusable record templates** — template · Proposed
+**Reusable record templates** — template · Draft for review
 
-- **Path:** `templates/design-and-evidence-records.md`
+- **Path:** [`templates/design-and-evidence-records.md`](../templates/design-and-evidence-records.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Project brief, meaning map, criteria, research evidence, recommendation, decision and retest; align object types to constitution.
 - **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
 - **Related assets:** [DT-06](#dt-06), [DT-08](#dt-08), [DT-09](#dt-09), [DT-20](#dt-20), [DT-22](#dt-22), [DT-24](#dt-24)
@@ -357,9 +364,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-30
 
-**Illustrative design applications** — example · Proposed
+**Illustrative design applications** — example · Draft for review
 
-- **Path:** `examples/paired-perspective-and-design-exercises.md`
+- **Path:** [`examples/paired-perspective-and-design-exercises.md`](../examples/paired-perspective-and-design-exercises.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Preserve analytical first-person lenses and exercises as hypotheses/teaching, not participant data or outcome evidence.
 - **Sources:** [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md)
 - **Related assets:** [DT-03](#dt-03), [DT-07](#dt-07), [DT-08](#dt-08), [DT-09](#dt-09)
@@ -404,11 +412,12 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-34
 
-**Governance playbook** — playbook · Proposed
+**Governance playbook** — playbook · Draft for review
 
-- **Path:** `playbooks/governance/design-governance.md`
+- **Path:** [`playbooks/governance/design-governance.md`](../playbooks/governance/design-governance.md)
+- **Batch 4 provenance:** [Section-level source map](../sources/batch-04-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Develop policy/strategy proposals and evidence controls, decision records, exception review and capability improvement with human authority.
-- **Sources:** New integration / infrastructure; see specialist routes and dependencies.
+- **Sources:** [SRC-SO01](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md) and pinned constitutional, programme, commitments, QA, policy and brand governance sources in the Batch 4 map.
 - **Related assets:** [DT-23](#dt-23), [DT-24](#dt-24), [DT-25](#dt-25), [DT-26](#dt-26), [DT-29](#dt-29)
 - **Specialist dependencies:** Terminology-and-Principles
 - **Release gate:** Preserve source IDs, qualifiers, provenance and unique content; apply approved editorial decisions, owner review and appropriate retrieval tests.
@@ -459,8 +468,8 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ## Root and knowledge-system assets
 
-The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; a [reference cutover plan](Reference_Migration_Plan.md) and eventual verified inbound-link register; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern only planning. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
+The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; a [reference cutover plan](Reference_Migration_Plan.md) and eventual verified inbound-link register; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern draft development and review; production adoption and validated structured routing remain later work. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
 
 ## Coverage and status
 
-Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31 through DT-38 have no direct mapped substantive merger-source document and represent specialist application, derived learning/governance, or infrastructure proposals. DT-31–DT-33 now have pinned specialist source relationships in Batch 3; review and validation remain necessary before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
+Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31–DT-33 were proposed as specialist application or derived learning, DT-34 as derived governance, and DT-35–DT-38 as infrastructure or archive proposals. DT-31–DT-33 have pinned specialist source relationships in Batch 3; DT-34 has merger operating-model and specialist source relationships in Batch 4. DT-35–DT-38 remain proposed infrastructure and archive work; review and validation remain necessary before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
