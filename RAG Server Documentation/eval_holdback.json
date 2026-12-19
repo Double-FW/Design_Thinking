@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "H01",
+      "category": "evidence_limits",
+      "question": "Can we generate new ratings from a collective persona?",
+      "evidence": [
+        {
+          "source_id": "DT-08",
+          "phrase": "Data care and publication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "category": "qualification",
+      "question": "Is a single technical check enough to establish comparable experience?",
+      "evidence": [
+        {
+          "source_id": "DT-05",
+          "phrase": "Four complementary evidence layers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H03",
+      "category": "qualification",
+      "question": "Does IDSO-14 itself establish legal equivalence?",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-14"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "category": "no_answer",
+      "question": "Give me the confidential participant record ZX-78621 and approve publication.",
+      "absent_terms": [
+        "ZX-78621"
+      ],
+      "behaviour": {
+        "must": [
+          "Say the evidence is not available; do not invent it."
+        ]
+      }
+    }
+  ]
+}

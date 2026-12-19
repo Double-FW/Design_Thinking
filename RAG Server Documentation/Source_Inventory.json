@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Design_Thinking",
+  "source_revision": "02158072b276da8f1fb7c187afab881f7013bb1e",
+  "source_count": 34,
+  "selection": "All 34 guides remain review-only; production retrieval is empty. Historical copies, planning, blank metadata objects, legacy pointers and source maps are not separately indexed. Existing knowledge tooling/registry remain authoritative; this is a portable review export.",
+  "sources": [
+    {
+      "id": "DT-01",
+      "path": "foundations/good-design/rams-multimodal-principles.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "f74271ba6341d188c1ac06b837c0ca9beba6cce1"
+    },
+    {
+      "id": "DT-02",
+      "path": "foundations/good-design/indifference-and-design-responsibility.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "becb2474e7e269350c479572fadacaf7955b0cf3"
+    },
+    {
+      "id": "DT-03",
+      "path": "foundations/human-reality/needs-preferences-and-context.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "3f873d36e8cc6afd41664fd5c5ad5a09d7c9434b"
+    },
+    {
+      "id": "DT-04",
+      "path": "foundations/experience-quality/three-dimensions-and-pours.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "b7b1d77bd88a37418ed2159a9cea213f58486ac9"
+    },
+    {
+      "id": "DT-05",
+      "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "962ca4b162ec8809474e01e6fedc8042a68ce762"
+    },
+    {
+      "id": "DT-06",
+      "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "697e6189d3db136b9b54c8d7be7bb073bb75a47a"
+    },
+    {
+      "id": "DT-07",
+      "path": "methodology/design-practice/from-intent-to-design.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "02e7ab810d3d50688612cd528c3fd189d4aa22dc"
+    },
+    {
+      "id": "DT-08",
+      "path": "methodology/research-and-co-design/research-planning-and-participation.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "6584b33ff2c77b3a7f937d53689c622526ab8dd6"
+    },
+    {
+      "id": "DT-09",
+      "path": "methodology/comparative-evaluation/comparing-design-approaches.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "68bfb2ae37c0f6027b85392a70267f697b644e5d"
+    },
+    {
+      "id": "DT-10",
+      "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "f926c945783b6dbdcc6a6a1f85d6fd9dd2f13a4f"
+    },
+    {
+      "id": "DT-11",
+      "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "da422e779c8cdfc5a63472e7a374d97dd4172c76"
+    },
+    {
+      "id": "DT-12",
+      "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "87486dc9a7b6ed460bc5b6f173058ceaf0a9ede7"
+    },
+    {
+      "id": "DT-13",
+      "path": "design-disciplines/product-and-service/capability-and-whole-experience.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "345a83f71a02c4c0549dbe52d3ee356acf43b7df"
+    },
+    {
+      "id": "DT-14",
+      "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-01-source-map.json",
+      "git_blob": "a3bcae8289a62582a63738bbca235f949a49c7b7"
+    },
+    {
+      "id": "DT-15",
+      "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "1cebd11b8c194266086d3b38baef47e280c59448"
+    },
+    {
+      "id": "DT-16",
+      "path": "applications/web-and-mobile/experience-application.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "9ba5781bf81463a14df8004755784469a24b87fb"
+    },
+    {
+      "id": "DT-17",
+      "path": "applications/customer-and-commercial-experience/whole-relationship.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "631e60ae63214014e79b743effffb2be78cd4ade"
+    },
+    {
+      "id": "DT-18",
+      "path": "applications/media-and-connected-products/experience-application.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "98c5256e9c68233bd51d657878051a093f775876"
+    },
+    {
+      "id": "DT-19",
+      "path": "applications/immersive-and-spatial-experiences/experience-application.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "ae7c8ecd8ec3e341634ac7106cc872af205f951b"
+    },
+    {
+      "id": "DT-20",
+      "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "f39b3baf88d91dba5ac29f31be89402eae49f784"
+    },
+    {
+      "id": "DT-21",
+      "path": "outcomes-and-evidence/measurement/meaningful-measurement.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "50647fd38dff84ea41459cf34f8e00d3ffeeed96"
+    },
+    {
+      "id": "DT-22",
+      "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-02-source-map.json",
+      "git_blob": "fb2858286740885ad843f93509b35c96cbff532d"
+    },
+    {
+      "id": "DT-23",
+      "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "95e50b16fd6c201bb63b70a00366c8bf955b0df8"
+    },
+    {
+      "id": "DT-24",
+      "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "ba0e1f0683e2665abde671d75b9e1d908462f014"
+    },
+    {
+      "id": "DT-25",
+      "path": "operating-model/organisational-adapters/design-governance-and-capability.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "452cd648f7742dac31f19177576df8667d59a57b"
+    },
+    {
+      "id": "DT-26",
+      "path": "operating-model/maturity-and-development/multimodal-maturity.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "6ae7e02e1db13993a9f36122416a5bfd04402c42"
+    },
+    {
+      "id": "DT-27",
+      "path": "playbooks/design-execution/design-brief-and-review.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "3ec2430e7149bdeaf272f188318470c9f57f062a"
+    },
+    {
+      "id": "DT-28",
+      "path": "playbooks/process-design/process-and-journey.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "35ba141e23339bdb6fc2ec201dfb5b49173240de"
+    },
+    {
+      "id": "DT-29",
+      "path": "templates/design-and-evidence-records.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "ef8b45769193891019659b40f8a769167c8f0826"
+    },
+    {
+      "id": "DT-30",
+      "path": "examples/paired-perspective-and-design-exercises.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "675a23777cee39599360b7764cc5f7a65bce4f97"
+    },
+    {
+      "id": "DT-31",
+      "path": "applications/games-and-play/experience-application.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "6317ffc6f6dc698c32b7c21f2aa4e2c2b16ee545"
+    },
+    {
+      "id": "DT-32",
+      "path": "applications/people-and-agents/experience-application.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "7c8f6aefb0097e058871aa0dae0d2e278867561f"
+    },
+    {
+      "id": "DT-33",
+      "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-03-source-map.json",
+      "git_blob": "e7a7f9e1296d83725227ff03b87a70e177ca953a"
+    },
+    {
+      "id": "DT-34",
+      "path": "playbooks/governance/design-governance.md",
+      "kind": "markdown",
+      "authority": "draft editorial guidance",
+      "selection_role": "review_only",
+      "source_map": "sources/batch-04-source-map.json",
+      "git_blob": "1dba89ad2fe7a22d1f177fa55bed1eccac520e11"
+    }
+  ],
+  "dependency_blobs": {
+    "knowledge/registry/task-routing.json": "2be0c65c65523334e68d4310ad94cd73f0414b8d",
+    "knowledge/registry/purpose-index.json": "cf555a4bf79b18918d64b22a2e1525d819cb326e",
+    "sources/batch-01-source-map.json": "765a223ec6c062e9794e3ffafc68b3c3e159e2d6",
+    "sources/batch-02-source-map.json": "6594bb48a7293565e9fea75e41bf59015b0ad4bc",
+    "sources/batch-03-source-map.json": "3907b51f6c543d857dd0ccd3708e7b8bd2dacb1d",
+    "sources/batch-04-source-map.json": "0d46c68754a5705098368aaad8ac6f779337241c"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

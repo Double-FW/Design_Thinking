@@ -1,0 +1,2164 @@
+{
+  "chunker_version": "0.3.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Design_Thinking",
+  "source_revision": "02158072b276da8f1fb7c187afab881f7013bb1e",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 364,
+  "source_count": 34,
+  "char_count": {
+    "min": 20,
+    "median": 1152,
+    "max": 4842
+  },
+  "chunks_below_min": 52,
+  "chunks_above_max": 5,
+  "sources_without_frontmatter": 0,
+  "frontmatter_keys_seen": [
+    "asset_id",
+    "authority_type",
+    "canonical_layer",
+    "content_type",
+    "default_retrieval",
+    "editorial_decisions",
+    "evidence_status",
+    "framework_references",
+    "language",
+    "legal_status",
+    "license",
+    "owner",
+    "retrieval_unit",
+    "scope",
+    "source_framework_status",
+    "source_framework_version",
+    "source_ids",
+    "source_map",
+    "status",
+    "title",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "asset_id",
+    "authority_type",
+    "canonical_layer",
+    "content_type",
+    "default_retrieval",
+    "editorial_decisions",
+    "evidence_status",
+    "framework_references",
+    "legal_status",
+    "owner",
+    "retrieval_unit",
+    "scope",
+    "source_framework_status",
+    "source_framework_version",
+    "source_ids",
+    "source_map",
+    "version"
+  ],
+  "routing_rows": 23,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "DT-01",
+      "path": "foundations/good-design/rams-multimodal-principles.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Ten principles for good design",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-01",
+          "title": "Ten principles for good design",
+          "version": "0.1.0",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product, service, brand and experience design; design judgement, not compliance or certification.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-PD01",
+            "REF-09"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-14",
+            "ED-15"
+          ],
+          "framework_references": [
+            "Rams (Double FW interpretive adaptation)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-02",
+      "path": "foundations/good-design/indifference-and-design-responsibility.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Indifference and design responsibility",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-02",
+          "title": "Indifference and design responsibility",
+          "version": "0.1.0",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Design responsibility and transferred burden; not attribution of intent or mandatory risk thresholds.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-PD02",
+            "SRC-ED11"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-07",
+            "ED-09",
+            "ED-13",
+            "ED-15",
+            "ED-16"
+          ],
+          "framework_references": [
+            "Rams (Double FW interpretive adaptation)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-03",
+      "path": "foundations/human-reality/needs-preferences-and-context.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Needs, preferences and the reality of use",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-03",
+          "title": "Needs, preferences and the reality of use",
+          "version": "0.1.1",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Human and contextual variability; authored perspectives, not participant data or demographic prediction.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-PD03",
+            "SRC-PD06",
+            "SRC-KB01",
+            "SRC-KB06",
+            "SRC-ED03",
+            "SRC-ED11",
+            "SRC-MM03",
+            "REF-08"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-04",
+            "ED-08",
+            "ED-10",
+            "ED-11",
+            "ED-14",
+            "ED-16"
+          ],
+          "framework_references": [
+            "DFW-T0008",
+            "DFW-T0009",
+            "DFW-T0014",
+            "DFW-T0019",
+            "DFW-T0020",
+            "DFW-T0021"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-04",
+      "path": "foundations/experience-quality/three-dimensions-and-pours.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "The three dimensions of experience quality and POURS",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-04",
+          "title": "The three dimensions of experience quality and POURS",
+          "version": "0.1.1",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Functional, emotional and technical design across products, services and brand; POURS remains proposed; not conformance or proven sentiment.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-PD01",
+            "SRC-PD04",
+            "SRC-PD05",
+            "SRC-ED18",
+            "REF-01",
+            "REF-02",
+            "REF-03",
+            "REF-06",
+            "SRC-ED14",
+            "REF-09",
+            "REF-10"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-05",
+            "ED-06",
+            "ED-07",
+            "ED-12",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "POURS (proposed)",
+            "IDSO-01–20",
+            "LGIR+S (separate framework)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-05",
+      "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Barriers, opportunities and comparable experience",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-05",
+          "title": "Barriers, opportunities and comparable experience",
+          "version": "0.1.1",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Scoped design comparison, capabilities and opportunity; not legal equivalence or a scoring system.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-PD03",
+            "SRC-KB01",
+            "SRC-KB03",
+            "SRC-KB06",
+            "SRC-ED03",
+            "REF-05",
+            "REF-08",
+            "REF-06"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-12",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17"
+          ],
+          "framework_references": [
+            "DFW-T0006",
+            "DFW-T0007",
+            "DFW-T0014"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-06",
+      "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Multimodal design: meaning, input, output and continuity",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_method",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-06",
+          "title": "Multimodal design: meaning, input, output and continuity",
+          "version": "0.1.1",
+          "content_type": "design_method",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product, service, communication and experience design; not a platform-specific compliance specification or a requirement to use every mode concurrently.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-MM03",
+            "SRC-PD07",
+            "SRC-KB02",
+            "SRC-MM04",
+            "SRC-ED16",
+            "B2-REF-03",
+            "B2-REF-04"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Cognitive UX CP-01–CP-10 (owning specialist)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-07",
+      "path": "methodology/design-practice/from-intent-to-design.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Design practice: from human intention to design",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_method",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-07",
+          "title": "Design practice: from human intention to design",
+          "version": "0.1.0",
+          "content_type": "design_method",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Design across digital and physical products, brand, services and experiences. A design method, not a release decision process or a universal mandatory workflow.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-PD07",
+            "SRC-PD06",
+            "SRC-ED11",
+            "SRC-ED13",
+            "SRC-ED19",
+            "SRC-KB06",
+            "B2-REF-03"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-05",
+            "ED-07",
+            "ED-10",
+            "ED-11",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (Double FW interpretive adaptation)",
+            "Synchronistic Design (ten principles)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-08",
+      "path": "methodology/research-and-co-design/research-planning-and-participation.md",
+      "chunks": 18,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Research, co-design and collective customer personas",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_method",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-08",
+          "title": "Research, co-design and collective customer personas",
+          "version": "0.1.0",
+          "content_type": "design_method",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product, brand, service and experience research; no medical classification, universal sample size, validated psychometric instrument, or substitute for participant evidence.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-PD03",
+            "SRC-PD06",
+            "SRC-PD07",
+            "SRC-KB06",
+            "SRC-ED04",
+            "SRC-KB03",
+            "SRC-KB01",
+            "SRC-ED14",
+            "B2-REF-01",
+            "B2-REF-02",
+            "B2-REF-07",
+            "B2-REF-11",
+            "B2-REF-12",
+            "B2-REF-13",
+            "B2-REF-04"
+          ],
+          "editorial_decisions": [
+            "ED-04",
+            "ED-05",
+            "ED-06",
+            "ED-07",
+            "ED-10",
+            "ED-11",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "EAA Annex I Section VII (research coverage adaptation; not legal assessment)",
+            "IDSO-01–20",
+            "POURS (proposed)",
+            "SX01–SX09 (owning local research categories)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-09",
+      "path": "methodology/comparative-evaluation/comparing-design-approaches.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Comparative design evaluation",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_method",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-09",
+          "title": "Comparative design evaluation",
+          "version": "0.1.0",
+          "content_type": "design_method",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Design comparisons and evaluation of meaningful outcomes, not legal equivalence, certification, mandatory experimental design or an automatic decision rule.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-PD07",
+            "SRC-ED16",
+            "SRC-MM03",
+            "SRC-KB06",
+            "SRC-KB07",
+            "SRC-ED14",
+            "B2-REF-04",
+            "B2-REF-06",
+            "B2-REF-02",
+            "B2-REF-07"
+          ],
+          "editorial_decisions": [
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-12",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "DFW-T0006",
+            "DFW-T0007",
+            "IDSO-01–20",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-10",
+      "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Brand design: promise, expression and experience",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_discipline",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-10",
+          "title": "Brand design: promise, expression and experience",
+          "version": "0.1.0",
+          "content_type": "design_discipline",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Brand, communication, products and services across visual, verbal, auditory, tactile and other relevant modes; not a universal identity specification, conformance assessment or validated emotion scale.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-PD01",
+            "SRC-PD04",
+            "SRC-PD05",
+            "SRC-KB05",
+            "SRC-ED01",
+            "SRC-ED07",
+            "SRC-ED11",
+            "SRC-ED18",
+            "B3-REF-01",
+            "B3-REF-02",
+            "B3-REF-03",
+            "B3-REF-04",
+            "B3-REF-05",
+            "B3-REF-06",
+            "B3-REF-07",
+            "B3-REF-08",
+            "B3-REF-09",
+            "B3-REF-10",
+            "B3-REF-13"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-04"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-11",
+      "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Content and information design: meaning, structure and reading",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_discipline",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-11",
+          "title": "Content and information design: meaning, structure and reading",
+          "version": "0.1.0",
+          "content_type": "design_discipline",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Information architecture, editorial design, semantic structure and reading; specialist typography and content-delivery requirements remain with their owners.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-PD03",
+            "SRC-PD06",
+            "SRC-PD07",
+            "SRC-KB02",
+            "SRC-ED01",
+            "SRC-ED11",
+            "SRC-ED17",
+            "SRC-ED20",
+            "SRC-MM04",
+            "B3-REF-06",
+            "B3-REF-07",
+            "B3-REF-13",
+            "B3-REF-14"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-12",
+      "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Interaction and usability: control, understanding and recovery",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_discipline",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-12",
+          "title": "Interaction and usability: control, understanding and recovery",
+          "version": "0.1.1",
+          "content_type": "design_discipline",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Interaction design across digital, physical or hybrid products; detailed cognitive principles, implementation specs and conformance remain with their owners.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-PD03",
+            "SRC-PD06",
+            "SRC-PD07",
+            "SRC-KB02",
+            "SRC-KB06",
+            "SRC-ED05",
+            "SRC-ED20",
+            "SRC-MM04",
+            "B3-REF-14",
+            "B3-REF-15",
+            "B3-REF-16"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Cognitive UX CP-01–CP-10 (owning specialist)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-13",
+      "path": "design-disciplines/product-and-service/capability-and-whole-experience.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Product and service design: capability and the whole experience",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_discipline",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-13",
+          "title": "Product and service design: capability and the whole experience",
+          "version": "0.1.0",
+          "content_type": "design_discipline",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product, service, physical/digital/hybrid experience architecture; no industry-specific safety or compliance determination.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-KB01",
+            "SRC-ED11",
+            "SRC-KB05",
+            "SRC-PD01",
+            "SRC-MM03",
+            "B3-REF-24",
+            "B3-REF-02"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-14",
+            "ED-15",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-14",
+      "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Synchronistic Design: aligning promise, intention and experience",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_foundation",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-14",
+          "title": "Synchronistic Design: aligning promise, intention and experience",
+          "version": "0.1.1",
+          "content_type": "design_foundation",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Experience alignment principles; not the deployed formal operating model or an adopted policy.",
+          "source_map": "../../sources/batch-01-source-map.json",
+          "source_ids": [
+            "SRC-SO02",
+            "SRC-KB04",
+            "SRC-KB05",
+            "SRC-ED07",
+            "REF-04",
+            "SRC-ED11"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-03",
+            "ED-04",
+            "ED-05",
+            "ED-06",
+            "ED-13",
+            "ED-14",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Synchronistic Design (source ten principles)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-15",
+      "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Ethical interaction: choice integrity and agency",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_discipline",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-15",
+          "title": "Ethical interaction: choice integrity and agency",
+          "version": "0.1.0",
+          "content_type": "design_discipline",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product and service choice design, interaction-based exclusion and risk review; not a legal determination, ranking of organisations or attribution of intent.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-PD02",
+            "SRC-KB07",
+            "B3-REF-39",
+            "B3-REF-20"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-09",
+            "ED-12",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-16",
+      "path": "applications/web-and-mobile/experience-application.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Web and mobile experience design",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-16",
+          "title": "Web and mobile experience design",
+          "version": "0.1.0",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Web and mobile applications; source protection families and test intent, not a complete standards assessment, platform API guide or legal claim.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-KB02",
+            "SRC-MM03",
+            "B3-REF-38"
+          ],
+          "editorial_decisions": [
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-10",
+            "ED-14",
+            "ED-16"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-17",
+      "path": "applications/customer-and-commercial-experience/whole-relationship.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Customer and commercial experience: the whole relationship",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-17",
+          "title": "Customer and commercial experience: the whole relationship",
+          "version": "0.1.0",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Customer and commercial relationships, including physical, digital and agent-supported shopping; domain-specific lifecycle/retail design stays with existing owners.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-ED07",
+            "B3-REF-02",
+            "B3-REF-34",
+            "B3-REF-35",
+            "B3-REF-36",
+            "B3-REF-37",
+            "B3-REF-38",
+            "B3-REF-40"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-05",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-14",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "LGIR+S (owning specialist draft)",
+            "C00–C10 (owning specialist)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-18",
+      "path": "applications/media-and-connected-products/experience-application.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Media and connected product experiences",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-18",
+          "title": "Media and connected product experiences",
+          "version": "0.1.0",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Media interfaces, Connected TV, physical and connected product control. Transferable design themes only; detailed production, player, hardware and safety requirements remain specialist.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-ED02",
+            "SRC-ED06",
+            "SRC-MM03",
+            "B3-REF-22",
+            "B3-REF-23",
+            "B3-REF-24",
+            "B3-REF-25"
+          ],
+          "editorial_decisions": [
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-11",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-19",
+      "path": "applications/immersive-and-spatial-experiences/experience-application.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Immersive and spatial experience design",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-19",
+          "title": "Immersive and spatial experience design",
+          "version": "0.1.0",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "VR, XR, AR and mixed experiences; application bridge only. The independent specialist handbook owns detailed design, safety, research, platform and testing guidance.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-KB02",
+            "SRC-MM03",
+            "B3-REF-26",
+            "B3-REF-27",
+            "B3-REF-28"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "LGIR+S (owning specialist draft)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-20",
+      "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md",
+      "chunks": 47,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Inclusive Digital Service Outcome Dataset (IDSO)",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "outcome_framework",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-20",
+          "title": "Inclusive Digital Service Outcome Dataset (IDSO)",
+          "version": "0.1.0",
+          "content_type": "outcome_framework",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Digital products, services, websites, applications, platforms, content, transactions, support channels and connected customer journeys; Layer 2 organisational design and research only.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-ED14",
+            "SRC-ED19",
+            "SRC-ED08",
+            "B2-REF-07",
+            "B2-REF-09"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-11",
+            "ED-12",
+            "ED-13",
+            "ED-15",
+            "ED-16",
+            "ED-18",
+            "ED-19"
+          ],
+          "framework_references": [
+            "IDSO-01–20 (source v1.0; original IDs and outcome record content retained)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome",
+          "source_framework_version": "1.0",
+          "source_framework_status": "Canonical inclusive-outcome framework in source repo; proposed migrated copy",
+          "canonical_layer": "Layer 2",
+          "authority_type": "Organisational design and research framework",
+          "legal_status": "Not legislation, a technical standard, a conformity statement, or legal advice",
+          "retrieval_unit": "Each source IDSO record and governance section with definition and limits"
+        }
+      }
+    },
+    {
+      "source_id": "DT-21",
+      "path": "outcomes-and-evidence/measurement/meaningful-measurement.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Meaningful measurement of design and experiences",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "evidence_guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-21",
+          "title": "Meaningful measurement of design and experiences",
+          "version": "0.1.0",
+          "content_type": "evidence_guidance",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Product, service, brand and experience measurement; no universal targets, validated questionnaire, legal assessment or market impact forecast.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-KB03",
+            "SRC-KB01",
+            "SRC-KB06",
+            "SRC-ED14",
+            "B2-REF-02",
+            "B2-REF-01",
+            "B2-REF-07",
+            "B2-REF-05",
+            "B2-REF-12"
+          ],
+          "editorial_decisions": [
+            "ED-04",
+            "ED-05",
+            "ED-06",
+            "ED-07",
+            "ED-12",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "IDSO-01–20",
+            "SX01–SX09 (source local categories)",
+            "POURS (proposed)",
+            "Section VII functional lenses (research use)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-22",
+      "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Assessment, evidence and claims",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "evidence_guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-22",
+          "title": "Assessment, evidence and claims",
+          "version": "0.1.0",
+          "content_type": "evidence_guidance",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Evidence governance for design and research; not a legal evaluation method, new controlled vocabulary, or approval of a specific product or claim.",
+          "source_map": "../../sources/batch-02-source-map.json",
+          "source_ids": [
+            "SRC-KB03",
+            "SRC-KB06",
+            "SRC-KB07",
+            "SRC-ED08",
+            "SRC-ED14",
+            "B2-REF-02",
+            "B2-REF-06",
+            "B2-REF-08",
+            "B2-REF-09",
+            "B2-REF-13"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-09",
+            "ED-11",
+            "ED-12",
+            "ED-13",
+            "ED-16",
+            "ED-17",
+            "ED-18",
+            "ED-19"
+          ],
+          "framework_references": [
+            "IDSO Layer 2 (source vocabulary)",
+            "POURS (proposed, distinct SX categories)",
+            "Terminology and Principles (scoped proposal)",
+            "Synchronistic Design (separate model states)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-23",
+      "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Synchronistic Design: the operating cycle",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "operating_model",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-23",
+          "title": "Synchronistic Design: the operating cycle",
+          "version": "0.1.1",
+          "content_type": "operating_model",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Implementation-agnostic proposed migration of the Synchronistic Design Formal Operating Model v0.1; not additional policy, authority, release permission or a validated orchestration system.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "SRC-KB04",
+            "SRC-SO02",
+            "SRC-KB05",
+            "SRC-ED15",
+            "B4-REF-01",
+            "B4-REF-06",
+            "B4-REF-07",
+            "B4-REF-09",
+            "B4-REF-17"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-03",
+            "ED-04",
+            "ED-05",
+            "ED-07",
+            "ED-09",
+            "ED-12",
+            "ED-13",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18",
+            "ED-19"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-24",
+      "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Governance, authority and decision rights",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "operating_model",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-24",
+          "title": "Governance, authority and decision rights",
+          "version": "0.1.0",
+          "content_type": "operating_model",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Proposed governance reasoning and source routing; not an adopted policy, legal interpretation, risk threshold or permission for agents to act.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "SRC-KB06",
+            "SRC-ED08",
+            "SRC-ED09",
+            "SRC-ED10",
+            "SRC-ED12",
+            "SRC-ED15",
+            "SRC-ED19",
+            "B4-REF-01",
+            "B4-REF-03",
+            "B4-REF-04",
+            "B4-REF-07",
+            "B4-REF-09",
+            "B4-REF-11",
+            "B4-REF-12",
+            "B4-REF-18",
+            "B4-REF-19"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-09",
+            "ED-11",
+            "ED-12",
+            "ED-13",
+            "ED-16",
+            "ED-18",
+            "ED-19"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-25",
+      "path": "operating-model/organisational-adapters/design-governance-and-capability.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Design leadership, organisational adapters and capability",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "operating_model",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-25",
+          "title": "Design leadership, organisational adapters and capability",
+          "version": "0.1.0",
+          "content_type": "operating_model",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Proposed design-led application of five source adapters; not a substitute for adopting policy, governance, programme plans or an organisational maturity assessment.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "SRC-ED09",
+            "SRC-ED10",
+            "SRC-ED12",
+            "SRC-ED11",
+            "B4-REF-06",
+            "B4-REF-07",
+            "B4-REF-08",
+            "B4-REF-12",
+            "B4-REF-14",
+            "B4-REF-20",
+            "B4-REF-21",
+            "B4-REF-22"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-07",
+            "ED-08",
+            "ED-10",
+            "ED-11",
+            "ED-13",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-26",
+      "path": "operating-model/maturity-and-development/multimodal-maturity.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Multimodal design maturity and development",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "operating_model",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-26",
+          "title": "Multimodal design maturity and development",
+          "version": "0.1.0",
+          "content_type": "operating_model",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Proposed faithful migration of the Multimodal Inclusive Design Maturity Model; developmental reflection, not validated maturity scale, compliance assessment, outcome or ranking.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-MM01",
+            "SRC-ED16"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-11",
+            "ED-13",
+            "ED-14",
+            "ED-16"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)",
+            "Multimodal Design Maturity Model (reflection)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-27",
+      "path": "playbooks/design-execution/design-brief-and-review.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Design execution playbook: from brief to evaluation",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_playbook",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-27",
+          "title": "Design execution playbook: from brief to evaluation",
+          "version": "0.1.0",
+          "content_type": "design_playbook",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Human- or AI-assisted design briefs, concepts, requirements, content, prototypes, critique and bounded implementation proposals; not authority to modify a live service or manufacture evidence.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-PD07",
+            "SRC-MM02",
+            "SRC-KB02",
+            "SRC-KB06",
+            "SRC-KB07",
+            "SRC-ED11",
+            "SRC-ED16",
+            "SRC-ED20",
+            "B4-REF-08",
+            "B4-REF-17"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-28",
+      "path": "playbooks/process-design/process-and-journey.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Process design playbook: journeys, handoffs and continuity",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_playbook",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-28",
+          "title": "Process design playbook: journeys, handoffs and continuity",
+          "version": "0.1.0",
+          "content_type": "design_playbook",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Design of service, customer, employee and delivery processes; no new mandatory lifecycle, legal requirements, approved operating workflow or permission for automation.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "SRC-MM02",
+            "B4-REF-06",
+            "B4-REF-09",
+            "B4-REF-11",
+            "B4-REF-17",
+            "B4-REF-20",
+            "B4-REF-05"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-03",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-13",
+            "ED-14",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-29",
+      "path": "templates/design-and-evidence-records.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Reusable design, alignment and evidence records",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "working_template",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-29",
+          "title": "Reusable design, alignment and evidence records",
+          "version": "0.1.1",
+          "content_type": "working_template",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Informative blank human-readable working templates; not validated JSON schemas, active constitutional objects, real evidence, adopted decisions or permissions. Use controlled organisational systems for project data.",
+          "source_map": "../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "SRC-PD07",
+            "SRC-ED20",
+            "B4-REF-01",
+            "B4-REF-02",
+            "B4-REF-03",
+            "B4-REF-04",
+            "B4-REF-11",
+            "B4-REF-17",
+            "B4-REF-21"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-12",
+            "ED-13",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "blank_working_templates_not_validated_objects"
+        }
+      }
+    },
+    {
+      "source_id": "DT-30",
+      "path": "examples/paired-perspective-and-design-exercises.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Paired design perspectives and practical exercises",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "illustrative_example",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-30",
+          "title": "Paired design perspectives and practical exercises",
+          "version": "0.1.0",
+          "content_type": "illustrative_example",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Illustrative teaching and desk-review hypotheses only; no participant testimony, simulation of disability, validated persona, research findings or tested service.",
+          "source_map": "../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-PD04",
+            "SRC-PD05",
+            "SRC-PD06",
+            "SRC-PD07",
+            "B4-REF-20"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-05",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "illustrative_not_observed"
+        }
+      }
+    },
+    {
+      "source_id": "DT-31",
+      "path": "applications/games-and-play/experience-application.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Games and play: meaningful challenge, enjoyment and participation",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-31",
+          "title": "Games and play: meaningful challenge, enjoyment and participation",
+          "version": "0.1.0",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Digital, physical, tabletop, social, spatial and mixed games. Specialist games design and player evidence remain with the independent owner.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "SRC-PD01",
+            "SRC-KB06",
+            "B3-REF-18",
+            "B3-REF-19",
+            "B3-REF-20",
+            "B3-REF-21"
+          ],
+          "editorial_decisions": [
+            "ED-02",
+            "ED-04",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-09",
+            "ED-12",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "LGIR+S (owning specialist draft)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-32",
+      "path": "applications/people-and-agents/experience-application.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Designing experiences for people and their agents",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_application",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-32",
+          "title": "Designing experiences for people and their agents",
+          "version": "0.1.1",
+          "content_type": "design_application",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Human and agent-mediated products, services and shared activities; a design application of the owning draft LGIR+S, not a new criterion set, a validated conformance scheme or authorisation to act.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "B3-REF-29",
+            "B3-REF-30",
+            "B3-REF-41",
+            "B3-REF-31",
+            "B3-REF-32",
+            "B3-REF-33",
+            "B3-REF-37",
+            "REF-08"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "LGIR+S (owning specialist draft)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-33",
+      "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Learning, monitoring, complaints and recovery",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "evidence_guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-33",
+          "title": "Learning, monitoring, complaints and recovery",
+          "version": "0.1.0",
+          "content_type": "evidence_guidance",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Products, services, brand experiences and cross-channel operations; not an incident response policy, formal complaint rule, universal response time or service-level guarantee.",
+          "source_map": "../../sources/batch-03-source-map.json",
+          "source_ids": [
+            "B3-REF-11",
+            "B3-REF-02",
+            "B3-REF-34",
+            "B3-REF-36",
+            "B3-REF-12"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-06",
+            "ED-07",
+            "ED-08",
+            "ED-10",
+            "ED-14",
+            "ED-15",
+            "ED-16",
+            "ED-17",
+            "ED-18",
+            "ED-04"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    },
+    {
+      "source_id": "DT-34",
+      "path": "playbooks/governance/design-governance.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Governance playbook: strategy, policy, evidence and decisions",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_playbook",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "asset_id": "DT-34",
+          "title": "Governance playbook: strategy, policy, evidence and decisions",
+          "version": "0.1.1",
+          "content_type": "design_playbook",
+          "status": "draft_for_review",
+          "owner": "Double FW",
+          "language": "en-GB",
+          "license": "MIT",
+          "default_retrieval": false,
+          "scope": "Agent-assisted or human governance preparation for design-led organisational processes; not adopted policy, spending approval, release decision, legal advice, waiver or autonomous authority.",
+          "source_map": "../../sources/batch-04-source-map.json",
+          "source_ids": [
+            "SRC-SO01",
+            "B4-REF-01",
+            "B4-REF-03",
+            "B4-REF-06",
+            "B4-REF-07",
+            "B4-REF-09",
+            "B4-REF-10",
+            "B4-REF-12",
+            "B4-REF-13",
+            "B4-REF-14",
+            "B4-REF-15",
+            "B4-REF-16",
+            "B4-REF-19",
+            "B4-REF-20"
+          ],
+          "editorial_decisions": [
+            "ED-01",
+            "ED-02",
+            "ED-04",
+            "ED-07",
+            "ED-09",
+            "ED-11",
+            "ED-12",
+            "ED-13",
+            "ED-16",
+            "ED-17",
+            "ED-18",
+            "ED-19"
+          ],
+          "framework_references": [
+            "Rams (interpretive adaptation)",
+            "POURS (proposed)",
+            "Synchronistic Design (source v0.1 draft)",
+            "Terminology and Principles (pinned proposed adoption)"
+          ],
+          "evidence_status": "source_grounded_guidance_not_validated_outcome"
+        }
+      }
+    }
+  ]
+}

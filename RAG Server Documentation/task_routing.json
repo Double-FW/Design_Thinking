@@ -1,0 +1,1198 @@
+[
+  {
+    "task": "Prepare a design brief, concept, specification, critique or bounded change",
+    "route_id": "design_execution",
+    "aliases": [
+      "design",
+      "design brief",
+      "design execution",
+      "prototype",
+      "design review",
+      "design concept",
+      "opportunity identification",
+      "creative concept",
+      "visual design",
+      "design critique",
+      "ai-assisted design execution",
+      "design requirements",
+      "implementation brief"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-27",
+        "path": "playbooks/design-execution/design-brief-and-review.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-03",
+        "path": "foundations/human-reality/needs-preferences-and-context.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-07",
+        "path": "methodology/design-practice/from-intent-to-design.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-29",
+        "path": "templates/design-and-evidence-records.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-02",
+        "path": "foundations/good-design/indifference-and-design-responsibility.md"
+      },
+      {
+        "source_id": "DT-14",
+        "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      }
+    ],
+    "required_context": [
+      "purpose",
+      "affected_people_and_context",
+      "actual_promise",
+      "constraints_and_permission"
+    ],
+    "limitations": "Draft alternatives, meaning/action/state map, evaluation and review plan; no implementation permission or observed outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Design a whole journey, process, handoff or recovery",
+    "route_id": "process_design",
+    "aliases": [
+      "design",
+      "process design",
+      "service design",
+      "handoff",
+      "journey",
+      "operating model",
+      "service journey",
+      "process mapping"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-28",
+        "path": "playbooks/process-design/process-and-journey.md"
+      },
+      {
+        "source_id": "DT-14",
+        "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+      },
+      {
+        "source_id": "DT-23",
+        "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+      },
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      },
+      {
+        "source_id": "DT-17",
+        "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+      },
+      {
+        "source_id": "DT-33",
+        "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md"
+      },
+      {
+        "source_id": "DT-29",
+        "path": "templates/design-and-evidence-records.md"
+      },
+      {
+        "source_id": "DT-03",
+        "path": "foundations/human-reality/needs-preferences-and-context.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      }
+    ],
+    "required_context": [
+      "human_goal",
+      "current_and_proposed_process",
+      "people_and_context",
+      "owners_and_state"
+    ],
+    "limitations": "Verify actual handoff state and choice; a diagram or transmission is not an accepted handoff.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Design strategy, governance, policy, authority and decisions",
+    "route_id": "governance",
+    "aliases": [
+      "design",
+      "governance",
+      "strategy",
+      "policy",
+      "release decision",
+      "exception",
+      "design strategy",
+      "design leadership",
+      "design charter",
+      "design policy"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-34",
+        "path": "playbooks/governance/design-governance.md"
+      },
+      {
+        "source_id": "DT-24",
+        "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+      },
+      {
+        "source_id": "DT-02",
+        "path": "foundations/good-design/indifference-and-design-responsibility.md"
+      },
+      {
+        "source_id": "DT-23",
+        "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+      },
+      {
+        "source_id": "DT-25",
+        "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+      },
+      {
+        "source_id": "DT-26",
+        "path": "operating-model/maturity-and-development/multimodal-maturity.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-29",
+        "path": "templates/design-and-evidence-records.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-14",
+        "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      }
+    ],
+    "required_context": [
+      "scope_and_decision",
+      "actual_authority",
+      "affected_people",
+      "evidence"
+    ],
+    "limitations": "Separate source authority, evidence, actual delegation and approval; no fabricated approval or waiver.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Brand expression, actual values and emotional resonance",
+    "route_id": "brand",
+    "aliases": [
+      "branding",
+      "brand",
+      "brand values",
+      "emotional resonance",
+      "customer trust",
+      "brand strategy",
+      "identity design",
+      "aesthetic design",
+      "brand experience"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-17",
+        "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+      },
+      {
+        "source_id": "DT-08",
+        "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+      },
+      {
+        "source_id": "DT-21",
+        "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-11",
+        "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+      },
+      {
+        "source_id": "DT-33",
+        "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md"
+      }
+    ],
+    "required_context": [
+      "approved_brand_values",
+      "audience_and_context",
+      "meaning_and_behaviour",
+      "evidence"
+    ],
+    "limitations": "Preserve character and meaningful expression; evidence of emotional response is distinct from functional or technical evidence.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Meaning, modality choice, transitions and user preference",
+    "route_id": "multimodal",
+    "aliases": [
+      "multimodal",
+      "multimodality",
+      "modality",
+      "input and output",
+      "preferences",
+      "multimodal design",
+      "multimodal experience design"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-03",
+        "path": "foundations/human-reality/needs-preferences-and-context.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      },
+      {
+        "source_id": "DT-12",
+        "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-07",
+        "path": "methodology/design-practice/from-intent-to-design.md"
+      }
+    ],
+    "required_context": [
+      "task",
+      "context",
+      "essential_meaning_and_actions",
+      "supported_modes"
+    ],
+    "limitations": "Appropriate modes, not universal redundancy; do not assume diagnoses, capability or support.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Reading, typography, language, content and semantics",
+    "route_id": "reading_content",
+    "aliases": [
+      "reading",
+      "typography",
+      "content",
+      "semantics",
+      "navigation",
+      "information design",
+      "content design",
+      "communication design",
+      "reading experience"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-11",
+        "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+      },
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-12",
+        "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+      },
+      {
+        "source_id": "DT-21",
+        "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      }
+    ],
+    "required_context": [
+      "purpose",
+      "language_and_script",
+      "reading_context",
+      "preferences"
+    ],
+    "limitations": "No universally best font or size; evaluate comprehension, character, effort and adaptability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Interaction, forms, cognition and ethical choice",
+    "route_id": "interaction",
+    "aliases": [
+      "forms",
+      "interaction",
+      "usability",
+      "cognitive design",
+      "ethical choice",
+      "dark patterns",
+      "ux",
+      "interaction design",
+      "ux design",
+      "ethical interaction"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-12",
+        "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+      },
+      {
+        "source_id": "DT-15",
+        "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md"
+      },
+      {
+        "source_id": "DT-11",
+        "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-07",
+        "path": "methodology/design-practice/from-intent-to-design.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      }
+    ],
+    "required_context": [
+      "goal",
+      "states_and_actions",
+      "contexts_and_routes",
+      "constraints"
+    ],
+    "limitations": "Preserve consent, correction, refusal, recovery and expected behaviour; do not infer deceptive intent.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Product/service architecture and physical or connected control",
+    "route_id": "product_service",
+    "aliases": [
+      "product design",
+      "service architecture",
+      "connected product",
+      "physical controls",
+      "product and service design",
+      "product architecture"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      },
+      {
+        "source_id": "DT-18",
+        "path": "applications/media-and-connected-products/experience-application.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      },
+      {
+        "source_id": "DT-28",
+        "path": "playbooks/process-design/process-and-journey.md"
+      }
+    ],
+    "required_context": [
+      "purpose",
+      "conditions_and_context",
+      "capabilities",
+      "supported_technologies"
+    ],
+    "limitations": "Preserve meaningful challenge and capability; use appropriate specialist safety and technical owners.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Web and mobile experiences and relevant technical requirements",
+    "route_id": "web_mobile",
+    "aliases": [
+      "web",
+      "mobile",
+      "responsive",
+      "touch"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-16",
+        "path": "applications/web-and-mobile/experience-application.md"
+      },
+      {
+        "source_id": "DT-12",
+        "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-11",
+        "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      }
+    ],
+    "required_context": [
+      "platform_and_version",
+      "task",
+      "contexts",
+      "applicable_requirements"
+    ],
+    "limitations": "Local source labels are not automatically external obligations; exact safety and technical threshold authority stays separate.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Commercial experience, complete customer relationship and retail",
+    "route_id": "commercial",
+    "aliases": [
+      "retail",
+      "shopping",
+      "customer journey",
+      "customer lifecycle",
+      "checkout",
+      "customer experience",
+      "commercial experience"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-17",
+        "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+      },
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-15",
+        "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md"
+      },
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      },
+      {
+        "source_id": "DT-28",
+        "path": "playbooks/process-design/process-and-journey.md"
+      },
+      {
+        "source_id": "DT-33",
+        "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md"
+      }
+    ],
+    "required_context": [
+      "actual_customer_goal",
+      "brand_promise",
+      "lifecycle_stage",
+      "available_routes"
+    ],
+    "limitations": "Keep C00–C10 source identities and full relationship; assess value, trust, effort, autonomy and fulfilment, not conversion alone.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Media and connected experiences",
+    "route_id": "media",
+    "aliases": [
+      "media",
+      "video",
+      "streaming",
+      "connected tv"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-18",
+        "path": "applications/media-and-connected-products/experience-application.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      }
+    ],
+    "required_context": [
+      "creative_intent",
+      "audience_and_context",
+      "content_and_controls"
+    ],
+    "limitations": "Meaning and expressive quality, not identical channels. Route detailed media/physical methods to owner.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Games and play",
+    "route_id": "games",
+    "aliases": [
+      "games",
+      "play",
+      "gaming",
+      "player"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-31",
+        "path": "applications/games-and-play/experience-application.md"
+      },
+      {
+        "source_id": "DT-15",
+        "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-17",
+        "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+      }
+    ],
+    "required_context": [
+      "player_intent",
+      "meaningful_challenge",
+      "context",
+      "participation_choices"
+    ],
+    "limitations": "Preserve challenge/enjoyment, choice and fairness; incidental barriers and monetisation require review.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "VR, XR, AR and spatial design",
+    "route_id": "immersive",
+    "aliases": [
+      "xr",
+      "vr",
+      "ar",
+      "immersive",
+      "spatial"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-19",
+        "path": "applications/immersive-and-spatial-experiences/experience-application.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-32",
+        "path": "applications/people-and-agents/experience-application.md"
+      }
+    ],
+    "required_context": [
+      "experience_purpose",
+      "device_and_environment",
+      "interaction_and_safety_scope"
+    ],
+    "limitations": "No exposure to known hazardous stimuli; no simulated safety evidence or universal technical rules.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Experience for people and their agents (LGIR+S draft)",
+    "route_id": "human_agent",
+    "aliases": [
+      "agentic experience",
+      "human agent",
+      "delegation",
+      "agents",
+      "lgir+s",
+      "people and agents",
+      "agentic design",
+      "human-agent experience"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-32",
+        "path": "applications/people-and-agents/experience-application.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-24",
+        "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+      },
+      {
+        "source_id": "DT-23",
+        "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-14",
+        "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+      },
+      {
+        "source_id": "DT-08",
+        "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+      }
+    ],
+    "required_context": [
+      "human_goal",
+      "direct_and_agent_routes",
+      "authority_and_affected_people",
+      "environment"
+    ],
+    "limitations": "Owner LGIR+S candidate criteria remain draft; chosen help, affected-party rights, permission, actual state and recovery.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Accessible research, co-design and data-driven collective personas",
+    "route_id": "research",
+    "aliases": [
+      "research",
+      "co-design",
+      "persona",
+      "collective persona",
+      "simulated experience",
+      "user research",
+      "audience understanding",
+      "user research and co-design",
+      "data-driven collective persona"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-08",
+        "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+      },
+      {
+        "source_id": "DT-03",
+        "path": "foundations/human-reality/needs-preferences-and-context.md"
+      },
+      {
+        "source_id": "DT-21",
+        "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+      },
+      {
+        "source_id": "DT-09",
+        "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+      },
+      {
+        "source_id": "DT-30",
+        "path": "examples/paired-perspective-and-design-exercises.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      }
+    ],
+    "required_context": [
+      "decision_question",
+      "real_evidence_or_gap",
+      "functional_needs_and_context",
+      "privacy_and_participation"
+    ],
+    "limitations": "Generated responses never supply new participant evidence; actual group measures/sample/uncertainty are essential.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Comparable experience, meaningful outcomes and measurement",
+    "route_id": "comparison",
+    "aliases": [
+      "comparison",
+      "equivalence",
+      "idso",
+      "measurement",
+      "satisfaction",
+      "outcomes",
+      "comparative evaluation",
+      "outcome measurement",
+      "comparable experience"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-09",
+        "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      },
+      {
+        "source_id": "DT-20",
+        "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md"
+      },
+      {
+        "source_id": "DT-21",
+        "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      }
+    ],
+    "required_context": [
+      "task_and_context",
+      "comparison_groups",
+      "dimensions_and_measures",
+      "actual_evidence"
+    ],
+    "limitations": "Same endpoint or positive aggregate is not equivalence; preserve failures, gaps, dimensions and source statuses.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Technical evidence, findings, bounded claims and requirements",
+    "route_id": "assurance",
+    "aliases": [
+      "qa",
+      "assurance",
+      "assessment",
+      "compliance",
+      "technical evidence"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-20",
+        "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md"
+      },
+      {
+        "source_id": "DT-24",
+        "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+      },
+      {
+        "source_id": "DT-16",
+        "path": "applications/web-and-mobile/experience-application.md"
+      },
+      {
+        "source_id": "DT-09",
+        "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      }
+    ],
+    "required_context": [
+      "scope_and_version",
+      "authority",
+      "actual_procedure_and_evidence",
+      "decision"
+    ],
+    "limitations": "Technical pass is not whole experience, legal conclusion or release. Route specialist applicability/testing; owner decides.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Monitoring, complaints, recovery and improvement",
+    "route_id": "learning",
+    "aliases": [
+      "feedback",
+      "complaints",
+      "recovery",
+      "monitoring",
+      "continuous improvement",
+      "learning and improvement",
+      "continuous learning"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-33",
+        "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md"
+      },
+      {
+        "source_id": "DT-23",
+        "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+      },
+      {
+        "source_id": "DT-21",
+        "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+      },
+      {
+        "source_id": "DT-17",
+        "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+      },
+      {
+        "source_id": "DT-25",
+        "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      }
+    ],
+    "required_context": [
+      "actual_signal",
+      "purpose_and_context",
+      "owners",
+      "evidence_and_review"
+    ],
+    "limitations": "Investigate underlying barriers and actual outcomes; absence of complaint or a closed case is not satisfaction.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Multimodal capability and development reflection",
+    "route_id": "maturity",
+    "aliases": [
+      "maturity",
+      "capability",
+      "leadership",
+      "capability development",
+      "coaching"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-26",
+        "path": "operating-model/maturity-and-development/multimodal-maturity.md"
+      },
+      {
+        "source_id": "DT-25",
+        "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+      },
+      {
+        "source_id": "DT-23",
+        "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+      },
+      {
+        "source_id": "DT-34",
+        "path": "playbooks/governance/design-governance.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      }
+    ],
+    "required_context": [
+      "team_and_scope",
+      "period",
+      "actual_evidence_by_dimension",
+      "owners"
+    ],
+    "limitations": "Five levels and seven separate dimensions; no aggregate score or conformity conclusion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Teach, critique and apply good design philosophy and analytical exercises",
+    "route_id": "education",
+    "aliases": [
+      "design education",
+      "education",
+      "teach design",
+      "rams",
+      "design philosophy",
+      "design training",
+      "design workshop"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-02",
+        "path": "foundations/good-design/indifference-and-design-responsibility.md"
+      },
+      {
+        "source_id": "DT-03",
+        "path": "foundations/human-reality/needs-preferences-and-context.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-07",
+        "path": "methodology/design-practice/from-intent-to-design.md"
+      },
+      {
+        "source_id": "DT-14",
+        "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+      },
+      {
+        "source_id": "DT-30",
+        "path": "examples/paired-perspective-and-design-exercises.md"
+      }
+    ],
+    "required_context": [
+      "learning_purpose",
+      "audience_and_context",
+      "experience_or_example",
+      "participation_preferences"
+    ],
+    "limitations": "Prepare source-grounded training and labelled exercises; no simulated participant or universal experience claim.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Prepare traceable design and outcome requirements for procurement, supplier selection, renewal or acceptance review",
+    "route_id": "procurement",
+    "aliases": [
+      "procurement",
+      "supplier requirements",
+      "supplier evaluation",
+      "supplier selection",
+      "supplier renewal",
+      "procurement brief",
+      "acceptance requirements"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-34",
+        "path": "playbooks/governance/design-governance.md"
+      },
+      {
+        "source_id": "DT-13",
+        "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+      },
+      {
+        "source_id": "DT-05",
+        "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+      },
+      {
+        "source_id": "DT-20",
+        "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-24",
+        "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+      },
+      {
+        "source_id": "DT-25",
+        "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+      },
+      {
+        "source_id": "DT-28",
+        "path": "playbooks/process-design/process-and-journey.md"
+      },
+      {
+        "source_id": "DT-29",
+        "path": "templates/design-and-evidence-records.md"
+      }
+    ],
+    "required_context": [
+      "intended_outcomes_and_people",
+      "product_and_supplier_scope",
+      "actual_promise_and_requirements",
+      "integration_and_acceptance_evidence",
+      "decision_owner_and_permission"
+    ],
+    "limitations": "Draft requirements, evidence questions and options; do not treat supplier claims as verified delivery, sign contracts, accept risk or approve release.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Translate experience goals into maintainable design and brand-system assets, state contracts and acceptance evidence",
+    "route_id": "design_system",
+    "aliases": [
+      "design systems",
+      "design system",
+      "brand system",
+      "pattern library",
+      "component requirements",
+      "design tokens",
+      "system stewardship"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-25",
+        "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+      },
+      {
+        "source_id": "DT-27",
+        "path": "playbooks/design-execution/design-brief-and-review.md"
+      },
+      {
+        "source_id": "DT-01",
+        "path": "foundations/good-design/rams-multimodal-principles.md"
+      },
+      {
+        "source_id": "DT-04",
+        "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+      },
+      {
+        "source_id": "DT-06",
+        "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+      },
+      {
+        "source_id": "DT-10",
+        "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+      },
+      {
+        "source_id": "DT-11",
+        "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+      },
+      {
+        "source_id": "DT-12",
+        "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+      },
+      {
+        "source_id": "DT-16",
+        "path": "applications/web-and-mobile/experience-application.md"
+      },
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-33",
+        "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md"
+      }
+    ],
+    "required_context": [
+      "system_scope_and_consumers",
+      "intended_meaning_and_behaviour",
+      "actual_brand_values_and_preferences",
+      "supported_platforms_and_states",
+      "version_evidence_and_owner"
+    ],
+    "limitations": "Propose versioned requirements, pattern behaviour, adaptation and evaluation; no generic component test establishes whole-experience outcomes or approves a release.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Plan curated guidance retrieval, traceable draft records and read-only interoperability",
+    "route_id": "knowledge_interop",
+    "aliases": [
+      "knowledge interoperability",
+      "knowledge system",
+      "rag",
+      "mcp",
+      "llm knowledge base",
+      "agent knowledge",
+      "retrieval architecture",
+      "knowledge graph"
+    ],
+    "start_with": [
+      {
+        "source_id": "DT-22",
+        "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+      },
+      {
+        "source_id": "DT-24",
+        "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+      },
+      {
+        "source_id": "DT-29",
+        "path": "templates/design-and-evidence-records.md"
+      },
+      {
+        "source_id": "DT-34",
+        "path": "playbooks/governance/design-governance.md"
+      }
+    ],
+    "required_context": [
+      "consumer_and_task",
+      "snapshot_and_retrieval_mode",
+      "authority_and_source_scope",
+      "data_permissions_and_review_owner"
+    ],
+    "limitations": "Follow draft local contracts and pinned constitutional dependencies; no approved production corpus, live service, training permission, object approval or deployment.",
+    "unresolved_paths": []
+  }
+]
