@@ -1,0 +1,3097 @@
+{
+  "title": "Batch 2 — Methodology, research and evidence section-level source map",
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "date": "2026-12-18",
+  "source_inventory": "../planning/source_inventory.json",
+  "locator_convention": "Append each locator fragment to its source_url; inclusive 1-based line ranges in the pinned Git blob. Repeated references are not independent evidence.",
+  "scope": "Seven draft assets. Routing-only source mappings are migration metadata, never independent guidance or participant evidence. Supporting source records retain their own status. No production data, deployment or source cutover.",
+  "records": [
+    {
+      "asset_id": "DT-06",
+      "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md",
+      "title": "Multimodal design: meaning, input, output and continuity",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Primary method; preserve meaning, choice, state, timing, effort, transitions and evaluation.",
+          "sections": [
+            {
+              "heading": "Purpose",
+              "start_line": 3,
+              "end_line": 10,
+              "locator": "#L3-L10"
+            },
+            {
+              "heading": "1. Start from human and contextual variability",
+              "start_line": 11,
+              "end_line": 16,
+              "locator": "#L11-L16"
+            },
+            {
+              "heading": "2. Map meaning before choosing channels",
+              "start_line": 17,
+              "end_line": 30,
+              "locator": "#L17-L30"
+            },
+            {
+              "heading": "3. Support meaningful input choice",
+              "start_line": 31,
+              "end_line": 42,
+              "locator": "#L31-L42"
+            },
+            {
+              "heading": "4. Design outputs and feedback for the task",
+              "start_line": 43,
+              "end_line": 52,
+              "locator": "#L43-L52"
+            },
+            {
+              "heading": "5. Images, audio, and media meaning",
+              "start_line": 53,
+              "end_line": 58,
+              "locator": "#L53-L58"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "7. Use familiar patterns and communicate interaction meaning",
+              "start_line": 65,
+              "end_line": 70,
+              "locator": "#L65-L70"
+            },
+            {
+              "heading": "8. Consider cognitive effort and emotional experience",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            },
+            {
+              "heading": "9. Apply the principles across contexts",
+              "start_line": 79,
+              "end_line": 87,
+              "locator": "#L79-L87"
+            },
+            {
+              "heading": "10. Research, evaluation, and iteration",
+              "start_line": 88,
+              "end_line": 93,
+              "locator": "#L88-L93"
+            },
+            {
+              "heading": "11. A practical design sequence",
+              "start_line": 94,
+              "end_line": 103,
+              "locator": "#L94-L103"
+            },
+            {
+              "heading": "AI-agent retrieval guidance",
+              "start_line": 104,
+              "end_line": 115,
+              "locator": "#L104-L115"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Connect interaction meaning, paired lenses and workflow.",
+          "sections": [
+            {
+              "heading": "Why affordances, signifiers and conventions belong at the foundation",
+              "start_line": 29,
+              "end_line": 77,
+              "locator": "#L29-L77"
+            },
+            {
+              "heading": "Two UX lenses: related questions, different evidence",
+              "start_line": 78,
+              "end_line": 95,
+              "locator": "#L78-L95"
+            },
+            {
+              "heading": "Typography is part of interaction design",
+              "start_line": 96,
+              "end_line": 113,
+              "locator": "#L96-L113"
+            },
+            {
+              "heading": "A practical UX cycle",
+              "start_line": 114,
+              "end_line": 227,
+              "locator": "#L114-L227"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB02",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+          "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve protection families; detailed platform requirements deferred; authority/safety not inferred from wording.",
+          "sections": [
+            {
+              "heading": "Foundational Principles",
+              "start_line": 46,
+              "end_line": 63,
+              "locator": "#L46-L63"
+            },
+            {
+              "heading": "Audio and Video",
+              "start_line": 64,
+              "end_line": 145,
+              "locator": "#L64-L145"
+            },
+            {
+              "heading": "Design Requirements",
+              "start_line": 146,
+              "end_line": 325,
+              "locator": "#L146-L325"
+            },
+            {
+              "heading": "Editorial and Content",
+              "start_line": 326,
+              "end_line": 371,
+              "locator": "#L326-L371"
+            },
+            {
+              "heading": "Focus and Navigation",
+              "start_line": 372,
+              "end_line": 429,
+              "locator": "#L372-L429"
+            },
+            {
+              "heading": "Structural Requirements",
+              "start_line": 430,
+              "end_line": 459,
+              "locator": "#L430-L459"
+            },
+            {
+              "heading": "Text Equivalents",
+              "start_line": 460,
+              "end_line": 504,
+              "locator": "#L460-L504"
+            },
+            {
+              "heading": "Implementation Recommendations",
+              "start_line": 505,
+              "end_line": 513,
+              "locator": "#L505-L513"
+            },
+            {
+              "heading": "Outcome-Based Validation",
+              "start_line": 514,
+              "end_line": 525,
+              "locator": "#L514-L525"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-MM04",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+          "git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Use structural semantics as meaning lens; detailed structural asset later.",
+          "sections": [
+            {
+              "heading": "1. Structure communicates meaning and orientation",
+              "start_line": 9,
+              "end_line": 16,
+              "locator": "#L9-L16"
+            },
+            {
+              "heading": "5. Navigation and route changes",
+              "start_line": 38,
+              "end_line": 49,
+              "locator": "#L38-L49"
+            },
+            {
+              "heading": "6. Roles, states, and interaction meaning",
+              "start_line": 50,
+              "end_line": 55,
+              "locator": "#L50-L55"
+            },
+            {
+              "heading": "7. Structure across modalities",
+              "start_line": 56,
+              "end_line": 61,
+              "locator": "#L56-L61"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED16",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "5424bbd73e85ed8b88c000e8c7c5aa4f95319f8a",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing metadata only; follow MM03/MM04 and retain distinct future assets.",
+          "sections": [
+            {
+              "heading": "Multimodal UX Design guidance moved",
+              "start_line": 1,
+              "end_line": 15,
+              "locator": "#L1-L15"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-03",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Cognitive Design Principles.md",
+          "git_blob_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Cognitive%20Design%20Principles.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning specialist links; preserve CP identities.",
+          "sections": [
+            {
+              "heading": "2. Affordances and Signifiers",
+              "start_line": 20,
+              "end_line": 27,
+              "locator": "#L20-L27"
+            },
+            {
+              "heading": "5. Redundancies",
+              "start_line": 46,
+              "end_line": 53,
+              "locator": "#L46-L53"
+            },
+            {
+              "heading": "9. Feedback and Notification",
+              "start_line": 78,
+              "end_line": 85,
+              "locator": "#L78-L85"
+            },
+            {
+              "heading": "10. User Control and Choice",
+              "start_line": 86,
+              "end_line": 93,
+              "locator": "#L86-L93"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-04",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "glossary/foundations.md",
+          "git_blob_sha": "d946d31f30109503acba107fffb8ad0ac97f4d0f",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Scoped terminology, not blanket adoption.",
+          "sections": [
+            {
+              "heading": "Access need",
+              "start_line": 152,
+              "end_line": 171,
+              "locator": "#L152-L171"
+            },
+            {
+              "heading": "Preference",
+              "start_line": 172,
+              "end_line": 191,
+              "locator": "#L172-L191"
+            },
+            {
+              "heading": "Comparable experience",
+              "start_line": 108,
+              "end_line": 129,
+              "locator": "#L108-L129"
+            },
+            {
+              "heading": "Equivalent experience",
+              "start_line": 130,
+              "end_line": 151,
+              "locator": "#L130-L151"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "design_method",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-07",
+      "path": "methodology/design-practice/from-intent-to-design.md",
+      "title": "Design practice: from human intention to design",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-02",
+        "ED-05",
+        "ED-07",
+        "ED-10",
+        "ED-11",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Primary cycle, conceptual vocabulary, stems and workshop; retain human review.",
+          "sections": [
+            {
+              "heading": "Purpose",
+              "start_line": 3,
+              "end_line": 12,
+              "locator": "#L3-L12"
+            },
+            {
+              "heading": "The central UX question",
+              "start_line": 13,
+              "end_line": 28,
+              "locator": "#L13-L28"
+            },
+            {
+              "heading": "Why affordances, signifiers and conventions belong at the foundation",
+              "start_line": 29,
+              "end_line": 77,
+              "locator": "#L29-L77"
+            },
+            {
+              "heading": "Two UX lenses: related questions, different evidence",
+              "start_line": 78,
+              "end_line": 95,
+              "locator": "#L78-L95"
+            },
+            {
+              "heading": "Typography is part of interaction design",
+              "start_line": 96,
+              "end_line": 113,
+              "locator": "#L96-L113"
+            },
+            {
+              "heading": "A practical UX cycle",
+              "start_line": 114,
+              "end_line": 227,
+              "locator": "#L114-L227"
+            },
+            {
+              "heading": "Ten principles translated into UX practice",
+              "start_line": 265,
+              "end_line": 370,
+              "locator": "#L265-L370"
+            },
+            {
+              "heading": "Practical stems for briefs, research and design review",
+              "start_line": 371,
+              "end_line": 421,
+              "locator": "#L371-L421"
+            },
+            {
+              "heading": "AI-assisted UX review: useful analysis with visible limits",
+              "start_line": 422,
+              "end_line": 435,
+              "locator": "#L422-L435"
+            },
+            {
+              "heading": "A 45-minute multimodal design exercise",
+              "start_line": 436,
+              "end_line": 473,
+              "locator": "#L436-L473"
+            },
+            {
+              "heading": "Evidence, interpretation and limits",
+              "start_line": 474,
+              "end_line": 498,
+              "locator": "#L474-L498"
+            },
+            {
+              "heading": "The standard of care",
+              "start_line": 499,
+              "end_line": 506,
+              "locator": "#L499-L506"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-PD06",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Principles_First_Person_Sighted_Perspective.md",
+          "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Transfer practical lightweight research and iterative change; fuller research details DT-08.",
+          "sections": [
+            {
+              "heading": "13. I can choose a research method that fits the question",
+              "start_line": 278,
+              "end_line": 291,
+              "locator": "#L278-L291"
+            },
+            {
+              "heading": "14. I can learn from a few people without overstating the evidence",
+              "start_line": 292,
+              "end_line": 303,
+              "locator": "#L292-L303"
+            },
+            {
+              "heading": "15. I can test early and test unfinished work",
+              "start_line": 304,
+              "end_line": 320,
+              "locator": "#L304-L320"
+            },
+            {
+              "heading": "16. I write realistic tests without revealing the route",
+              "start_line": 321,
+              "end_line": 337,
+              "locator": "#L321-L337"
+            },
+            {
+              "heading": "17. I facilitate neutrally, but I do not have to remain silent",
+              "start_line": 338,
+              "end_line": 362,
+              "locator": "#L338-L362"
+            },
+            {
+              "heading": "18. I learn by observing directly",
+              "start_line": 363,
+              "end_line": 379,
+              "locator": "#L363-L379"
+            },
+            {
+              "heading": "19. I debrief promptly and prioritise carefully",
+              "start_line": 380,
+              "end_line": 395,
+              "locator": "#L380-L395"
+            },
+            {
+              "heading": "20. I look for the smallest effective change",
+              "start_line": 396,
+              "end_line": 409,
+              "locator": "#L396-L409"
+            },
+            {
+              "heading": "21. I keep reporting proportionate",
+              "start_line": 410,
+              "end_line": 417,
+              "locator": "#L410-L417"
+            },
+            {
+              "heading": "22. This approach helps me or the AI:",
+              "start_line": 418,
+              "end_line": 432,
+              "locator": "#L418-L432"
+            },
+            {
+              "heading": "23. Where I need to extend this methodology",
+              "start_line": 433,
+              "end_line": 449,
+              "locator": "#L433-L449"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED11",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Design_Practice.md",
+          "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Role and whole-experience practice; specific disciplines later.",
+          "sections": [
+            {
+              "heading": "Embedding Inclusion into Brand Values and Design Principles",
+              "start_line": 5,
+              "end_line": 25,
+              "locator": "#L5-L25"
+            },
+            {
+              "heading": "Inclusion as a Catalyst for Creativity",
+              "start_line": 26,
+              "end_line": 43,
+              "locator": "#L26-L43"
+            },
+            {
+              "heading": "Inclusive Design Questions as Strategic Tools",
+              "start_line": 44,
+              "end_line": 62,
+              "locator": "#L44-L62"
+            },
+            {
+              "heading": "The Emotional Dimension of Accessibility",
+              "start_line": 63,
+              "end_line": 81,
+              "locator": "#L63-L81"
+            },
+            {
+              "heading": "UX Writing and Inclusive Microcopy",
+              "start_line": 82,
+              "end_line": 100,
+              "locator": "#L82-L100"
+            },
+            {
+              "heading": "Content Design and Inclusive Journeys",
+              "start_line": 101,
+              "end_line": 119,
+              "locator": "#L101-L119"
+            },
+            {
+              "heading": "Information Design and Cognitive Clarity",
+              "start_line": 120,
+              "end_line": 137,
+              "locator": "#L120-L137"
+            },
+            {
+              "heading": "Inclusive Video Content Production",
+              "start_line": 138,
+              "end_line": 156,
+              "locator": "#L138-L156"
+            },
+            {
+              "heading": "Leadership in Inclusive Creative Direction",
+              "start_line": 157,
+              "end_line": 175,
+              "locator": "#L157-L175"
+            },
+            {
+              "heading": "Inclusive Communication Design",
+              "start_line": 176,
+              "end_line": 193,
+              "locator": "#L176-L193"
+            },
+            {
+              "heading": "Designers as Drivers of Inclusion",
+              "start_line": 213,
+              "end_line": 230,
+              "locator": "#L213-L230"
+            },
+            {
+              "heading": "Designing for Delight, Not Just Compliance",
+              "start_line": 231,
+              "end_line": 248,
+              "locator": "#L231-L248"
+            },
+            {
+              "heading": "Sustainable Accessibility Programmes",
+              "start_line": 249,
+              "end_line": 266,
+              "locator": "#L249-L266"
+            },
+            {
+              "heading": "Designing the Whole Experience",
+              "start_line": 267,
+              "end_line": 284,
+              "locator": "#L267-L284"
+            },
+            {
+              "heading": "Defining the intended audience and context",
+              "start_line": 285,
+              "end_line": 302,
+              "locator": "#L285-L302"
+            },
+            {
+              "heading": "Designing for a wide range of people",
+              "start_line": 303,
+              "end_line": 318,
+              "locator": "#L303-L318"
+            },
+            {
+              "heading": "Designing the Whole System",
+              "start_line": 319,
+              "end_line": 334,
+              "locator": "#L319-L334"
+            },
+            {
+              "heading": "Beyond Visual Design",
+              "start_line": 335,
+              "end_line": 350,
+              "locator": "#L335-L350"
+            },
+            {
+              "heading": "Core principle: design for inclusion with evidence",
+              "start_line": 351,
+              "end_line": 363,
+              "locator": "#L351-L363"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED13",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Design_Thinking.md",
+          "git_blob_sha": "d2685bc2c97ba7ec212a75e17fb6155ef8046529",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Thinking.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only; ED11 maintained source.",
+          "sections": [
+            {
+              "heading": "Inclusive Design Thinking — duplicate content route",
+              "start_line": 1,
+              "end_line": 6,
+              "locator": "#L1-L6"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED19",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "UX_Design_Organisational_Guidance.md",
+          "git_blob_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only; no mixed legacy checklist.",
+          "sections": [
+            {
+              "heading": "UX design organisational guidance — route",
+              "start_line": 1,
+              "end_line": 14,
+              "locator": "#L1-L14"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Decision and agent boundaries.",
+          "sections": [
+            {
+              "heading": "8. Governance across the product lifecycle",
+              "start_line": 285,
+              "end_line": 300,
+              "locator": "#L285-L300"
+            },
+            {
+              "heading": "9. Rules for AI-assisted UX systems",
+              "start_line": 301,
+              "end_line": 343,
+              "locator": "#L301-L343"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-03",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Cognitive Design Principles.md",
+          "git_blob_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Cognitive%20Design%20Principles.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Link specialist cognitive concepts, no redefinition.",
+          "sections": [
+            {
+              "heading": "1. Standard Elements",
+              "start_line": 12,
+              "end_line": 19,
+              "locator": "#L12-L19"
+            },
+            {
+              "heading": "2. Affordances and Signifiers",
+              "start_line": 20,
+              "end_line": 27,
+              "locator": "#L20-L27"
+            },
+            {
+              "heading": "6. Patterns",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            },
+            {
+              "heading": "7. Recognition Rather than Recall",
+              "start_line": 62,
+              "end_line": 69,
+              "locator": "#L62-L69"
+            },
+            {
+              "heading": "10. User Control and Choice",
+              "start_line": 86,
+              "end_line": 93,
+              "locator": "#L86-L93"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "design_method",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-08",
+      "path": "methodology/research-and-co-design/research-planning-and-participation.md",
+      "title": "Research, co-design and collective customer personas",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-04",
+        "ED-05",
+        "ED-06",
+        "ED-07",
+        "ED-10",
+        "ED-11",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD03",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Authored analytical lens, do not infer population findings.",
+          "sections": [
+            {
+              "heading": "User expectations, needs, preferences and outcomes from a congenitally blind perspective",
+              "start_line": 3,
+              "end_line": 16,
+              "locator": "#L3-L16"
+            },
+            {
+              "heading": "6. The comparisons that should guide decisions",
+              "start_line": 326,
+              "end_line": 361,
+              "locator": "#L326-L361"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-PD06",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Principles_First_Person_Sighted_Perspective.md",
+          "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Formative discovery and limits, neutral observation and iteration.",
+          "sections": [
+            {
+              "heading": "13. I can choose a research method that fits the question",
+              "start_line": 278,
+              "end_line": 291,
+              "locator": "#L278-L291"
+            },
+            {
+              "heading": "14. I can learn from a few people without overstating the evidence",
+              "start_line": 292,
+              "end_line": 303,
+              "locator": "#L292-L303"
+            },
+            {
+              "heading": "15. I can test early and test unfinished work",
+              "start_line": 304,
+              "end_line": 320,
+              "locator": "#L304-L320"
+            },
+            {
+              "heading": "16. I write realistic tests without revealing the route",
+              "start_line": 321,
+              "end_line": 337,
+              "locator": "#L321-L337"
+            },
+            {
+              "heading": "17. I facilitate neutrally, but I do not have to remain silent",
+              "start_line": 338,
+              "end_line": 362,
+              "locator": "#L338-L362"
+            },
+            {
+              "heading": "18. I learn by observing directly",
+              "start_line": 363,
+              "end_line": 379,
+              "locator": "#L363-L379"
+            },
+            {
+              "heading": "19. I debrief promptly and prioritise carefully",
+              "start_line": 380,
+              "end_line": 395,
+              "locator": "#L380-L395"
+            },
+            {
+              "heading": "20. I look for the smallest effective change",
+              "start_line": 396,
+              "end_line": 409,
+              "locator": "#L396-L409"
+            },
+            {
+              "heading": "21. I keep reporting proportionate",
+              "start_line": 410,
+              "end_line": 417,
+              "locator": "#L410-L417"
+            },
+            {
+              "heading": "23. Where I need to extend this methodology",
+              "start_line": 433,
+              "end_line": 449,
+              "locator": "#L433-L449"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Primary method selection, co-design and participation.",
+          "sections": [
+            {
+              "heading": "A practical UX cycle",
+              "start_line": 114,
+              "end_line": 227,
+              "locator": "#L114-L227"
+            },
+            {
+              "heading": "Co-design and meaningful participant influence",
+              "start_line": 228,
+              "end_line": 264,
+              "locator": "#L228-L264"
+            },
+            {
+              "heading": "Practical stems for briefs, research and design review",
+              "start_line": 371,
+              "end_line": 421,
+              "locator": "#L371-L421"
+            },
+            {
+              "heading": "Evidence, interpretation and limits",
+              "start_line": 474,
+              "end_line": 498,
+              "locator": "#L474-L498"
+            },
+            {
+              "heading": "AI-assisted UX review: useful analysis with visible limits",
+              "start_line": 422,
+              "end_line": 435,
+              "locator": "#L422-L435"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Needs-based recruitment and comparison, no diagnosis inference.",
+          "sections": [
+            {
+              "heading": "3. Designing around barriers rather than diagnoses",
+              "start_line": 144,
+              "end_line": 169,
+              "locator": "#L144-L169"
+            },
+            {
+              "heading": "6. Measuring comparative experience",
+              "start_line": 217,
+              "end_line": 253,
+              "locator": "#L217-L253"
+            },
+            {
+              "heading": "7. Research and testing methods",
+              "start_line": 254,
+              "end_line": 284,
+              "locator": "#L254-L284"
+            },
+            {
+              "heading": "9. Rules for AI-assisted UX systems",
+              "start_line": 301,
+              "end_line": 343,
+              "locator": "#L301-L343"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED04",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Codesign.md",
+          "git_blob_sha": "53e4391ac81191ae22aee247d50bfceec421e316",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Codesign.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only; PD07 is maintained destination.",
+          "sections": [
+            {
+              "heading": "Co-design guidance moved",
+              "start_line": 1,
+              "end_line": 8,
+              "locator": "#L1-L8"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB03",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Use data proportionately and disaggregate; no market claim.",
+          "sections": [
+            {
+              "heading": "4. Privacy and data are not an either/or choice",
+              "start_line": 169,
+              "end_line": 191,
+              "locator": "#L169-L191"
+            },
+            {
+              "heading": "7. The intersectionality of needs",
+              "start_line": 233,
+              "end_line": 252,
+              "locator": "#L233-L252"
+            },
+            {
+              "heading": "8. Focus on needs, without discarding demographics",
+              "start_line": 253,
+              "end_line": 277,
+              "locator": "#L253-L277"
+            },
+            {
+              "heading": "A practical measurement model",
+              "start_line": 278,
+              "end_line": 299,
+              "locator": "#L278-L299"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB01",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Accessibility Is Not Always Equal.md",
+          "git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Include socioeconomic and underserved contexts; no unverified numerical benchmarks.",
+          "sections": [
+            {
+              "heading": "The Biases of Accessibility Data",
+              "start_line": 405,
+              "end_line": 486,
+              "locator": "#L405-L486"
+            },
+            {
+              "heading": "Planning Approaches and Strategic Recommendations",
+              "start_line": 575,
+              "end_line": 750,
+              "locator": "#L575-L750"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED14",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+          "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "IDSO scope, original limits on synthetic research; ED-16 adds supported collective synthesis.",
+          "sections": [
+            {
+              "heading": "Population and context lenses",
+              "start_line": 420,
+              "end_line": 441,
+              "locator": "#L420-L441"
+            },
+            {
+              "heading": "Evidence model",
+              "start_line": 456,
+              "end_line": 491,
+              "locator": "#L456-L491"
+            },
+            {
+              "heading": "Synthetic personas and simulated evidence",
+              "start_line": 600,
+              "end_line": 611,
+              "locator": "#L600-L611"
+            },
+            {
+              "heading": "Stop conditions",
+              "start_line": 570,
+              "end_line": 584,
+              "locator": "#L570-L584"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-01",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+          "git_blob_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Brand_Values_and_Inclusive_Experience_Research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Real brand values, open inquiry, segmented evidence and limits.",
+          "sections": [
+            {
+              "heading": "Start with the organisation’s actual promise",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "An accessible study sequence",
+              "start_line": 49,
+              "end_line": 58,
+              "locator": "#L49-L58"
+            },
+            {
+              "heading": "Questions that avoid leading the answer",
+              "start_line": 59,
+              "end_line": 70,
+              "locator": "#L59-L70"
+            },
+            {
+              "heading": "Reporting, ownership and evidence limits",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            },
+            {
+              "heading": "Publication and model-training boundary",
+              "start_line": 79,
+              "end_line": 84,
+              "locator": "#L79-L84"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-02",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Satisfactory_Customer_Experience_Outcomes.md",
+          "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "SX local categories and denominators; maintain identifiers.",
+          "sections": [
+            {
+              "heading": "Outcomes and evidence",
+              "start_line": 19,
+              "end_line": 34,
+              "locator": "#L19-L34"
+            },
+            {
+              "heading": "Measurement plan",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-07",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/04-customer-outcomes-and-research.md",
+          "git_blob_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/04-customer-outcomes-and-research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Section VII a–k research lenses, distinct legal applicability, appropriate statistics.",
+          "sections": [
+            {
+              "heading": "Functional lenses and contextual needs",
+              "start_line": 19,
+              "end_line": 24,
+              "locator": "#L19-L24"
+            },
+            {
+              "heading": "Collect complementary evidence",
+              "start_line": 25,
+              "end_line": 32,
+              "locator": "#L25-L32"
+            },
+            {
+              "heading": "Measures and interpretation",
+              "start_line": 33,
+              "end_line": 45,
+              "locator": "#L33-L45"
+            },
+            {
+              "heading": "Findings outputs and next workflow",
+              "start_line": 46,
+              "end_line": 49,
+              "locator": "#L46-L49"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-11",
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+          "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+          "git_blob_sha": "2dea42d0df12f66d15af2b9900d98178cf1ae13f",
+          "source_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/CUSTOMER%20RESEARCH%20FRAMEWORK.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Possible structured outputs only, no implied data/reuse authority.",
+          "sections": [
+            {
+              "heading": "PERSONA EXTRACTION",
+              "start_line": 40,
+              "end_line": 47,
+              "locator": "#L40-L47"
+            },
+            {
+              "heading": "CUSTOMER INSIGHT EXTRACTION",
+              "start_line": 191,
+              "end_line": 198,
+              "locator": "#L191-L198"
+            },
+            {
+              "heading": "VOICE OF THE CUSTOMER DATASET",
+              "start_line": 199,
+              "end_line": 206,
+              "locator": "#L199-L206"
+            },
+            {
+              "heading": "TRAINING DATA OPPORTUNITIES",
+              "start_line": 175,
+              "end_line": 190,
+              "locator": "#L175-L190"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-12",
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+          "path": "Nothing_About_Us_Without_Us.md",
+          "git_blob_sha": "8ed4f412c00699f2f85522c3434181bbab56fa0c",
+          "source_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/Nothing_About_Us_Without_Us.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Mainstream inclusion, proportional/deliberate participation, data ethics.",
+          "sections": [
+            {
+              "heading": "3. Include people in ordinary research",
+              "start_line": 32,
+              "end_line": 60,
+              "locator": "#L32-L60"
+            },
+            {
+              "heading": "4. Participation must have influence",
+              "start_line": 61,
+              "end_line": 74,
+              "locator": "#L61-L74"
+            },
+            {
+              "heading": "6. Understand capability, capacity and context together",
+              "start_line": 96,
+              "end_line": 105,
+              "locator": "#L96-L105"
+            },
+            {
+              "heading": "7. Use functional segmentation without building disability profiles",
+              "start_line": 106,
+              "end_line": 127,
+              "locator": "#L106-L127"
+            },
+            {
+              "heading": "8. Measure satisfaction in the context of the service",
+              "start_line": 128,
+              "end_line": 147,
+              "locator": "#L128-L147"
+            },
+            {
+              "heading": "9. Gather richer insight with minimum necessary data",
+              "start_line": 148,
+              "end_line": 160,
+              "locator": "#L148-L160"
+            },
+            {
+              "heading": "10. Turn inclusive evidence into evolving guidance",
+              "start_line": 161,
+              "end_line": 186,
+              "locator": "#L161-L186"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-13",
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "git_blob_sha": "352bf43a2d34fe620be8c2852fe6d1f128df0be7",
+          "source_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Ethical and privacy boundaries, governed reuse.",
+          "sections": [
+            {
+              "heading": "Data Collection Principles",
+              "start_line": 90,
+              "end_line": 189,
+              "locator": "#L90-L189"
+            },
+            {
+              "heading": "Understanding Accessibility Signals",
+              "start_line": 190,
+              "end_line": 240,
+              "locator": "#L190-L240"
+            },
+            {
+              "heading": "Customers Versus Research Participants",
+              "start_line": 241,
+              "end_line": 308,
+              "locator": "#L241-L308"
+            },
+            {
+              "heading": "AI Training and Accessibility Data",
+              "start_line": 421,
+              "end_line": 486,
+              "locator": "#L421-L486"
+            },
+            {
+              "heading": "Governance Principles",
+              "start_line": 487,
+              "end_line": 513,
+              "locator": "#L487-L513"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-04",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "glossary/foundations.md",
+          "git_blob_sha": "d946d31f30109503acba107fffb8ad0ac97f4d0f",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Terminology scope.",
+          "sections": [
+            {
+              "heading": "Research participant",
+              "start_line": 434,
+              "end_line": 453,
+              "locator": "#L434-L453"
+            },
+            {
+              "heading": "Access need",
+              "start_line": 152,
+              "end_line": 171,
+              "locator": "#L152-L171"
+            },
+            {
+              "heading": "Preference",
+              "start_line": 172,
+              "end_line": 191,
+              "locator": "#L172-L191"
+            },
+            {
+              "heading": "Customer",
+              "start_line": 414,
+              "end_line": 433,
+              "locator": "#L414-L433"
+            },
+            {
+              "heading": "User",
+              "start_line": 454,
+              "end_line": 473,
+              "locator": "#L454-L473"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "design_method",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-09",
+      "path": "methodology/comparative-evaluation/comparing-design-approaches.md",
+      "title": "Comparative design evaluation",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-04",
+        "ED-05",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-12",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Proportionate prototypes, observation, multi-mode evidence and retest.",
+          "sections": [
+            {
+              "heading": "Two UX lenses: related questions, different evidence",
+              "start_line": 78,
+              "end_line": 95,
+              "locator": "#L78-L95"
+            },
+            {
+              "heading": "A practical UX cycle",
+              "start_line": 114,
+              "end_line": 227,
+              "locator": "#L114-L227"
+            },
+            {
+              "heading": "Evidence, interpretation and limits",
+              "start_line": 474,
+              "end_line": 498,
+              "locator": "#L474-L498"
+            },
+            {
+              "heading": "AI-assisted UX review: useful analysis with visible limits",
+              "start_line": 422,
+              "end_line": 435,
+              "locator": "#L422-L435"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED16",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "5424bbd73e85ed8b88c000e8c7c5aa4f95319f8a",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Route to MM03; not separate evidence.",
+          "sections": [
+            {
+              "heading": "Multimodal UX Design guidance moved",
+              "start_line": 1,
+              "end_line": 15,
+              "locator": "#L1-L15"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Meaning, transitions, scope and comparative evaluation.",
+          "sections": [
+            {
+              "heading": "2. Map meaning before choosing channels",
+              "start_line": 17,
+              "end_line": 30,
+              "locator": "#L17-L30"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "8. Consider cognitive effort and emotional experience",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            },
+            {
+              "heading": "10. Research, evaluation, and iteration",
+              "start_line": 88,
+              "end_line": 93,
+              "locator": "#L88-L93"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Balanced evidence, realistic contexts and improvement.",
+          "sections": [
+            {
+              "heading": "6. Measuring comparative experience",
+              "start_line": 217,
+              "end_line": 253,
+              "locator": "#L217-L253"
+            },
+            {
+              "heading": "7. Research and testing methods",
+              "start_line": 254,
+              "end_line": 284,
+              "locator": "#L254-L284"
+            },
+            {
+              "heading": "8. Governance across the product lifecycle",
+              "start_line": 285,
+              "end_line": 300,
+              "locator": "#L285-L300"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB07",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Whole journey, technical and interaction integrity; specialist deceptive pattern design later.",
+          "sections": [
+            {
+              "heading": "6. Evaluation method for people and AI systems",
+              "start_line": 220,
+              "end_line": 251,
+              "locator": "#L220-L251"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED14",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+          "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Outcome/evidence scope and non-automatic legal conclusions.",
+          "sections": [
+            {
+              "heading": "Core proposition",
+              "start_line": 38,
+              "end_line": 51,
+              "locator": "#L38-L51"
+            },
+            {
+              "heading": "Governing principles",
+              "start_line": 52,
+              "end_line": 64,
+              "locator": "#L52-L64"
+            },
+            {
+              "heading": "Evidence model",
+              "start_line": 456,
+              "end_line": 491,
+              "locator": "#L456-L491"
+            },
+            {
+              "heading": "Interpreting outcome findings",
+              "start_line": 492,
+              "end_line": 521,
+              "locator": "#L492-L521"
+            },
+            {
+              "heading": "Resolving contradictions",
+              "start_line": 522,
+              "end_line": 533,
+              "locator": "#L522-L533"
+            },
+            {
+              "heading": "Evidence-based flexibility and departures",
+              "start_line": 534,
+              "end_line": 552,
+              "locator": "#L534-L552"
+            },
+            {
+              "heading": "Stop conditions",
+              "start_line": 570,
+              "end_line": 584,
+              "locator": "#L570-L584"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-04",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "glossary/foundations.md",
+          "git_blob_sha": "d946d31f30109503acba107fffb8ad0ac97f4d0f",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Distinguish scoped meanings.",
+          "sections": [
+            {
+              "heading": "Comparable experience",
+              "start_line": 108,
+              "end_line": 129,
+              "locator": "#L108-L129"
+            },
+            {
+              "heading": "Equivalent experience",
+              "start_line": 130,
+              "end_line": 151,
+              "locator": "#L130-L151"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-06",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "governance/ONTOLOGY.md",
+          "git_blob_sha": "e8f1f96d4bb9a59112ce1ef288dd3a592ca12b8d",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/ONTOLOGY.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Constitutional comparison scope.",
+          "sections": [
+            {
+              "heading": "Comparable Experience",
+              "start_line": 43,
+              "end_line": 46,
+              "locator": "#L43-L46"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-02",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Satisfactory_Customer_Experience_Outcomes.md",
+          "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Task result, time, chosen support and satisfaction.",
+          "sections": [
+            {
+              "heading": "Define the task before the measure",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Outcomes and evidence",
+              "start_line": 19,
+              "end_line": 34,
+              "locator": "#L19-L34"
+            },
+            {
+              "heading": "Measurement plan",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-07",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/04-customer-outcomes-and-research.md",
+          "git_blob_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/04-customer-outcomes-and-research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Statistical limitations and no universal timing bands.",
+          "sections": [
+            {
+              "heading": "Measures and interpretation",
+              "start_line": 33,
+              "end_line": 45,
+              "locator": "#L33-L45"
+            },
+            {
+              "heading": "Findings outputs and next workflow",
+              "start_line": 46,
+              "end_line": 49,
+              "locator": "#L46-L49"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "design_method",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-20",
+      "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md",
+      "title": "Inclusive Digital Service Outcome Dataset (IDSO)",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-05",
+        "ED-07",
+        "ED-11",
+        "ED-12",
+        "ED-13",
+        "ED-15",
+        "ED-16",
+        "ED-18",
+        "ED-19"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-ED14",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+          "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Faithful transfer: exact 20 record bodies, source finding vocabulary, stop conditions, template, scope and governance; local links and ED-16 clarifying note outside outcome records.",
+          "sections": [
+            {
+              "heading": "Purpose",
+              "start_line": 30,
+              "end_line": 37,
+              "locator": "#L30-L37"
+            },
+            {
+              "heading": "Core proposition",
+              "start_line": 38,
+              "end_line": 51,
+              "locator": "#L38-L51"
+            },
+            {
+              "heading": "Governing principles",
+              "start_line": 52,
+              "end_line": 64,
+              "locator": "#L52-L64"
+            },
+            {
+              "heading": "How to use the dataset",
+              "start_line": 65,
+              "end_line": 80,
+              "locator": "#L65-L80"
+            },
+            {
+              "heading": "Outcome record structure",
+              "start_line": 81,
+              "end_line": 93,
+              "locator": "#L81-L93"
+            },
+            {
+              "heading": "Functional access outcomes",
+              "start_line": 94,
+              "end_line": 223,
+              "locator": "#L94-L223"
+            },
+            {
+              "heading": "[IDSO-01] Information can be perceived",
+              "start_line": 96,
+              "end_line": 111,
+              "locator": "#L96-L111"
+            },
+            {
+              "heading": "[IDSO-02] Meaning and relationships are preserved",
+              "start_line": 112,
+              "end_line": 127,
+              "locator": "#L112-L127"
+            },
+            {
+              "heading": "[IDSO-03] Functions can be operated and controlled",
+              "start_line": 128,
+              "end_line": 143,
+              "locator": "#L128-L143"
+            },
+            {
+              "heading": "[IDSO-04] People can orient and navigate",
+              "start_line": 144,
+              "end_line": 159,
+              "locator": "#L144-L159"
+            },
+            {
+              "heading": "[IDSO-05] Information and actions can be understood",
+              "start_line": 160,
+              "end_line": 175,
+              "locator": "#L160-L175"
+            },
+            {
+              "heading": "[IDSO-06] The service works with user-selected technology and settings",
+              "start_line": 176,
+              "end_line": 191,
+              "locator": "#L176-L191"
+            },
+            {
+              "heading": "[IDSO-07] Use does not introduce avoidable health or safety risk",
+              "start_line": 192,
+              "end_line": 207,
+              "locator": "#L192-L207"
+            },
+            {
+              "heading": "[IDSO-08] Communication and support remain accessible",
+              "start_line": 208,
+              "end_line": 223,
+              "locator": "#L208-L223"
+            },
+            {
+              "heading": "Task and service-quality outcomes",
+              "start_line": 224,
+              "end_line": 337,
+              "locator": "#L224-L337"
+            },
+            {
+              "heading": "[IDSO-09] Intended tasks can be completed accurately",
+              "start_line": 226,
+              "end_line": 241,
+              "locator": "#L226-L241"
+            },
+            {
+              "heading": "[IDSO-10] Time and effort are reasonable",
+              "start_line": 242,
+              "end_line": 257,
+              "locator": "#L242-L257"
+            },
+            {
+              "heading": "[IDSO-11] Errors can be prevented, understood, and recovered from",
+              "start_line": 258,
+              "end_line": 273,
+              "locator": "#L258-L273"
+            },
+            {
+              "heading": "[IDSO-12] People can act autonomously",
+              "start_line": 274,
+              "end_line": 289,
+              "locator": "#L274-L289"
+            },
+            {
+              "heading": "[IDSO-13] Privacy, security, and consent are equivalent",
+              "start_line": 290,
+              "end_line": 305,
+              "locator": "#L290-L305"
+            },
+            {
+              "heading": "[IDSO-14] The service outcome is equivalent",
+              "start_line": 306,
+              "end_line": 321,
+              "locator": "#L306-L321"
+            },
+            {
+              "heading": "[IDSO-15] Service continuity and change are manageable",
+              "start_line": 322,
+              "end_line": 337,
+              "locator": "#L322-L337"
+            },
+            {
+              "heading": "Experiential and relationship outcomes",
+              "start_line": 338,
+              "end_line": 419,
+              "locator": "#L338-L419"
+            },
+            {
+              "heading": "[IDSO-16] People feel confident and in control",
+              "start_line": 340,
+              "end_line": 355,
+              "locator": "#L340-L355"
+            },
+            {
+              "heading": "[IDSO-17] People are treated with dignity and respect",
+              "start_line": 356,
+              "end_line": 371,
+              "locator": "#L356-L371"
+            },
+            {
+              "heading": "[IDSO-18] People are satisfied with the experience",
+              "start_line": 372,
+              "end_line": 387,
+              "locator": "#L372-L387"
+            },
+            {
+              "heading": "[IDSO-19] People can participate and collaborate equitably",
+              "start_line": 388,
+              "end_line": 403,
+              "locator": "#L388-L403"
+            },
+            {
+              "heading": "[IDSO-20] Enjoyment and expressive value are available where material",
+              "start_line": 404,
+              "end_line": 419,
+              "locator": "#L404-L419"
+            },
+            {
+              "heading": "Population and context lenses",
+              "start_line": 420,
+              "end_line": 441,
+              "locator": "#L420-L441"
+            },
+            {
+              "heading": "Specialist and complex services",
+              "start_line": 442,
+              "end_line": 455,
+              "locator": "#L442-L455"
+            },
+            {
+              "heading": "Evidence model",
+              "start_line": 456,
+              "end_line": 491,
+              "locator": "#L456-L491"
+            },
+            {
+              "heading": "Evidence sufficiency",
+              "start_line": 474,
+              "end_line": 491,
+              "locator": "#L474-L491"
+            },
+            {
+              "heading": "Interpreting outcome findings",
+              "start_line": 492,
+              "end_line": 521,
+              "locator": "#L492-L521"
+            },
+            {
+              "heading": "Relationship to legal-requirement conclusions",
+              "start_line": 507,
+              "end_line": 521,
+              "locator": "#L507-L521"
+            },
+            {
+              "heading": "Resolving contradictions",
+              "start_line": 522,
+              "end_line": 533,
+              "locator": "#L522-L533"
+            },
+            {
+              "heading": "Evidence-based flexibility and departures",
+              "start_line": 534,
+              "end_line": 552,
+              "locator": "#L534-L552"
+            },
+            {
+              "heading": "Minimum outcome evidence set",
+              "start_line": 553,
+              "end_line": 569,
+              "locator": "#L553-L569"
+            },
+            {
+              "heading": "Stop conditions",
+              "start_line": 570,
+              "end_line": 584,
+              "locator": "#L570-L584"
+            },
+            {
+              "heading": "Roles and decision rights",
+              "start_line": 585,
+              "end_line": 599,
+              "locator": "#L585-L599"
+            },
+            {
+              "heading": "Synthetic personas and simulated evidence",
+              "start_line": 600,
+              "end_line": 611,
+              "locator": "#L600-L611"
+            },
+            {
+              "heading": "Outcome finding template",
+              "start_line": 612,
+              "end_line": 665,
+              "locator": "#L612-L665"
+            },
+            {
+              "heading": "AI and autonomous-system controls",
+              "start_line": 666,
+              "end_line": 681,
+              "locator": "#L666-L681"
+            },
+            {
+              "heading": "Sources and related material",
+              "start_line": 682,
+              "end_line": 697,
+              "locator": "#L682-L697"
+            },
+            {
+              "heading": "Replacement note",
+              "start_line": 698,
+              "end_line": 703,
+              "locator": "#L698-L703"
+            },
+            {
+              "heading": "Use limitation",
+              "start_line": 704,
+              "end_line": 707,
+              "locator": "#L704-L707"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED19",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "UX_Design_Organisational_Guidance.md",
+          "git_blob_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing metadata; retain distinct owners.",
+          "sections": [
+            {
+              "heading": "UX design organisational guidance — route",
+              "start_line": 1,
+              "end_line": 14,
+              "locator": "#L1-L14"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED08",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "EAA Annex 1 — Training Dataset (Websites & Online Applications).md",
+          "git_blob_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Historical navigation only, never use as requirements.",
+          "sections": [
+            {
+              "heading": "Superseded EAA Annex I dataset",
+              "start_line": 16,
+              "end_line": 35,
+              "locator": "#L16-L35"
+            },
+            {
+              "heading": "Current Double-FW guidance",
+              "start_line": 20,
+              "end_line": 26,
+              "locator": "#L20-L26"
+            },
+            {
+              "heading": "Retrieval rule",
+              "start_line": 32,
+              "end_line": 35,
+              "locator": "#L32-L35"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-07",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/04-customer-outcomes-and-research.md",
+          "git_blob_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/04-customer-outcomes-and-research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "EAA owner cites existing IDSO, legal scope separate.",
+          "sections": [
+            {
+              "heading": "Purpose trigger and inputs",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Findings outputs and next workflow",
+              "start_line": 46,
+              "end_line": 49,
+              "locator": "#L46-L49"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-09",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/05-evidence-conformity-and-claims.md",
+          "git_blob_sha": "659896254b3f35eddc1349f062d8e47ecdd47e1c",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/05-evidence-conformity-and-claims.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Separate legal requirement conclusions and authorised decision paths.",
+          "sections": [
+            {
+              "heading": "Purpose trigger and authority",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Reach a bounded requirement conclusion",
+              "start_line": 27,
+              "end_line": 34,
+              "locator": "#L27-L34"
+            },
+            {
+              "heading": "Distinguish decision routes",
+              "start_line": 35,
+              "end_line": 46,
+              "locator": "#L35-L46"
+            },
+            {
+              "heading": "Stop conditions outputs and handoff",
+              "start_line": 53,
+              "end_line": 56,
+              "locator": "#L53-L56"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "outcome_framework",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-21",
+      "path": "outcomes-and-evidence/measurement/meaningful-measurement.md",
+      "title": "Meaningful measurement of design and experiences",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-04",
+        "ED-05",
+        "ED-06",
+        "ED-07",
+        "ED-12",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-KB03",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Four layers, meaningful needs/demographic analysis, privacy and warranted market hypotheses.",
+          "sections": [
+            {
+              "heading": "The underlying problem",
+              "start_line": 96,
+              "end_line": 101,
+              "locator": "#L96-L101"
+            },
+            {
+              "heading": "1. Who are we really designing for?",
+              "start_line": 102,
+              "end_line": 126,
+              "locator": "#L102-L126"
+            },
+            {
+              "heading": "2. ROI is not a dirty word",
+              "start_line": 127,
+              "end_line": 158,
+              "locator": "#L127-L158"
+            },
+            {
+              "heading": "3. Do not undermine “accessibility benefits everyone”",
+              "start_line": 159,
+              "end_line": 168,
+              "locator": "#L159-L168"
+            },
+            {
+              "heading": "4. Privacy and data are not an either/or choice",
+              "start_line": 169,
+              "end_line": 191,
+              "locator": "#L169-L191"
+            },
+            {
+              "heading": "5. Metrics can reveal market potential",
+              "start_line": 192,
+              "end_line": 209,
+              "locator": "#L192-L209"
+            },
+            {
+              "heading": "6. Mainstreaming assistive technology",
+              "start_line": 210,
+              "end_line": 232,
+              "locator": "#L210-L232"
+            },
+            {
+              "heading": "7. The intersectionality of needs",
+              "start_line": 233,
+              "end_line": 252,
+              "locator": "#L233-L252"
+            },
+            {
+              "heading": "8. Focus on needs, without discarding demographics",
+              "start_line": 253,
+              "end_line": 277,
+              "locator": "#L253-L277"
+            },
+            {
+              "heading": "A practical measurement model",
+              "start_line": 278,
+              "end_line": 299,
+              "locator": "#L278-L299"
+            },
+            {
+              "heading": "Claims requiring current verification",
+              "start_line": 332,
+              "end_line": 344,
+              "locator": "#L332-L344"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB01",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Accessibility Is Not Always Equal.md",
+          "git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Context and coverage; no unverified targets or statistics.",
+          "sections": [
+            {
+              "heading": "Accessibility as a Socioeconomic System",
+              "start_line": 59,
+              "end_line": 127,
+              "locator": "#L59-L127"
+            },
+            {
+              "heading": "The Biases of Accessibility Data",
+              "start_line": 405,
+              "end_line": 486,
+              "locator": "#L405-L486"
+            },
+            {
+              "heading": "Planning Approaches and Strategic Recommendations",
+              "start_line": 575,
+              "end_line": 750,
+              "locator": "#L575-L750"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Meaningful measures, context, safeguards.",
+          "sections": [
+            {
+              "heading": "6. Measuring comparative experience",
+              "start_line": 217,
+              "end_line": 253,
+              "locator": "#L217-L253"
+            },
+            {
+              "heading": "7. Research and testing methods",
+              "start_line": 254,
+              "end_line": 284,
+              "locator": "#L254-L284"
+            },
+            {
+              "heading": "9. Rules for AI-assisted UX systems",
+              "start_line": 301,
+              "end_line": 343,
+              "locator": "#L301-L343"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED14",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+          "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve evidence sufficiency and outcome scope.",
+          "sections": [
+            {
+              "heading": "Governing principles",
+              "start_line": 52,
+              "end_line": 64,
+              "locator": "#L52-L64"
+            },
+            {
+              "heading": "Outcome record structure",
+              "start_line": 81,
+              "end_line": 93,
+              "locator": "#L81-L93"
+            },
+            {
+              "heading": "Evidence model",
+              "start_line": 456,
+              "end_line": 491,
+              "locator": "#L456-L491"
+            },
+            {
+              "heading": "Interpreting outcome findings",
+              "start_line": 492,
+              "end_line": 521,
+              "locator": "#L492-L521"
+            },
+            {
+              "heading": "Minimum outcome evidence set",
+              "start_line": 553,
+              "end_line": 569,
+              "locator": "#L553-L569"
+            },
+            {
+              "heading": "Stop conditions",
+              "start_line": 570,
+              "end_line": 584,
+              "locator": "#L570-L584"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-02",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Satisfactory_Customer_Experience_Outcomes.md",
+          "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve all nine SX identifiers, original meanings; local relation to IDSO not replacement.",
+          "sections": [
+            {
+              "heading": "Define the task before the measure",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Outcomes and evidence",
+              "start_line": 19,
+              "end_line": 34,
+              "locator": "#L19-L34"
+            },
+            {
+              "heading": "Cognitive UX connections",
+              "start_line": 35,
+              "end_line": 53,
+              "locator": "#L35-L53"
+            },
+            {
+              "heading": "Measurement plan",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            },
+            {
+              "heading": "Evidence record template",
+              "start_line": 62,
+              "end_line": 75,
+              "locator": "#L62-L75"
+            },
+            {
+              "heading": "Alignment with existing outcome guidance",
+              "start_line": 76,
+              "end_line": 81,
+              "locator": "#L76-L81"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-01",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+          "git_blob_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Brand_Values_and_Inclusive_Experience_Research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Actual brand values, emotional and functional evidence.",
+          "sections": [
+            {
+              "heading": "Start with the organisation’s actual promise",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Promise-to-evidence worksheet",
+              "start_line": 31,
+              "end_line": 48,
+              "locator": "#L31-L48"
+            },
+            {
+              "heading": "An accessible study sequence",
+              "start_line": 49,
+              "end_line": 58,
+              "locator": "#L49-L58"
+            },
+            {
+              "heading": "Questions that avoid leading the answer",
+              "start_line": 59,
+              "end_line": 70,
+              "locator": "#L59-L70"
+            },
+            {
+              "heading": "Reporting, ownership and evidence limits",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-07",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/04-customer-outcomes-and-research.md",
+          "git_blob_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/04-customer-outcomes-and-research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Statistical validity, denominators and coverage.",
+          "sections": [
+            {
+              "heading": "Functional lenses and contextual needs",
+              "start_line": 19,
+              "end_line": 24,
+              "locator": "#L19-L24"
+            },
+            {
+              "heading": "Collect complementary evidence",
+              "start_line": 25,
+              "end_line": 32,
+              "locator": "#L25-L32"
+            },
+            {
+              "heading": "Measures and interpretation",
+              "start_line": 33,
+              "end_line": 45,
+              "locator": "#L33-L45"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-05",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "glossary/experience.md",
+          "git_blob_sha": "d81a7810336ae147cf196ac5a7c1591bb0b2e05e",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/experience.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Terminology scope and measures.",
+          "sections": [
+            {
+              "heading": "Task completion",
+              "start_line": 239,
+              "end_line": 256,
+              "locator": "#L239-L256"
+            },
+            {
+              "heading": "Task time",
+              "start_line": 257,
+              "end_line": 274,
+              "locator": "#L257-L274"
+            },
+            {
+              "heading": "Navigation",
+              "start_line": 275,
+              "end_line": 292,
+              "locator": "#L275-L292"
+            },
+            {
+              "heading": "Content consumption",
+              "start_line": 293,
+              "end_line": 310,
+              "locator": "#L293-L310"
+            },
+            {
+              "heading": "User preference support",
+              "start_line": 311,
+              "end_line": 328,
+              "locator": "#L311-L328"
+            },
+            {
+              "heading": "Engagement",
+              "start_line": 329,
+              "end_line": 346,
+              "locator": "#L329-L346"
+            },
+            {
+              "heading": "Recovery",
+              "start_line": 347,
+              "end_line": 364,
+              "locator": "#L347-L364"
+            },
+            {
+              "heading": "Continuity",
+              "start_line": 365,
+              "end_line": 382,
+              "locator": "#L365-L382"
+            },
+            {
+              "heading": "Satisfaction",
+              "start_line": 71,
+              "end_line": 92,
+              "locator": "#L71-L92"
+            },
+            {
+              "heading": "Emotional equity",
+              "start_line": 383,
+              "end_line": 400,
+              "locator": "#L383-L400"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-12",
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+          "path": "Nothing_About_Us_Without_Us.md",
+          "git_blob_sha": "8ed4f412c00699f2f85522c3434181bbab56fa0c",
+          "source_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/Nothing_About_Us_Without_Us.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Needs-based research coverage, ethical interpretation.",
+          "sections": [
+            {
+              "heading": "3. Include people in ordinary research",
+              "start_line": 32,
+              "end_line": 60,
+              "locator": "#L32-L60"
+            },
+            {
+              "heading": "7. Use functional segmentation without building disability profiles",
+              "start_line": 106,
+              "end_line": 127,
+              "locator": "#L106-L127"
+            },
+            {
+              "heading": "8. Measure satisfaction in the context of the service",
+              "start_line": 128,
+              "end_line": 147,
+              "locator": "#L128-L147"
+            },
+            {
+              "heading": "9. Gather richer insight with minimum necessary data",
+              "start_line": 148,
+              "end_line": 160,
+              "locator": "#L148-L160"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "evidence_guidance",
+      "version": "0.1.0"
+    },
+    {
+      "asset_id": "DT-22",
+      "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md",
+      "title": "Assessment, evidence and claims",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-05",
+        "ED-07",
+        "ED-09",
+        "ED-11",
+        "ED-12",
+        "ED-13",
+        "ED-16",
+        "ED-17",
+        "ED-18",
+        "ED-19"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-KB03",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Four measurement layers and source limits.",
+          "sections": [
+            {
+              "heading": "A practical measurement model",
+              "start_line": 278,
+              "end_line": 299,
+              "locator": "#L278-L299"
+            },
+            {
+              "heading": "Claims requiring current verification",
+              "start_line": 332,
+              "end_line": 344,
+              "locator": "#L332-L344"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Different claim types and AI evidence safeguards.",
+          "sections": [
+            {
+              "heading": "1. The relationship between UX and accessibility",
+              "start_line": 106,
+              "end_line": 133,
+              "locator": "#L106-L133"
+            },
+            {
+              "heading": "6. Measuring comparative experience",
+              "start_line": 217,
+              "end_line": 253,
+              "locator": "#L217-L253"
+            },
+            {
+              "heading": "9. Rules for AI-assisted UX systems",
+              "start_line": 301,
+              "end_line": 343,
+              "locator": "#L301-L343"
+            },
+            {
+              "heading": "10. Evidence limits and source notes",
+              "start_line": 344,
+              "end_line": 357,
+              "locator": "#L344-L357"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-KB07",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Interaction integrity, whole journey and escalation; no accusation.",
+          "sections": [
+            {
+              "heading": "3. Principles for non-deceptive, inclusive interaction",
+              "start_line": 123,
+              "end_line": 152,
+              "locator": "#L123-L152"
+            },
+            {
+              "heading": "6. Evaluation method for people and AI systems",
+              "start_line": 220,
+              "end_line": 251,
+              "locator": "#L220-L251"
+            },
+            {
+              "heading": "7. Governance and escalation",
+              "start_line": 252,
+              "end_line": 266,
+              "locator": "#L252-L266"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED08",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "EAA Annex 1 — Training Dataset (Websites & Online Applications).md",
+          "git_blob_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Superseded EAA dataset is routing only.",
+          "sections": [
+            {
+              "heading": "Current Double-FW guidance",
+              "start_line": 20,
+              "end_line": 26,
+              "locator": "#L20-L26"
+            },
+            {
+              "heading": "Retrieval rule",
+              "start_line": 32,
+              "end_line": 35,
+              "locator": "#L32-L35"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "SRC-ED14",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+          "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve original finding vocabularies, boundary from legal conclusions, stop and decision conditions.",
+          "sections": [
+            {
+              "heading": "Governing principles",
+              "start_line": 52,
+              "end_line": 64,
+              "locator": "#L52-L64"
+            },
+            {
+              "heading": "How to use the dataset",
+              "start_line": 65,
+              "end_line": 80,
+              "locator": "#L65-L80"
+            },
+            {
+              "heading": "Evidence model",
+              "start_line": 456,
+              "end_line": 491,
+              "locator": "#L456-L491"
+            },
+            {
+              "heading": "Interpreting outcome findings",
+              "start_line": 492,
+              "end_line": 521,
+              "locator": "#L492-L521"
+            },
+            {
+              "heading": "Relationship to legal-requirement conclusions",
+              "start_line": 507,
+              "end_line": 521,
+              "locator": "#L507-L521"
+            },
+            {
+              "heading": "Resolving contradictions",
+              "start_line": 522,
+              "end_line": 533,
+              "locator": "#L522-L533"
+            },
+            {
+              "heading": "Evidence-based flexibility and departures",
+              "start_line": 534,
+              "end_line": 552,
+              "locator": "#L534-L552"
+            },
+            {
+              "heading": "Minimum outcome evidence set",
+              "start_line": 553,
+              "end_line": 569,
+              "locator": "#L553-L569"
+            },
+            {
+              "heading": "Stop conditions",
+              "start_line": 570,
+              "end_line": 584,
+              "locator": "#L570-L584"
+            },
+            {
+              "heading": "Roles and decision rights",
+              "start_line": 585,
+              "end_line": 599,
+              "locator": "#L585-L599"
+            },
+            {
+              "heading": "Synthetic personas and simulated evidence",
+              "start_line": 600,
+              "end_line": 611,
+              "locator": "#L600-L611"
+            },
+            {
+              "heading": "Outcome finding template",
+              "start_line": 612,
+              "end_line": 665,
+              "locator": "#L612-L665"
+            },
+            {
+              "heading": "AI and autonomous-system controls",
+              "start_line": 666,
+              "end_line": 681,
+              "locator": "#L666-L681"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-02",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Satisfactory_Customer_Experience_Outcomes.md",
+          "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "SX evidence vocabulary distinct, not legal conclusions.",
+          "sections": [
+            {
+              "heading": "Evidence record template",
+              "start_line": 62,
+              "end_line": 75,
+              "locator": "#L62-L75"
+            },
+            {
+              "heading": "Alignment with existing outcome guidance",
+              "start_line": 76,
+              "end_line": 81,
+              "locator": "#L76-L81"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-06",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "governance/ONTOLOGY.md",
+          "git_blob_sha": "e8f1f96d4bb9a59112ce1ef288dd3a592ca12b8d",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/ONTOLOGY.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Maintain constitutional concepts/relations without new registry.",
+          "sections": [
+            {
+              "heading": "Concept families",
+              "start_line": 7,
+              "end_line": 20,
+              "locator": "#L7-L20"
+            },
+            {
+              "heading": "Relationships",
+              "start_line": 21,
+              "end_line": 42,
+              "locator": "#L21-L42"
+            },
+            {
+              "heading": "Comparable Experience",
+              "start_line": 43,
+              "end_line": 46,
+              "locator": "#L43-L46"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-08",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/02-requirements-and-assessment.md",
+          "git_blob_sha": "742e666f45fd6674cc17cf3b1764f91e4b497d95",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/02-requirements-and-assessment.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Route technical and evidence scopes, no automatic legal conclusion.",
+          "sections": [
+            {
+              "heading": "Select and version the baseline",
+              "start_line": 17,
+              "end_line": 24,
+              "locator": "#L17-L24"
+            },
+            {
+              "heading": "Correct the mapping approach",
+              "start_line": 25,
+              "end_line": 36,
+              "locator": "#L25-L36"
+            },
+            {
+              "heading": "Plan and execute complementary methods",
+              "start_line": 37,
+              "end_line": 44,
+              "locator": "#L37-L44"
+            },
+            {
+              "heading": "Outputs and next decision",
+              "start_line": 45,
+              "end_line": 48,
+              "locator": "#L45-L48"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-09",
+          "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+          "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+          "path": "guides/05-evidence-conformity-and-claims.md",
+          "git_blob_sha": "659896254b3f35eddc1349f062d8e47ecdd47e1c",
+          "source_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/5a1945a77f45c588596151f9d3ad02caa6aab4c9/guides/05-evidence-conformity-and-claims.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning legal decision boundary; not a legal assessment.",
+          "sections": [
+            {
+              "heading": "Purpose trigger and authority",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Build a reconstructable chain",
+              "start_line": 19,
+              "end_line": 26,
+              "locator": "#L19-L26"
+            },
+            {
+              "heading": "Reach a bounded requirement conclusion",
+              "start_line": 27,
+              "end_line": 34,
+              "locator": "#L27-L34"
+            },
+            {
+              "heading": "Distinguish decision routes",
+              "start_line": 35,
+              "end_line": 46,
+              "locator": "#L35-L46"
+            },
+            {
+              "heading": "Product service and claim records",
+              "start_line": 47,
+              "end_line": 52,
+              "locator": "#L47-L52"
+            },
+            {
+              "heading": "Stop conditions outputs and handoff",
+              "start_line": 53,
+              "end_line": 56,
+              "locator": "#L53-L56"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        },
+        {
+          "source_id": "B2-REF-13",
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "git_blob_sha": "352bf43a2d34fe620be8c2852fe6d1f128df0be7",
+          "source_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Privacy and training boundaries.",
+          "sections": [
+            {
+              "heading": "Data Collection Principles",
+              "start_line": 90,
+              "end_line": 189,
+              "locator": "#L90-L189"
+            },
+            {
+              "heading": "AI Training and Accessibility Data",
+              "start_line": 421,
+              "end_line": 486,
+              "locator": "#L421-L486"
+            },
+            {
+              "heading": "Governance Principles",
+              "start_line": 487,
+              "end_line": 513,
+              "locator": "#L487-L513"
+            }
+          ],
+          "attribution": "Double FW; see pinned source for specific source credits and attribution",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources remain independent."
+        }
+      ],
+      "default_retrieval": false,
+      "content_type": "evidence_guidance",
+      "version": "0.1.0"
+    }
+  ]
+}

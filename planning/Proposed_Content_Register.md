@@ -1,14 +1,14 @@
 # Proposed content register
 
-**Version 0.3.0 · 18 December 2026 · Six draft foundations; 32 proposed assets**
+**Version 0.4.0 · 18 December 2026 · 13 drafts (foundations, methodology, outcomes/evidence); 25 proposed assets**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the six foundation drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the thirteen drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
-1. Apply the agreed ED-01–ED-19; develop DT-01–DT-05 and DT-14 (Batch 1 foundation drafts), then the multimodal method (DT-06).
-2. Establish design practice, research, quality and outcome knowledge (DT-07–DT-10, DT-20–DT-22).
-3. Develop discipline and application assets (DT-11–DT-13, DT-15–DT-19, DT-31–DT-33).
+1. Apply the agreed ED-01–ED-19; develop DT-01–DT-05 and DT-14 (Batch 1 foundation drafts).
+2. Develop multimodal and design methodology, research/co-design, comparative evaluation, IDSO outcome framework, measurement and evidence (DT-06–DT-09, DT-20–DT-22; Batch 2 drafts).
+3. Develop discipline and application assets (DT-10–DT-13, DT-15–DT-19, DT-31–DT-33), starting with brand and communication.
 4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
 5. Prepare the approved knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
 
@@ -76,9 +76,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-06
 
-**Multimodal design method** — method · Proposed
+**Multimodal design method** — method · Draft for review
 
-- **Path:** `methodology/multimodal-design/meaning-input-output-and-continuity.md`
+- **Path:** [`methodology/multimodal-design/meaning-input-output-and-continuity.md`](../methodology/multimodal-design/meaning-input-output-and-continuity.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Meaning, capability, inputs/outputs, state, timing, handovers, modality transitions, control, recovery and overload.
 - **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03), [DT-04](#dt-04)
@@ -87,9 +88,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-07
 
-**General design practice** — method · Proposed
+**General design practice** — method · Draft for review
 
-- **Path:** `methodology/design-practice/from-intent-to-design.md`
+- **Path:** [`methodology/design-practice/from-intent-to-design.md`](../methodology/design-practice/from-intent-to-design.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Frame meaningful capability and experience, explore options, prototype, evaluate and iterate across roles.
 - **Sources:** [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED13](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Thinking.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md)
 - **Related assets:** [DT-01](#dt-01), [DT-02](#dt-02), [DT-03](#dt-03), [DT-06](#dt-06)
@@ -98,9 +100,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-08
 
-**Research and co-design** — method · Proposed
+**Research and co-design** — method · Draft for review
 
-- **Path:** `methodology/research-and-co-design/research-planning-and-participation.md`
+- **Path:** [`methodology/research-and-co-design/research-planning-and-participation.md`](../methodology/research-and-co-design/research-planning-and-participation.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Recruit by need/context, plan accessible participation, neutral questions, observation and co-design influence; distinguish hypothetical, research-informed and data-driven collective personas; preserve actual evidence, meaningful segmentation and statistical limitations; separate simulated responses from research (ED-16).
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED04](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Codesign.md)
 - **Related assets:** [DT-03](#dt-03), [DT-05](#dt-05)
@@ -109,9 +112,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-09
 
-**Comparative design evaluation** — method · Proposed
+**Comparative design evaluation** — method · Draft for review
 
-- **Path:** `methodology/comparative-evaluation/comparing-design-approaches.md`
+- **Path:** [`methodology/comparative-evaluation/comparing-design-approaches.md`](../methodology/comparative-evaluation/comparing-design-approaches.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Compare realistic task variants, modes and change; define evidence, thresholds, trade-offs and retest before claiming equivalence.
 - **Sources:** [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-ED16](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** [DT-05](#dt-05), [DT-06](#dt-06), [DT-08](#dt-08), [DT-20](#dt-20), [DT-21](#dt-21)
@@ -231,9 +235,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-20
 
-**IDSO outcome framework** — outcome · Proposed
+**IDSO outcome framework** — outcome · Draft for review
 
-- **Path:** `outcomes-and-evidence/outcome-framework/service-outcomes.md`
+- **Path:** [`outcomes-and-evidence/outcome-framework/service-outcomes.md`](../outcomes-and-evidence/outcome-framework/service-outcomes.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Migrate IDSO-01–20 verbatim/faithfully with IDs, relevant context, status, measures and stop conditions, distinguish outcome from compliance.
 - **Sources:** [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md), [SRC-ED19](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md)
 - **Related assets:** [DT-04](#dt-04), [DT-05](#dt-05)
@@ -242,9 +247,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-21
 
-**Measurement** — evidence · Proposed
+**Measurement** — evidence · Draft for review
 
-- **Path:** `outcomes-and-evidence/measurement/meaningful-measurement.md`
+- **Path:** [`outcomes-and-evidence/measurement/meaningful-measurement.md`](../outcomes-and-evidence/measurement/meaningful-measurement.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Technical, behavioural, experiential and equity evidence; task completion/time, navigation, consumption and engagement, expected UX behaviour, preferences, satisfaction, emotional/brand interpretation, sampling and privacy, meaningful segmentation and uncertainty (ED-16–17).
 - **Sources:** [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)
 - **Related assets:** [DT-04](#dt-04), [DT-05](#dt-05), [DT-08](#dt-08), [DT-20](#dt-20)
@@ -253,9 +259,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-22
 
-**Evidence and claims** — evidence · Proposed
+**Evidence and claims** — evidence · Draft for review
 
-- **Path:** `outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md`
+- **Path:** [`outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md`](../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md)
+- **Batch 2 provenance:** [Section-level source map](../sources/batch-02-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Distinguish evidence, finding, interpretation, recommendation, decision and outcome. Keep contradiction, limitations, unknowns and legal boundary explicit.
 - **Sources:** [SRC-KB03](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md), [SRC-ED08](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md), [SRC-ED14](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)
 - **Related assets:** [DT-20](#dt-20), [DT-21](#dt-21)

@@ -110,7 +110,7 @@ Ask a designer or agent to produce a need-and-context record, not to choose comp
 - Design alternatives and the demands or constraints they introduce.
 - Comparison and research questions, including who may be missing.
 
-Use [barriers and comparable experience](barriers-opportunities-and-comparable-experience.md) to evaluate the proposed routes and [the three dimensions of experience quality](../experience-quality/three-dimensions-and-pours.md) to keep human outcomes, brand relationship and implementation visible. The multimodal design method and detailed research guidance are later assets; this guide establishes the questions they must answer.
+Use [barriers and comparable experience](barriers-opportunities-and-comparable-experience.md) to evaluate the proposed routes and [the three dimensions of experience quality](../experience-quality/three-dimensions-and-pours.md) to keep human outcomes, brand relationship and implementation visible. The proposed [multimodal design method](../../methodology/multimodal-design/meaning-input-output-and-continuity.md) and [research and co-design guidance](../../methodology/research-and-co-design/research-planning-and-participation.md) develop the questions they must answer.
 
 ## Sources and provenance
 

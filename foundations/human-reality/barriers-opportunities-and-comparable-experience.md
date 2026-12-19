@@ -62,7 +62,7 @@ No single dimension stands for all others. Choosing support can be a meaningful 
 6. Make a scoped judgement on what has been demonstrated, what has not, and what should change. A finding can support a limited comparison while leaving another material outcome unresolved. Not evaluated or unknown is not a pass. Do not average a failure away or state a broader conclusion than the evidence allows.
 7. Review and iterate; test the consequences of the change for other routes and the experience over time.
 
-The detailed research and comparative evaluation guides will develop the protocols, evidence states and decision records. This foundation does not establish a new scoring system or replace the source outcome registry.
+The proposed [research and co-design](../../methodology/research-and-co-design/research-planning-and-participation.md), [comparative evaluation](../../methodology/comparative-evaluation/comparing-design-approaches.md) and [assessment and evidence guides](../../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md) develop the protocols, evidence states and decision records. This foundation does not establish a new scoring system or replace the source outcome registry.
 
 ## Four complementary evidence layers
 
