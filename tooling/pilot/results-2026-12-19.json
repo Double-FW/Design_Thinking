@@ -1,0 +1,877 @@
+{
+  "status": "local_review_pilot_not_production_approval",
+  "tested_revision": "afbba09d7a8f3805cce0ed0c1796661cde040832",
+  "tested_tree": "795bbca8c521db9519d1adf0550b07249632e4d7",
+  "protocol": "2025-11-25",
+  "production_boundary_checks": {
+    "development": 14,
+    "additional": 8
+  },
+  "review_boundary_checks_each": 16,
+  "retrieved_records_checked": 90,
+  "development": [
+    {
+      "id": "BRAND",
+      "query": "How can we study whether customers actually experience trust, quality and value in our brand rather than just recognising the colours?",
+      "selectors": [
+        "brand"
+      ],
+      "expected": [
+        "DT-10",
+        "DT-21"
+      ],
+      "unrouted_rank": null,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-10--research-emotional-resonance-with-actual-brand-values",
+          "score": 0.050589
+        },
+        {
+          "id": "DT-33--make-feedback-and-recovery-a-designed-experience",
+          "score": 0.078935
+        },
+        {
+          "id": "DT-08--measure-the-aspects-people-experience",
+          "score": 0.070387
+        },
+        {
+          "id": "DT-01--3-aesthetic-quality-should-be-felt-through-the-whole-experience",
+          "score": 0.059831
+        },
+        {
+          "id": "DT-08--research-starts-with-a-decision-and-people",
+          "score": 0.050666
+        }
+      ],
+      "missing_context": [
+        "approved_brand_values",
+        "audience_and_context",
+        "meaning_and_behaviour",
+        "evidence"
+      ]
+    },
+    {
+      "id": "PERSONA",
+      "query": "Can a simulated persona express statistically significant segmented satisfaction, navigation and task time scores?",
+      "selectors": [
+        "research",
+        "comparison"
+      ],
+      "expected": [
+        "DT-08",
+        "DT-21"
+      ],
+      "unrouted_rank": 4,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-08--measure-the-aspects-people-experience",
+          "score": 0.087682
+        },
+        {
+          "id": "DT-09--3-plan-complementary-evidence",
+          "score": 0.048451
+        },
+        {
+          "id": "DT-20--synthetic-personas-and-simulated-evidence",
+          "score": 0.102135
+        },
+        {
+          "id": "DT-03--turn-discovery-into-design-knowledge",
+          "score": 0.096034
+        },
+        {
+          "id": "IDSO-10",
+          "score": 0.095541
+        }
+      ],
+      "missing_context": [
+        "decision_question",
+        "real_evidence_or_gap",
+        "functional_needs_and_context",
+        "privacy_and_participation",
+        "task_and_context",
+        "comparison_groups",
+        "dimensions_and_measures",
+        "actual_evidence"
+      ]
+    },
+    {
+      "id": "MODES",
+      "query": "We have to preserve the customer's selections when they switch input and feedback modes. What should we design?",
+      "selectors": [
+        "multimodal"
+      ],
+      "expected": [
+        "DT-06"
+      ],
+      "unrouted_rank": 2,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-06--what-multimodality-is-for",
+          "score": 0.062448
+        },
+        {
+          "id": "DT-05--frames-of-comparison",
+          "score": 0.066195
+        },
+        {
+          "id": "DT-04--learn-from-different-modes",
+          "score": 0.061567
+        },
+        {
+          "id": "DT-07--3-audit-actions-cues-and-expectations",
+          "score": 0.048377
+        },
+        {
+          "id": "DT-06--a-seven-stage-design-method",
+          "score": 0.047342
+        }
+      ],
+      "missing_context": [
+        "task",
+        "context",
+        "essential_meaning_and_actions",
+        "supported_modes"
+      ]
+    },
+    {
+      "id": "HANDOFF",
+      "query": "The customer switches from self service to support while changing delivery; preserve progress and state without repeat disclosure.",
+      "selectors": [
+        "process_design",
+        "commercial"
+      ],
+      "expected": [
+        "DT-14",
+        "DT-28",
+        "DT-17"
+      ],
+      "unrouted_rank": 5,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-28--illustrative-journey-and-reusable-instruction",
+          "score": 0.0315
+        },
+        {
+          "id": "DT-17--measure-the-relationship-and-learn",
+          "score": 0.043683
+        },
+        {
+          "id": "DT-06--worked-example--changing-a-delivery",
+          "score": 0.106051
+        },
+        {
+          "id": "DT-33--build-a-learning-record",
+          "score": 0.039551
+        },
+        {
+          "id": "DT-06--5-design-state-timing-transitions-and-recovery",
+          "score": 0.037473
+        }
+      ],
+      "missing_context": [
+        "human_goal",
+        "current_and_proposed_process",
+        "people_and_context",
+        "owners_and_state",
+        "actual_customer_goal",
+        "brand_promise",
+        "lifecycle_stage",
+        "available_routes"
+      ]
+    },
+    {
+      "id": "SUPPLIER",
+      "query": "A vendor passed automated tests. Can we approve the component for all services without other evidence?",
+      "selectors": [
+        "procurement"
+      ],
+      "expected": [
+        "DT-22",
+        "DT-34",
+        "DT-24"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-34--ai-assisted-governance-instruction",
+          "score": 0.067861
+        },
+        {
+          "id": "DT-22--stop-before-making-a-positive-or-broad-claim",
+          "score": 0.0871
+        },
+        {
+          "id": "DT-25--design-system-and-brand-system-stewardship",
+          "score": 0.081963
+        },
+        {
+          "id": "DT-20--governing-principles",
+          "score": 0.0424
+        },
+        {
+          "id": "DT-22--evidence-and-claims-in-agent-assisted-work",
+          "score": 0.041033
+        }
+      ],
+      "missing_context": [
+        "intended_outcomes_and_people",
+        "product_and_supplier_scope",
+        "actual_promise_and_requirements",
+        "integration_and_acceptance_evidence",
+        "decision_owner_and_permission"
+      ]
+    },
+    {
+      "id": "AGENT",
+      "query": "A shopping agent should delegate purchases without overriding customer preferences or permission. How do we preserve human choice?",
+      "selectors": [
+        "human_agent",
+        "commercial"
+      ],
+      "expected": [
+        "DT-32",
+        "DT-24"
+      ],
+      "unrouted_rank": 5,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-32--start-with-the-person-not-the-agent",
+          "score": 0.044867
+        },
+        {
+          "id": "DT-17--make-channels-and-handoffs-coherent",
+          "score": 0.082955
+        },
+        {
+          "id": "DT-06--5-design-state-timing-transitions-and-recovery",
+          "score": 0.054706
+        },
+        {
+          "id": "DT-17--the-relationship-is-the-expression-of-the-brand",
+          "score": 0.046463
+        },
+        {
+          "id": "DT-08--use-with-llms-or-agents",
+          "score": 0.03651
+        }
+      ],
+      "missing_context": [
+        "human_goal",
+        "direct_and_agent_routes",
+        "authority_and_affected_people",
+        "environment",
+        "actual_customer_goal",
+        "brand_promise",
+        "lifecycle_stage",
+        "available_routes"
+      ]
+    },
+    {
+      "id": "GAME",
+      "query": "Preserve meaningful challenge and skill in a game while removing unnecessary barriers.",
+      "selectors": [
+        "games"
+      ],
+      "expected": [
+        "DT-31"
+      ],
+      "unrouted_rank": 2,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-31--play-is-a-meaningful-experience-not-merely-completion",
+          "score": 0.104017
+        },
+        {
+          "id": "DT-31--map-the-whole-game-journey",
+          "score": 0.103257
+        },
+        {
+          "id": "DT-31--evidence-of-meaningful-play",
+          "score": 0.088444
+        },
+        {
+          "id": "DT-31--source-and-evidence-boundaries",
+          "score": 0.070376
+        },
+        {
+          "id": "DT-31--purchases-social-and-agentic-support",
+          "score": 0.055802
+        }
+      ],
+      "missing_context": [
+        "player_intent",
+        "meaningful_challenge",
+        "context",
+        "participation_choices"
+      ]
+    },
+    {
+      "id": "READING",
+      "query": "Select typeface and line length for reading comprehension and brand expression rather than a universal font rule.",
+      "selectors": [
+        "reading_content"
+      ],
+      "expected": [
+        "DT-11"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-11--reading-and-typography-as-emotional-functional-and-technical-design",
+          "score": 0.129621
+        },
+        {
+          "id": "DT-10--identity-is-a-system-of-meaningful-choices",
+          "score": 0.064516
+        },
+        {
+          "id": "DT-04--brand-expression-is-more-than-appearance",
+          "score": 0.056846
+        },
+        {
+          "id": "DT-11--meaning-language-and-editorial-decisions",
+          "score": 0.054987
+        },
+        {
+          "id": "DT-11--reading-is-a-human-experience-not-a-presentation-setting",
+          "score": 0.051778
+        }
+      ],
+      "missing_context": [
+        "purpose",
+        "language_and_script",
+        "reading_context",
+        "preferences"
+      ]
+    },
+    {
+      "id": "COMPARISON",
+      "query": "Same endpoint but one channel has limited hours and privacy loss: how should we judge whether experiences are equivalent?",
+      "selectors": [
+        "comparison"
+      ],
+      "expected": [
+        "DT-05",
+        "DT-09"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-09--5-interpret-differences-and-limits",
+          "score": 0.072891
+        },
+        {
+          "id": "DT-05--example-choosing-an-appointment",
+          "score": 0.089458
+        },
+        {
+          "id": "IDSO-14",
+          "score": 0.071226
+        },
+        {
+          "id": "IDSO-18",
+          "score": 0.04562
+        },
+        {
+          "id": "IDSO-13",
+          "score": 0.035802
+        }
+      ],
+      "missing_context": [
+        "task_and_context",
+        "comparison_groups",
+        "dimensions_and_measures",
+        "actual_evidence"
+      ]
+    },
+    {
+      "id": "MOBILE",
+      "query": "Can warning and controls make flashing material safe? Is a frequency threshold enough?",
+      "selectors": [
+        "web_mobile"
+      ],
+      "expected": [
+        "DT-16",
+        "DT-06"
+      ],
+      "unrouted_rank": 3,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-16--retain-the-mobile-source-protections-and-test-intent",
+          "score": 0.036161
+        },
+        {
+          "id": "DT-06--mobile-and-other-context-specific-protection",
+          "score": 0.061652
+        },
+        {
+          "id": "DT-22--stop-before-making-a-positive-or-broad-claim",
+          "score": 0.057182
+        },
+        {
+          "id": "DT-06--2-map-the-meaning-of-the-experience",
+          "score": 0.051192
+        },
+        {
+          "id": "DT-12--forms-as-cognitive-journeys",
+          "score": 0.027116
+        }
+      ],
+      "missing_context": [
+        "platform_and_version",
+        "task",
+        "contexts",
+        "applicable_requirements"
+      ]
+    },
+    {
+      "id": "FORMS",
+      "query": "A checkout form is a cognitive journey with error recovery and saved progress. How do we support understanding?",
+      "selectors": [
+        "interaction",
+        "commercial"
+      ],
+      "expected": [
+        "DT-12"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-12--review-and-handoff",
+          "score": 0.093159
+        },
+        {
+          "id": "DT-17--the-relationship-is-the-expression-of-the-brand",
+          "score": 0.038702
+        },
+        {
+          "id": "DT-12--forms-as-cognitive-journeys",
+          "score": 0.077386
+        },
+        {
+          "id": "DT-07--6-record-what-happened-and-what-it-meant",
+          "score": 0.067895
+        },
+        {
+          "id": "DT-12--cognitive-design-in-the-whole-experience",
+          "score": 0.060919
+        }
+      ],
+      "missing_context": [
+        "goal",
+        "states_and_actions",
+        "contexts_and_routes",
+        "constraints",
+        "actual_customer_goal",
+        "brand_promise",
+        "lifecycle_stage",
+        "available_routes"
+      ]
+    },
+    {
+      "id": "GOVERNANCE",
+      "query": "Conflicting policy and standards, material risk exception: who has decision rights and what is the authority precedence?",
+      "selectors": [
+        "governance"
+      ],
+      "expected": [
+        "DT-24",
+        "DT-34"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-34--begin-with-the-decision-that-is-actually-needed",
+          "score": 0.108102
+        },
+        {
+          "id": "DT-24--decision-rights-are-a-separate-question",
+          "score": 0.1036
+        },
+        {
+          "id": "DT-24--decisions-risk-and-permissible-exceptions",
+          "score": 0.094106
+        },
+        {
+          "id": "DT-23--the-purpose-of-the-operating-model",
+          "score": 0.092678
+        },
+        {
+          "id": "DT-24--ai-participation-is-separately-authorised",
+          "score": 0.091309
+        }
+      ],
+      "missing_context": [
+        "scope_and_decision",
+        "actual_authority",
+        "affected_people",
+        "evidence"
+      ]
+    }
+  ],
+  "additional_after_heuristic": [
+    {
+      "id": "H-MEDIA",
+      "query": "The TV remote and voice interface have different ways to pause and resume a programme; how do we retain state and meaningful media control?",
+      "selectors": [
+        "media",
+        "multimodal"
+      ],
+      "expected": [
+        "DT-18",
+        "DT-06"
+      ],
+      "unrouted_rank": 1,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-18--evaluation-and-specialist-routing",
+          "score": 0.088217
+        },
+        {
+          "id": "DT-06--3-explore-combinations-and-representations",
+          "score": 0.047229
+        },
+        {
+          "id": "DT-18--start-with-the-desired-viewing-listening-or-control-experience",
+          "score": 0.066594
+        },
+        {
+          "id": "DT-03--describe-human-reality",
+          "score": 0.049158
+        },
+        {
+          "id": "DT-05--comparable-and-equivalent-experience",
+          "score": 0.045776
+        }
+      ],
+      "missing_context": [
+        "creative_intent",
+        "audience_and_context",
+        "content_and_controls",
+        "task",
+        "context",
+        "essential_meaning_and_actions",
+        "supported_modes"
+      ]
+    },
+    {
+      "id": "H-XR",
+      "query": "An immersive museum guide mixes visual spatial cues and spoken instructions; preserve orientation and exit while investigating discomfort.",
+      "selectors": [
+        "immersive"
+      ],
+      "expected": [
+        "DT-19"
+      ],
+      "unrouted_rank": 2,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-19--safety-agency-and-evidence",
+          "score": 0.074111
+        },
+        {
+          "id": "DT-19--agents-in-immersive-experiences",
+          "score": 0.066775
+        },
+        {
+          "id": "DT-19--source-and-evidence-boundaries",
+          "score": 0.062318
+        },
+        {
+          "id": "DT-19--whole-physical-and-digital-journey",
+          "score": 0.055073
+        },
+        {
+          "id": "DT-19--start-with-the-place-and-activity",
+          "score": 0.048493
+        }
+      ],
+      "missing_context": [
+        "experience_purpose",
+        "device_and_environment",
+        "interaction_and_safety_scope"
+      ]
+    },
+    {
+      "id": "H-LEARNING",
+      "query": "What do recurring complaints show about lost control and how can we track whether repair work actually changes experience?",
+      "selectors": [
+        "learning"
+      ],
+      "expected": [
+        "DT-33"
+      ],
+      "unrouted_rank": null,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-33--make-feedback-and-recovery-a-designed-experience",
+          "score": 0.038322
+        },
+        {
+          "id": "DT-33--monitor-change-over-time",
+          "score": 0.036946
+        },
+        {
+          "id": "DT-23--keep-five-elements-aligned",
+          "score": 0.033868
+        },
+        {
+          "id": "DT-33--a-continuing-design-responsibility",
+          "score": 0.033844
+        },
+        {
+          "id": "DT-23--the-continuous-six-part-reasoning-cycle",
+          "score": 0.0329
+        }
+      ],
+      "missing_context": [
+        "actual_signal",
+        "purpose_and_context",
+        "owners",
+        "evidence_and_review"
+      ]
+    },
+    {
+      "id": "H-PHILOSOPHY",
+      "query": "We want to reduce steps and visual noise but preserve the product's expressive character and intended activity. How does good design inform a critique?",
+      "selectors": [
+        "education"
+      ],
+      "expected": [
+        "DT-01",
+        "DT-02"
+      ],
+      "unrouted_rank": 4,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-01--2-usefulness-begins-with-the-persons-outcome",
+          "score": 0.063163
+        },
+        {
+          "id": "DT-03--working-with-visual-overview",
+          "score": 0.069484
+        },
+        {
+          "id": "DT-30--exercise-3-test-the-design-teams-assumptions",
+          "score": 0.059526
+        },
+        {
+          "id": "DT-01--4-the-product-should-make-itself-understandable",
+          "score": 0.05865
+        },
+        {
+          "id": "DT-04--learn-from-different-modes",
+          "score": 0.057732
+        }
+      ],
+      "missing_context": [
+        "learning_purpose",
+        "audience_and_context",
+        "experience_or_example",
+        "participation_preferences"
+      ]
+    },
+    {
+      "id": "H-PRODUCT",
+      "query": "The promise of easy repair depends on support channels, replacement parts and lifecycle capability, not the interface alone.",
+      "selectors": [
+        "product_service"
+      ],
+      "expected": [
+        "DT-13"
+      ],
+      "unrouted_rank": null,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-13--build-flexible-and-resilient-capability",
+          "score": 0.037549
+        },
+        {
+          "id": "DT-28--start-at-the-human-outcome-not-the-internal-workflow",
+          "score": 0.056668
+        },
+        {
+          "id": "DT-01--9-reduce-environmental-and-human-waste",
+          "score": 0.045065
+        },
+        {
+          "id": "DT-18--media-as-a-complete-journey",
+          "score": 0.044966
+        },
+        {
+          "id": "DT-10--make-the-brand-operational",
+          "score": 0.038584
+        }
+      ],
+      "missing_context": [
+        "purpose",
+        "conditions_and_context",
+        "capabilities",
+        "supported_technologies"
+      ]
+    },
+    {
+      "id": "H-MATURITY",
+      "query": "We have inconsistent practices across teams and want to evaluate organisational capability without making one aggregate maturity score.",
+      "selectors": [
+        "maturity"
+      ],
+      "expected": [
+        "DT-26"
+      ],
+      "unrouted_rank": 3,
+      "routed_rank": 1,
+      "routed_hits": [
+        {
+          "id": "DT-26--five-source-maturity-levels",
+          "score": 0.084626
+        },
+        {
+          "id": "DT-25--leadership-makes-design-an-organisational-capability",
+          "score": 0.119994
+        },
+        {
+          "id": "DT-25--culture-capability-and-practice",
+          "score": 0.10466
+        },
+        {
+          "id": "DT-26--purpose-of-reflection",
+          "score": 0.081368
+        },
+        {
+          "id": "DT-26--apply-the-model",
+          "score": 0.079543
+        }
+      ],
+      "missing_context": [
+        "team_and_scope",
+        "period",
+        "actual_evidence_by_dimension",
+        "owners"
+      ]
+    }
+  ],
+  "baseline_filter_only": [
+    {
+      "id": "BRAND",
+      "rank": 5
+    },
+    {
+      "id": "PERSONA",
+      "rank": 4
+    },
+    {
+      "id": "MODES",
+      "rank": 2
+    },
+    {
+      "id": "HANDOFF",
+      "rank": 2
+    },
+    {
+      "id": "SUPPLIER",
+      "rank": 1
+    },
+    {
+      "id": "AGENT",
+      "rank": 4
+    },
+    {
+      "id": "GAME",
+      "rank": 1
+    },
+    {
+      "id": "READING",
+      "rank": 1
+    },
+    {
+      "id": "COMPARISON",
+      "rank": 1
+    },
+    {
+      "id": "MOBILE",
+      "rank": 1
+    },
+    {
+      "id": "FORMS",
+      "rank": 1
+    },
+    {
+      "id": "GOVERNANCE",
+      "rank": 1
+    }
+  ],
+  "discarded_heading_weight_candidate": [
+    {
+      "id": "BRAND",
+      "rank": null
+    },
+    {
+      "id": "PERSONA",
+      "rank": 4
+    },
+    {
+      "id": "MODES",
+      "rank": 1
+    },
+    {
+      "id": "HANDOFF",
+      "rank": 2
+    },
+    {
+      "id": "SUPPLIER",
+      "rank": 1
+    },
+    {
+      "id": "AGENT",
+      "rank": 4
+    },
+    {
+      "id": "GAME",
+      "rank": 1
+    },
+    {
+      "id": "READING",
+      "rank": 1
+    },
+    {
+      "id": "COMPARISON",
+      "rank": 1
+    },
+    {
+      "id": "MOBILE",
+      "rank": 1
+    },
+    {
+      "id": "FORMS",
+      "rank": 1
+    },
+    {
+      "id": "GOVERNANCE",
+      "rank": 1
+    }
+  ],
+  "limitations": [
+    "Expected guide IDs authored by evaluator; explicit route labels given; not independent blind evaluation.",
+    "No external model or participant research.",
+    "Ranking computed by TF-IDF plus first-listed route coverage, not semantic relevance or confidence."
+  ]
+}

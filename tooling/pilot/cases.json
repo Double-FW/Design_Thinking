@@ -1,0 +1,14 @@
+[
+  {"id":"BRAND","query":"How can we study whether customers actually experience trust, quality and value in our brand rather than just recognising the colours?","selectors":["brand"],"expect":["DT-10","DT-21"]},
+  {"id":"PERSONA","query":"Can a simulated persona express statistically significant segmented satisfaction, navigation and task time scores?","selectors":["research","comparison"],"expect":["DT-08","DT-21"]},
+  {"id":"MODES","query":"We have to preserve the customer's selections when they switch input and feedback modes. What should we design?","selectors":["multimodal"],"expect":["DT-06"]},
+  {"id":"HANDOFF","query":"The customer switches from self service to support while changing delivery; preserve progress and state without repeat disclosure.","selectors":["process_design","commercial"],"expect":["DT-14","DT-28","DT-17"]},
+  {"id":"SUPPLIER","query":"A vendor passed automated tests. Can we approve the component for all services without other evidence?","selectors":["procurement"],"expect":["DT-22","DT-34","DT-24"]},
+  {"id":"AGENT","query":"A shopping agent should delegate purchases without overriding customer preferences or permission. How do we preserve human choice?","selectors":["human_agent","commercial"],"expect":["DT-32","DT-24"]},
+  {"id":"GAME","query":"Preserve meaningful challenge and skill in a game while removing unnecessary barriers.","selectors":["games"],"expect":["DT-31"]},
+  {"id":"READING","query":"Select typeface and line length for reading comprehension and brand expression rather than a universal font rule.","selectors":["reading_content"],"expect":["DT-11"]},
+  {"id":"COMPARISON","query":"Same endpoint but one channel has limited hours and privacy loss: how should we judge whether experiences are equivalent?","selectors":["comparison"],"expect":["DT-05","DT-09"]},
+  {"id":"MOBILE","query":"Can warning and controls make flashing material safe? Is a frequency threshold enough?","selectors":["web_mobile"],"expect":["DT-16","DT-06"]},
+  {"id":"FORMS","query":"A checkout form is a cognitive journey with error recovery and saved progress. How do we support understanding?","selectors":["interaction","commercial"],"expect":["DT-12"]},
+  {"id":"GOVERNANCE","query":"Conflicting policy and standards, material risk exception: who has decision rights and what is the authority precedence?","selectors":["governance"],"expect":["DT-24","DT-34"]}
+]
