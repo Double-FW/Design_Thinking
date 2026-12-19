@@ -1,0 +1,3823 @@
+{
+  "title": "Batch 3 — Design disciplines, applications and continuous learning section-level source map",
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "date": "2026-12-19",
+  "source_inventory": "../planning/source_inventory.json",
+  "locator_convention": "Append each locator fragment to its source_url; inclusive 1-based line ranges in the pinned Git blob. Repeated references are not independent evidence.",
+  "scope": "Twelve draft assets. Routing-only sources identify ownership, not independent guidance. Specialist repositories keep their own definitions, detail, version and review/evidence status. No additional external research, production data, deployment or source cutover.",
+  "records": [
+    {
+      "asset_id": "DT-10",
+      "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md",
+      "title": "Brand design: promise, expression and experience",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-02",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-04"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD01",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Design quality and multimodal brand expression.",
+          "sections": [
+            {
+              "heading": "Connecting the principles to brand and customer experience",
+              "start_line": 21,
+              "end_line": 26,
+              "locator": "#L21-L26"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD04",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+          "git_blob_sha": "4bd985cbe560e137ae2901f1ac8ece1670f4195d",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Nonvisual perspective; optional wording resolved.",
+          "sections": [
+            {
+              "heading": "1. Perceivable: I feel seen",
+              "start_line": 34,
+              "end_line": 84,
+              "locator": "#L34-L84"
+            },
+            {
+              "heading": "2. Operable: I feel capable",
+              "start_line": 85,
+              "end_line": 136,
+              "locator": "#L85-L136"
+            },
+            {
+              "heading": "3. Understandable: I feel confident",
+              "start_line": 137,
+              "end_line": 183,
+              "locator": "#L137-L183"
+            },
+            {
+              "heading": "4. Robust: I feel safe",
+              "start_line": 184,
+              "end_line": 227,
+              "locator": "#L184-L227"
+            },
+            {
+              "heading": "Optional brand-experience lens: feeling valued",
+              "start_line": 228,
+              "end_line": 254,
+              "locator": "#L228-L254"
+            },
+            {
+              "heading": "Balancing functional and emotional experience",
+              "start_line": 255,
+              "end_line": 295,
+              "locator": "#L255-L295"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD05",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+          "git_blob_sha": "4c63386d307e0d1d150916e569b84b1434de9d7e",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Visual perspective; no population claim.",
+          "sections": [
+            {
+              "heading": "1. Perceivable: I feel seen",
+              "start_line": 32,
+              "end_line": 83,
+              "locator": "#L32-L83"
+            },
+            {
+              "heading": "2. Operable: I feel capable",
+              "start_line": 84,
+              "end_line": 130,
+              "locator": "#L84-L130"
+            },
+            {
+              "heading": "3. Understandable: I feel confident",
+              "start_line": 131,
+              "end_line": 177,
+              "locator": "#L131-L177"
+            },
+            {
+              "heading": "4. Robust: I feel safe",
+              "start_line": 178,
+              "end_line": 223,
+              "locator": "#L178-L223"
+            },
+            {
+              "heading": "Optional brand-experience lens: feeling valued",
+              "start_line": 224,
+              "end_line": 249,
+              "locator": "#L224-L249"
+            },
+            {
+              "heading": "Balancing functional and emotional experience",
+              "start_line": 250,
+              "end_line": 281,
+              "locator": "#L250-L281"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB05",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "The_Synchronicity_of_Good_Experience.md",
+          "git_blob_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Promise and whole relationship.",
+          "sections": [
+            {
+              "heading": "What is being synchronised?",
+              "start_line": 54,
+              "end_line": 77,
+              "locator": "#L54-L77"
+            },
+            {
+              "heading": "The experience is the organisation",
+              "start_line": 168,
+              "end_line": 186,
+              "locator": "#L168-L186"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED01",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Accessible_Fonts_and_Typography.md",
+          "git_blob_sha": "f5f69c75b946d3495761f69383a4b13f1d49cc1a",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Reading and identity; route typography owner.",
+          "sections": [
+            {
+              "heading": "Inclusive Brand Expression Through Typography",
+              "start_line": 404,
+              "end_line": 417,
+              "locator": "#L404-L417"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED07",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "E-Commerce Customer Lifecycle.md",
+          "git_blob_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Marketing and journey, not universal claims of benefits.",
+          "sections": [
+            {
+              "heading": "Lifecycle Overview",
+              "start_line": 89,
+              "end_line": 113,
+              "locator": "#L89-L113"
+            },
+            {
+              "heading": "Phase 1: Awareness and Marketing Communications",
+              "start_line": 114,
+              "end_line": 198,
+              "locator": "#L114-L198"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED11",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Design_Practice.md",
+          "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Whole practice.",
+          "sections": [
+            {
+              "heading": "Embedding Inclusion into Brand Values and Design Principles",
+              "start_line": 5,
+              "end_line": 25,
+              "locator": "#L5-L25"
+            },
+            {
+              "heading": "Leadership in Inclusive Creative Direction",
+              "start_line": 157,
+              "end_line": 175,
+              "locator": "#L157-L175"
+            },
+            {
+              "heading": "Inclusive Communication Design",
+              "start_line": 176,
+              "end_line": 193,
+              "locator": "#L176-L193"
+            },
+            {
+              "heading": "The Emotional Dimension of Accessibility",
+              "start_line": 63,
+              "end_line": 81,
+              "locator": "#L63-L81"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED18",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+          "git_blob_sha": "86c74df978f2dd9ab4840c329ca04efd838d90da",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Distinct emotion and functional evidence.",
+          "sections": [
+            {
+              "heading": "Research lenses",
+              "start_line": 9,
+              "end_line": 20,
+              "locator": "#L9-L20"
+            },
+            {
+              "heading": "Applying the lenses",
+              "start_line": 21,
+              "end_line": 33,
+              "locator": "#L21-L33"
+            },
+            {
+              "heading": "Brand promise and evidence",
+              "start_line": 34,
+              "end_line": 47,
+              "locator": "#L34-L47"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-01",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/01-foundations/brand-experience.md",
+          "git_blob_sha": "a592e71fea05c4a29f1fec533d76e49932337fdf",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/01-foundations/brand-experience.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning brand method.",
+          "sections": [
+            {
+              "heading": "Three connected layers",
+              "start_line": 15,
+              "end_line": 24,
+              "locator": "#L15-L24"
+            },
+            {
+              "heading": "Emotional, functional and technical accessibility",
+              "start_line": 25,
+              "end_line": 34,
+              "locator": "#L25-L34"
+            },
+            {
+              "heading": "Method: turn a brand promise into a delivery agreement",
+              "start_line": 45,
+              "end_line": 52,
+              "locator": "#L45-L52"
+            },
+            {
+              "heading": "Method: establish an equity and meaning baseline",
+              "start_line": 53,
+              "end_line": 60,
+              "locator": "#L53-L60"
+            },
+            {
+              "heading": "Method: compare access routes without inventing an average customer",
+              "start_line": 61,
+              "end_line": 66,
+              "locator": "#L61-L66"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-02",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+          "git_blob_sha": "22be754b7ecd1e21f8112b73d60c809c36189423",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/customer-experience/01-brand-values-through-customer-journeys.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Experience and journey alignment.",
+          "sections": [
+            {
+              "heading": "1. Connect emotional accessibility to the delivered experience",
+              "start_line": 19,
+              "end_line": 34,
+              "locator": "#L19-L34"
+            },
+            {
+              "heading": "2. Turn values into process decisions",
+              "start_line": 35,
+              "end_line": 50,
+              "locator": "#L35-L50"
+            },
+            {
+              "heading": "8. Own the handoffs and cumulative burden",
+              "start_line": 135,
+              "end_line": 151,
+              "locator": "#L135-L151"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-03",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/03-colour/palette-and-meaning.md",
+          "git_blob_sha": "c39361564e243b6b3357c2d4942e1790f74bab4f",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/03-colour/palette-and-meaning.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Palette scope.",
+          "sections": [
+            {
+              "heading": "Define roles and combinations",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Method: preserve historic colour without assigning it every job",
+              "start_line": 53,
+              "end_line": 60,
+              "locator": "#L53-L60"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-04",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/04-identity/logos-icons-and-shape.md",
+          "git_blob_sha": "2ec89903238abe40915e5a978ccab2c3c77b7f88",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/04-identity/logos-icons-and-shape.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Identity and alternatives.",
+          "sections": [
+            {
+              "heading": "Method: inventory identity roles and recognisable equities",
+              "start_line": 37,
+              "end_line": 44,
+              "locator": "#L37-L44"
+            },
+            {
+              "heading": "Method: specify the visual and nonvisual identity together",
+              "start_line": 45,
+              "end_line": 52,
+              "locator": "#L45-L52"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-05",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/05-imagery/photography-and-representation.md",
+          "git_blob_sha": "969c096847ed6e0c62205ff9158e41fdaf657509",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/05-imagery/photography-and-representation.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Imagery.",
+          "sections": [
+            {
+              "heading": "Representation without inference",
+              "start_line": 29,
+              "end_line": 34,
+              "locator": "#L29-L34"
+            },
+            {
+              "heading": "Method: review the image, crop and words as one communication",
+              "start_line": 51,
+              "end_line": 58,
+              "locator": "#L51-L58"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-06",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/06-text-alternatives/decision-process.md",
+          "git_blob_sha": "9380c81eb318d8c8d31d15e5e25701b97c3ae92e",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/06-text-alternatives/decision-process.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Meaningful representation.",
+          "sections": [
+            {
+              "heading": "Decide in context",
+              "start_line": 15,
+              "end_line": 26,
+              "locator": "#L15-L26"
+            },
+            {
+              "heading": "Method: record the meaning before writing the alternative",
+              "start_line": 46,
+              "end_line": 53,
+              "locator": "#L46-L53"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-07",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/07-language/voice-tone-and-comprehension.md",
+          "git_blob_sha": "20773000f7ada2bb7ae6ffdb1dd8ec7397e334ed",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/07-language/voice-tone-and-comprehension.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Verbal identity.",
+          "sections": [
+            {
+              "heading": "Method: translate brand attributes into writing decisions",
+              "start_line": 33,
+              "end_line": 40,
+              "locator": "#L33-L40"
+            },
+            {
+              "heading": "Method: evaluate tone and understanding separately",
+              "start_line": 49,
+              "end_line": 56,
+              "locator": "#L49-L56"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-08",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+          "git_blob_sha": "d9857b8af435edb8846cbbd2e0bbe15a3ea007e3",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/11-implementation/tokens-assets-and-handover.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Operational reuse.",
+          "sections": [
+            {
+              "heading": "Token roles",
+              "start_line": 15,
+              "end_line": 20,
+              "locator": "#L15-L20"
+            },
+            {
+              "heading": "Asset contracts",
+              "start_line": 21,
+              "end_line": 26,
+              "locator": "#L21-L26"
+            },
+            {
+              "heading": "Handover",
+              "start_line": 27,
+              "end_line": 32,
+              "locator": "#L27-L32"
+            },
+            {
+              "heading": "Change control",
+              "start_line": 33,
+              "end_line": 36,
+              "locator": "#L33-L36"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-09",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "POURS_Access_Experience_and_Brand_Promise.md",
+          "git_blob_sha": "2ba2abdf992af3012b53d090e9147bd0ebe6d7f9",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/POURS_Access_Experience_and_Brand_Promise.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Current five lenses.",
+          "sections": [
+            {
+              "heading": "The five emotional descriptions",
+              "start_line": 29,
+              "end_line": 50,
+              "locator": "#L29-L50"
+            },
+            {
+              "heading": "Satisfactory as a fifth proposed principle",
+              "start_line": 60,
+              "end_line": 67,
+              "locator": "#L60-L67"
+            },
+            {
+              "heading": "A brand is a promise that needs evidence",
+              "start_line": 68,
+              "end_line": 73,
+              "locator": "#L68-L73"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-10",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+          "git_blob_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Brand_Values_and_Inclusive_Experience_Research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Evidence methods.",
+          "sections": [
+            {
+              "heading": "Start with the organisation’s actual promise",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "Promise-to-evidence worksheet",
+              "start_line": 31,
+              "end_line": 48,
+              "locator": "#L31-L48"
+            },
+            {
+              "heading": "An accessible study sequence",
+              "start_line": 49,
+              "end_line": 58,
+              "locator": "#L49-L58"
+            },
+            {
+              "heading": "Reporting, ownership and evidence limits",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-13",
+          "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+          "revision": "12b23c2231a9da037e6ec8bfb5798d054c302c31",
+          "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+          "git_blob_sha": "1216e883e5322190d344d3c033f1d86f16133338",
+          "source_url": "https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/12b23c2231a9da037e6ec8bfb5798d054c302c31/Accessible_Typography_for_UX_and_Brand_Systems.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Independent owner.",
+          "sections": [
+            {
+              "heading": "5. Brand expression and emotional accessibility",
+              "start_line": 217,
+              "end_line": 235,
+              "locator": "#L217-L235"
+            },
+            {
+              "heading": "6. Language script and technical delivery",
+              "start_line": 236,
+              "end_line": 264,
+              "locator": "#L236-L264"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-11",
+      "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md",
+      "title": "Content and information design: meaning, structure and reading",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-16"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD03",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Nonvisual reading and meaningful equivalents.",
+          "sections": [
+            {
+              "heading": "2. Understanding and control",
+              "start_line": 87,
+              "end_line": 167,
+              "locator": "#L87-L167"
+            },
+            {
+              "heading": "3. Reducing interaction cost",
+              "start_line": 168,
+              "end_line": 221,
+              "locator": "#L168-L221"
+            },
+            {
+              "heading": "4. Meaning, purpose and intent without dependence on visual memory",
+              "start_line": 222,
+              "end_line": 291,
+              "locator": "#L222-L291"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD06",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Principles_First_Person_Sighted_Perspective.md",
+          "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Visual reading and structure.",
+          "sections": [
+            {
+              "heading": "3. I do not use interfaces as designers may imagine",
+              "start_line": 52,
+              "end_line": 93,
+              "locator": "#L52-L93"
+            },
+            {
+              "heading": "4. I use visual hierarchy to infer meaning",
+              "start_line": 94,
+              "end_line": 109,
+              "locator": "#L94-L109"
+            },
+            {
+              "heading": "5. I want pages divided into clearly defined areas",
+              "start_line": 110,
+              "end_line": 124,
+              "locator": "#L110-L124"
+            },
+            {
+              "heading": "8. I value the removal of needless words",
+              "start_line": 159,
+              "end_line": 180,
+              "locator": "#L159-L180"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Paired lenses.",
+          "sections": [
+            {
+              "heading": "Two UX lenses: related questions, different evidence",
+              "start_line": 78,
+              "end_line": 95,
+              "locator": "#L78-L95"
+            },
+            {
+              "heading": "Typography is part of interaction design",
+              "start_line": 96,
+              "end_line": 113,
+              "locator": "#L96-L113"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB02",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+          "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Structure, language and alternatives.",
+          "sections": [
+            {
+              "heading": "Editorial and Content",
+              "start_line": 326,
+              "end_line": 371,
+              "locator": "#L326-L371"
+            },
+            {
+              "heading": "Structural Requirements",
+              "start_line": 430,
+              "end_line": 459,
+              "locator": "#L430-L459"
+            },
+            {
+              "heading": "Text Equivalents",
+              "start_line": 460,
+              "end_line": 504,
+              "locator": "#L460-L504"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED01",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Accessible_Fonts_and_Typography.md",
+          "git_blob_sha": "f5f69c75b946d3495761f69383a4b13f1d49cc1a",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve practical defaults as scoped starting points; specialist owner.",
+          "sections": [
+            {
+              "heading": "Foundations of Typographic Inclusion",
+              "start_line": 1,
+              "end_line": 46,
+              "locator": "#L1-L46"
+            },
+            {
+              "heading": "Typeface Selection",
+              "start_line": 47,
+              "end_line": 97,
+              "locator": "#L47-L97"
+            },
+            {
+              "heading": "Font Size and Scaling",
+              "start_line": 98,
+              "end_line": 135,
+              "locator": "#L98-L135"
+            },
+            {
+              "heading": "Line Length (Measure)",
+              "start_line": 136,
+              "end_line": 156,
+              "locator": "#L136-L156"
+            },
+            {
+              "heading": "Spacing and Density",
+              "start_line": 157,
+              "end_line": 209,
+              "locator": "#L157-L209"
+            },
+            {
+              "heading": "Alignment and Justification",
+              "start_line": 210,
+              "end_line": 226,
+              "locator": "#L210-L226"
+            },
+            {
+              "heading": "Font Weight and Styling",
+              "start_line": 227,
+              "end_line": 260,
+              "locator": "#L227-L260"
+            },
+            {
+              "heading": "Colour and Contrast",
+              "start_line": 261,
+              "end_line": 294,
+              "locator": "#L261-L294"
+            },
+            {
+              "heading": "Links and Interactive Text",
+              "start_line": 295,
+              "end_line": 305,
+              "locator": "#L295-L305"
+            },
+            {
+              "heading": "Images of Text",
+              "start_line": 306,
+              "end_line": 320,
+              "locator": "#L306-L320"
+            },
+            {
+              "heading": "Responsive Typography",
+              "start_line": 321,
+              "end_line": 335,
+              "locator": "#L321-L335"
+            },
+            {
+              "heading": "User Overrides and Personalisation",
+              "start_line": 336,
+              "end_line": 349,
+              "locator": "#L336-L349"
+            },
+            {
+              "heading": "Language and Direction",
+              "start_line": 350,
+              "end_line": 362,
+              "locator": "#L350-L362"
+            },
+            {
+              "heading": "Icons, Unicode, and Emoji",
+              "start_line": 363,
+              "end_line": 376,
+              "locator": "#L363-L376"
+            },
+            {
+              "heading": "Structural Typography",
+              "start_line": 377,
+              "end_line": 389,
+              "locator": "#L377-L389"
+            },
+            {
+              "heading": "Cognitive Load and Reading Effort",
+              "start_line": 390,
+              "end_line": 403,
+              "locator": "#L390-L403"
+            },
+            {
+              "heading": "Inclusive Brand Expression Through Typography",
+              "start_line": 404,
+              "end_line": 417,
+              "locator": "#L404-L417"
+            },
+            {
+              "heading": "Testing and Validation",
+              "start_line": 418,
+              "end_line": 435,
+              "locator": "#L418-L435"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED11",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Design_Practice.md",
+          "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Editorial disciplines.",
+          "sections": [
+            {
+              "heading": "UX Writing and Inclusive Microcopy",
+              "start_line": 82,
+              "end_line": 100,
+              "locator": "#L82-L100"
+            },
+            {
+              "heading": "Content Design and Inclusive Journeys",
+              "start_line": 101,
+              "end_line": 119,
+              "locator": "#L101-L119"
+            },
+            {
+              "heading": "Information Design and Cognitive Clarity",
+              "start_line": 120,
+              "end_line": 137,
+              "locator": "#L120-L137"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED17",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+          "git_blob_sha": "80f7c6bc569384d7e48dcfda6f8522825a9211f5",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only.",
+          "sections": [
+            {
+              "heading": "Structural Accessibility and Semantic Design guidance moved",
+              "start_line": 1,
+              "end_line": 9,
+              "locator": "#L1-L9"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED20",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Understanding Forms as Cognitive Journeys.md",
+          "git_blob_sha": "dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Meaning within tasks; detailed forms DT-12.",
+          "sections": [
+            {
+              "heading": "Labels and Meaning: Communicating Intent Clearly",
+              "start_line": 34,
+              "end_line": 56,
+              "locator": "#L34-L56"
+            },
+            {
+              "heading": "Layout and Spatial Relationships",
+              "start_line": 78,
+              "end_line": 97,
+              "locator": "#L78-L97"
+            },
+            {
+              "heading": "Grouping Related Inputs",
+              "start_line": 98,
+              "end_line": 117,
+              "locator": "#L98-L117"
+            },
+            {
+              "heading": "Instructions and Supporting Information",
+              "start_line": 118,
+              "end_line": 136,
+              "locator": "#L118-L136"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM04",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+          "git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Primary semantic module.",
+          "sections": [
+            {
+              "heading": "Purpose and relationship to multimodal UX",
+              "start_line": 3,
+              "end_line": 8,
+              "locator": "#L3-L8"
+            },
+            {
+              "heading": "1. Structure communicates meaning and orientation",
+              "start_line": 9,
+              "end_line": 16,
+              "locator": "#L9-L16"
+            },
+            {
+              "heading": "2. Headings and content hierarchy",
+              "start_line": 17,
+              "end_line": 25,
+              "locator": "#L17-L25"
+            },
+            {
+              "heading": "3. Containers, regions, and grouping",
+              "start_line": 26,
+              "end_line": 31,
+              "locator": "#L26-L31"
+            },
+            {
+              "heading": "4. Landmarks and orientation",
+              "start_line": 32,
+              "end_line": 37,
+              "locator": "#L32-L37"
+            },
+            {
+              "heading": "5. Navigation and route changes",
+              "start_line": 38,
+              "end_line": 49,
+              "locator": "#L38-L49"
+            },
+            {
+              "heading": "6. Roles, states, and interaction meaning",
+              "start_line": 50,
+              "end_line": 55,
+              "locator": "#L50-L55"
+            },
+            {
+              "heading": "7. Structure across modalities",
+              "start_line": 56,
+              "end_line": 61,
+              "locator": "#L56-L61"
+            },
+            {
+              "heading": "Design and agent review prompts",
+              "start_line": 62,
+              "end_line": 75,
+              "locator": "#L62-L75"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-06",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/06-text-alternatives/decision-process.md",
+          "git_blob_sha": "9380c81eb318d8c8d31d15e5e25701b97c3ae92e",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/06-text-alternatives/decision-process.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Asset owner.",
+          "sections": [
+            {
+              "heading": "Choose the right treatment",
+              "start_line": 27,
+              "end_line": 37,
+              "locator": "#L27-L37"
+            },
+            {
+              "heading": "Empty is different from missing",
+              "start_line": 38,
+              "end_line": 45,
+              "locator": "#L38-L45"
+            },
+            {
+              "heading": "Method: record the meaning before writing the alternative",
+              "start_line": 46,
+              "end_line": 53,
+              "locator": "#L46-L53"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-07",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "guidance/07-language/voice-tone-and-comprehension.md",
+          "git_blob_sha": "20773000f7ada2bb7ae6ffdb1dd8ec7397e334ed",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/07-language/voice-tone-and-comprehension.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Verbal identity.",
+          "sections": [
+            {
+              "heading": "Clarity is part of personality",
+              "start_line": 17,
+              "end_line": 22,
+              "locator": "#L17-L22"
+            },
+            {
+              "heading": "Method: design a comprehension path",
+              "start_line": 41,
+              "end_line": 48,
+              "locator": "#L41-L48"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-13",
+          "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+          "revision": "12b23c2231a9da037e6ec8bfb5798d054c302c31",
+          "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+          "git_blob_sha": "1216e883e5322190d344d3c033f1d86f16133338",
+          "source_url": "https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/12b23c2231a9da037e6ec8bfb5798d054c302c31/Accessible_Typography_for_UX_and_Brand_Systems.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Specialist typography.",
+          "sections": [
+            {
+              "heading": "1. The three parts of accessible typography",
+              "start_line": 110,
+              "end_line": 133,
+              "locator": "#L110-L133"
+            },
+            {
+              "heading": "2. Legibility and readability",
+              "start_line": 134,
+              "end_line": 162,
+              "locator": "#L134-L162"
+            },
+            {
+              "heading": "3. How visual reading informs design",
+              "start_line": 163,
+              "end_line": 174,
+              "locator": "#L163-L174"
+            },
+            {
+              "heading": "4. Choosing and evaluating a typeface",
+              "start_line": 175,
+              "end_line": 216,
+              "locator": "#L175-L216"
+            },
+            {
+              "heading": "5. Brand expression and emotional accessibility",
+              "start_line": 217,
+              "end_line": 235,
+              "locator": "#L217-L235"
+            },
+            {
+              "heading": "6. Language script and technical delivery",
+              "start_line": 236,
+              "end_line": 264,
+              "locator": "#L236-L264"
+            },
+            {
+              "heading": "7. Testing typography in context",
+              "start_line": 265,
+              "end_line": 299,
+              "locator": "#L265-L299"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-14",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Cognitive Design Principles.md",
+          "git_blob_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Cognitive%20Design%20Principles.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Cognitive UX routes.",
+          "sections": [
+            {
+              "heading": "4. Clear Communication",
+              "start_line": 36,
+              "end_line": 45,
+              "locator": "#L36-L45"
+            },
+            {
+              "heading": "6. Patterns",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            },
+            {
+              "heading": "7. Recognition Rather than Recall",
+              "start_line": 62,
+              "end_line": 69,
+              "locator": "#L62-L69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-12",
+      "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md",
+      "title": "Interaction and usability: control, understanding and recovery",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-16"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD03",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Nonvisual control and recovery.",
+          "sections": [
+            {
+              "heading": "1. Outcomes I must be able to achieve",
+              "start_line": 41,
+              "end_line": 86,
+              "locator": "#L41-L86"
+            },
+            {
+              "heading": "2. Understanding and control",
+              "start_line": 87,
+              "end_line": 167,
+              "locator": "#L87-L167"
+            },
+            {
+              "heading": "3. Reducing interaction cost",
+              "start_line": 168,
+              "end_line": 221,
+              "locator": "#L168-L221"
+            },
+            {
+              "heading": "5. Preferences that must remain choices",
+              "start_line": 292,
+              "end_line": 325,
+              "locator": "#L292-L325"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD06",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Principles_First_Person_Sighted_Perspective.md",
+          "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Visual and cognitive expectations.",
+          "sections": [
+            {
+              "heading": "2. I want an interface to be self-evident or self-explanatory",
+              "start_line": 34,
+              "end_line": 51,
+              "locator": "#L34-L51"
+            },
+            {
+              "heading": "6. I want interactive things to be unmistakable",
+              "start_line": 125,
+              "end_line": 143,
+              "locator": "#L125-L143"
+            },
+            {
+              "heading": "9. I expect navigation to answer persistent questions",
+              "start_line": 181,
+              "end_line": 206,
+              "locator": "#L181-L206"
+            },
+            {
+              "heading": "12. I have a limited reservoir of goodwill",
+              "start_line": 249,
+              "end_line": 277,
+              "locator": "#L249-L277"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD07",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "UX_Practice_From_Principles_to_People.md",
+          "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Interaction contract.",
+          "sections": [
+            {
+              "heading": "Why affordances, signifiers and conventions belong at the foundation",
+              "start_line": 29,
+              "end_line": 77,
+              "locator": "#L29-L77"
+            },
+            {
+              "heading": "A practical UX cycle",
+              "start_line": 114,
+              "end_line": 227,
+              "locator": "#L114-L227"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB02",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+          "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Scope and focus.",
+          "sections": [
+            {
+              "heading": "Design Requirements",
+              "start_line": 146,
+              "end_line": 325,
+              "locator": "#L146-L325"
+            },
+            {
+              "heading": "Focus and Navigation",
+              "start_line": 372,
+              "end_line": 429,
+              "locator": "#L372-L429"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Meaningful choices.",
+          "sections": [
+            {
+              "heading": "4. Ten recurring interaction obstacles",
+              "start_line": 170,
+              "end_line": 190,
+              "locator": "#L170-L190"
+            },
+            {
+              "heading": "5. Fifteen user preferences and strategies",
+              "start_line": 191,
+              "end_line": 216,
+              "locator": "#L191-L216"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED05",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Cognitive Design Principles.md",
+          "git_blob_sha": "46bc371340317ebdada28620a57a572e831225ae",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Cognitive%20Design%20Principles.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only.",
+          "sections": [
+            {
+              "heading": "Cognitive Design Principles guidance moved",
+              "start_line": 1,
+              "end_line": 7,
+              "locator": "#L1-L7"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED20",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Understanding Forms as Cognitive Journeys.md",
+          "git_blob_sha": "dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Full form journey and prompt design concepts.",
+          "sections": [
+            {
+              "heading": "Understanding Forms as Cognitive Journeys",
+              "start_line": 1,
+              "end_line": 33,
+              "locator": "#L1-L33"
+            },
+            {
+              "heading": "Labels and Meaning: Communicating Intent Clearly",
+              "start_line": 34,
+              "end_line": 56,
+              "locator": "#L34-L56"
+            },
+            {
+              "heading": "Accessible Names and Multimodal Interpretation",
+              "start_line": 57,
+              "end_line": 77,
+              "locator": "#L57-L77"
+            },
+            {
+              "heading": "Layout and Spatial Relationships",
+              "start_line": 78,
+              "end_line": 97,
+              "locator": "#L78-L97"
+            },
+            {
+              "heading": "Grouping Related Inputs",
+              "start_line": 98,
+              "end_line": 117,
+              "locator": "#L98-L117"
+            },
+            {
+              "heading": "Instructions and Supporting Information",
+              "start_line": 118,
+              "end_line": 136,
+              "locator": "#L118-L136"
+            },
+            {
+              "heading": "Required and Optional Fields",
+              "start_line": 137,
+              "end_line": 154,
+              "locator": "#L137-L154"
+            },
+            {
+              "heading": "Input Types and Interaction Controls",
+              "start_line": 155,
+              "end_line": 172,
+              "locator": "#L155-L172"
+            },
+            {
+              "heading": "Validation and Error Prevention",
+              "start_line": 173,
+              "end_line": 190,
+              "locator": "#L173-L190"
+            },
+            {
+              "heading": "Error Messages and Recovery",
+              "start_line": 191,
+              "end_line": 208,
+              "locator": "#L191-L208"
+            },
+            {
+              "heading": "Submission Behaviour and Predictability",
+              "start_line": 209,
+              "end_line": 226,
+              "locator": "#L209-L226"
+            },
+            {
+              "heading": "Feedback After Submission",
+              "start_line": 227,
+              "end_line": 245,
+              "locator": "#L227-L245"
+            },
+            {
+              "heading": "Buttons and Calls to Action",
+              "start_line": 246,
+              "end_line": 263,
+              "locator": "#L246-L263"
+            },
+            {
+              "heading": "Progressive Enhancement and Resilience",
+              "start_line": 264,
+              "end_line": 281,
+              "locator": "#L264-L281"
+            },
+            {
+              "heading": "Multimodal Design Principles for AI‑Generated Interfaces",
+              "start_line": 282,
+              "end_line": 310,
+              "locator": "#L282-L310"
+            },
+            {
+              "heading": "Designer Mindset: Accessibility as Quality",
+              "start_line": 311,
+              "end_line": 325,
+              "locator": "#L311-L325"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM04",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+          "git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "State and structure.",
+          "sections": [
+            {
+              "heading": "5. Navigation and route changes",
+              "start_line": 38,
+              "end_line": 49,
+              "locator": "#L38-L49"
+            },
+            {
+              "heading": "6. Roles, states, and interaction meaning",
+              "start_line": 50,
+              "end_line": 55,
+              "locator": "#L50-L55"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-14",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Cognitive Design Principles.md",
+          "git_blob_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Cognitive%20Design%20Principles.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning CP definitions.",
+          "sections": [
+            {
+              "heading": "1. Standard Elements",
+              "start_line": 12,
+              "end_line": 19,
+              "locator": "#L12-L19"
+            },
+            {
+              "heading": "2. Affordances and Signifiers",
+              "start_line": 20,
+              "end_line": 27,
+              "locator": "#L20-L27"
+            },
+            {
+              "heading": "3. Simplicity",
+              "start_line": 28,
+              "end_line": 35,
+              "locator": "#L28-L35"
+            },
+            {
+              "heading": "4. Clear Communication",
+              "start_line": 36,
+              "end_line": 45,
+              "locator": "#L36-L45"
+            },
+            {
+              "heading": "5. Redundancies",
+              "start_line": 46,
+              "end_line": 53,
+              "locator": "#L46-L53"
+            },
+            {
+              "heading": "6. Patterns",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            },
+            {
+              "heading": "7. Recognition Rather than Recall",
+              "start_line": 62,
+              "end_line": 69,
+              "locator": "#L62-L69"
+            },
+            {
+              "heading": "8. Variable Stimuli and the Pop-Out Effect",
+              "start_line": 70,
+              "end_line": 77,
+              "locator": "#L70-L77"
+            },
+            {
+              "heading": "9. Feedback and Notification",
+              "start_line": 78,
+              "end_line": 85,
+              "locator": "#L78-L85"
+            },
+            {
+              "heading": "10. User Control and Choice",
+              "start_line": 86,
+              "end_line": 92,
+              "locator": "#L86-L92"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-15",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Interruption_Recovery_and_Task_Continuity.md",
+          "git_blob_sha": "fb14616a461266c5b867b8d82b789c6912fcea1c",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Interruption_Recovery_and_Task_Continuity.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Interruption and continuity.",
+          "sections": [
+            {
+              "heading": "Design approaches",
+              "start_line": 19,
+              "end_line": 36,
+              "locator": "#L19-L36"
+            },
+            {
+              "heading": "Implementation contract",
+              "start_line": 50,
+              "end_line": 59,
+              "locator": "#L50-L59"
+            },
+            {
+              "heading": "Evaluation procedures",
+              "start_line": 60,
+              "end_line": 91,
+              "locator": "#L60-L91"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-16",
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+          "path": "Warnings_Habituation_and_Notification_Management.md",
+          "git_blob_sha": "217677076d61d023eee099f37b0905ae7e09ead2",
+          "source_url": "https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Warnings_Habituation_and_Notification_Management.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Feedback, attention and warning.",
+          "sections": [
+            {
+              "heading": "Design approaches",
+              "start_line": 19,
+              "end_line": 36,
+              "locator": "#L19-L36"
+            },
+            {
+              "heading": "Implementation contract",
+              "start_line": 50,
+              "end_line": 59,
+              "locator": "#L50-L59"
+            },
+            {
+              "heading": "Evaluation procedures",
+              "start_line": 60,
+              "end_line": 91,
+              "locator": "#L60-L91"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-13",
+      "path": "design-disciplines/product-and-service/capability-and-whole-experience.md",
+      "title": "Product and service design: capability and the whole experience",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-02",
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-14",
+        "ED-15",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-KB01",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Accessibility Is Not Always Equal.md",
+          "git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Socioeconomic and cultural constraints; no historical numeric claims.",
+          "sections": [
+            {
+              "heading": "Accessibility as a Socioeconomic System",
+              "start_line": 59,
+              "end_line": 127,
+              "locator": "#L59-L127"
+            },
+            {
+              "heading": "Global Accessibility Inequality",
+              "start_line": 128,
+              "end_line": 201,
+              "locator": "#L128-L201"
+            },
+            {
+              "heading": "Older Technologies and Legacy Access",
+              "start_line": 202,
+              "end_line": 277,
+              "locator": "#L202-L277"
+            },
+            {
+              "heading": "Disability, Poverty, and Economic Exclusion",
+              "start_line": 278,
+              "end_line": 404,
+              "locator": "#L278-L404"
+            },
+            {
+              "heading": "The Biases of Accessibility Data",
+              "start_line": 405,
+              "end_line": 486,
+              "locator": "#L405-L486"
+            },
+            {
+              "heading": "Ethics, Class, and Digital Society",
+              "start_line": 487,
+              "end_line": 574,
+              "locator": "#L487-L574"
+            },
+            {
+              "heading": "Planning Approaches and Strategic Recommendations",
+              "start_line": 575,
+              "end_line": 750,
+              "locator": "#L575-L750"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED11",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Inclusive_Design_Practice.md",
+          "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Whole product and service.",
+          "sections": [
+            {
+              "heading": "Designing the Whole Experience",
+              "start_line": 267,
+              "end_line": 284,
+              "locator": "#L267-L284"
+            },
+            {
+              "heading": "Defining the intended audience and context",
+              "start_line": 285,
+              "end_line": 302,
+              "locator": "#L285-L302"
+            },
+            {
+              "heading": "Designing for a wide range of people",
+              "start_line": 303,
+              "end_line": 318,
+              "locator": "#L303-L318"
+            },
+            {
+              "heading": "Designing the Whole System",
+              "start_line": 319,
+              "end_line": 334,
+              "locator": "#L319-L334"
+            },
+            {
+              "heading": "Beyond Visual Design",
+              "start_line": 335,
+              "end_line": 350,
+              "locator": "#L335-L350"
+            },
+            {
+              "heading": "Designing for Delight, Not Just Compliance",
+              "start_line": 231,
+              "end_line": 248,
+              "locator": "#L231-L248"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB05",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "The_Synchronicity_of_Good_Experience.md",
+          "git_blob_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Organisational design seams.",
+          "sections": [
+            {
+              "heading": "Customers do not experience departments",
+              "start_line": 38,
+              "end_line": 53,
+              "locator": "#L38-L53"
+            },
+            {
+              "heading": "What is being synchronised?",
+              "start_line": 54,
+              "end_line": 77,
+              "locator": "#L54-L77"
+            },
+            {
+              "heading": "The experience is the organisation",
+              "start_line": 168,
+              "end_line": 186,
+              "locator": "#L168-L186"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-PD01",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Philosophy.",
+          "sections": [
+            {
+              "heading": "A multimodal view of good digital design",
+              "start_line": 189,
+              "end_line": 197,
+              "locator": "#L189-L197"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Continuity.",
+          "sections": [
+            {
+              "heading": "1. Start from human and contextual variability",
+              "start_line": 11,
+              "end_line": 16,
+              "locator": "#L11-L16"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "9. Apply the principles across contexts",
+              "start_line": 79,
+              "end_line": 87,
+              "locator": "#L79-L87"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-24",
+          "repository": "Double-FW/Inclusive-Media-Interfaces",
+          "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+          "path": "Physical_and_Connected_Product_Control.md",
+          "git_blob_sha": "689af1026f0609d7f09251a80b1a3ee0eb2fddd9",
+          "source_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Physical_and_Connected_Product_Control.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Context-specific connected control.",
+          "sections": [
+            {
+              "heading": "2. Treat hardware as part of the interface",
+              "start_line": 18,
+              "end_line": 23,
+              "locator": "#L18-L23"
+            },
+            {
+              "heading": "3. Connect controls to system state",
+              "start_line": 24,
+              "end_line": 34,
+              "locator": "#L24-L34"
+            },
+            {
+              "heading": "4. Design for shared and private spaces",
+              "start_line": 35,
+              "end_line": 40,
+              "locator": "#L35-L40"
+            },
+            {
+              "heading": "5. Interoperate with the wider assistive ecosystem",
+              "start_line": 41,
+              "end_line": 49,
+              "locator": "#L41-L49"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-02",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+          "git_blob_sha": "22be754b7ecd1e21f8112b73d60c809c36189423",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/customer-experience/01-brand-values-through-customer-journeys.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Service seam.",
+          "sections": [
+            {
+              "heading": "8. Own the handoffs and cumulative burden",
+              "start_line": 135,
+              "end_line": 151,
+              "locator": "#L135-L151"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-15",
+      "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md",
+      "title": "Ethical interaction: choice integrity and agency",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-04",
+        "ED-05",
+        "ED-07",
+        "ED-09",
+        "ED-12",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD02",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+          "git_blob_sha": "4d353a779ebf1ef63cc50634a077078e3c8153a5",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Responsibility and transferred burden.",
+          "sections": [
+            {
+              "heading": "Exploring Dieter Rams’s warning through his ten principles",
+              "start_line": 3,
+              "end_line": 20,
+              "locator": "#L3-L20"
+            },
+            {
+              "heading": "What the ten principles ask of us",
+              "start_line": 193,
+              "end_line": 200,
+              "locator": "#L193-L200"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB07",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Primary principles, patterns and seven-step evaluation.",
+          "sections": [
+            {
+              "heading": "1. Interaction-based exclusion",
+              "start_line": 92,
+              "end_line": 103,
+              "locator": "#L92-L103"
+            },
+            {
+              "heading": "2. Why WCAG conformance is not the whole answer",
+              "start_line": 104,
+              "end_line": 122,
+              "locator": "#L104-L122"
+            },
+            {
+              "heading": "3. Principles for non-deceptive, inclusive interaction",
+              "start_line": 123,
+              "end_line": 152,
+              "locator": "#L123-L152"
+            },
+            {
+              "heading": "4. Pattern examples and safer alternatives",
+              "start_line": 153,
+              "end_line": 219,
+              "locator": "#L153-L219"
+            },
+            {
+              "heading": "6. Evaluation method for people and AI systems",
+              "start_line": 220,
+              "end_line": 251,
+              "locator": "#L220-L251"
+            },
+            {
+              "heading": "7. Governance and escalation",
+              "start_line": 252,
+              "end_line": 266,
+              "locator": "#L252-L266"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-39",
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "revision": "89b7040b82fb9af4274f7caee5d537bb3e950792",
+          "path": "Section 29: Dark Patterns and Inclusive Experience Review.md",
+          "git_blob_sha": "06f3ac6cb722d8d59e9b2f84dd77b19b394e83bd",
+          "source_url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/89b7040b82fb9af4274f7caee5d537bb3e950792/Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Retail-specific owner; not universal standards or actual findings.",
+          "sections": [
+            {
+              "heading": "Requirement",
+              "start_line": 54,
+              "end_line": 74,
+              "locator": "#L54-L74"
+            },
+            {
+              "heading": "Acceptance Criteria",
+              "start_line": 451,
+              "end_line": 469,
+              "locator": "#L451-L469"
+            },
+            {
+              "heading": "Testing Procedure",
+              "start_line": 485,
+              "end_line": 533,
+              "locator": "#L485-L533"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-20",
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+          "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "git_blob_sha": "61de1ae519a453812def8c5690aa0a5123267fd8",
+          "source_url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Games-specific safeguards.",
+          "sections": [
+            {
+              "heading": "6. Children, shared accounts and spending safeguards",
+              "start_line": 102,
+              "end_line": 107,
+              "locator": "#L102-L107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-16",
+      "path": "applications/web-and-mobile/experience-application.md",
+      "title": "Web and mobile experience design",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-10",
+        "ED-14",
+        "ED-16"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-KB02",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+          "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Every source protection and test family retained; source labels not binding authority.",
+          "sections": [
+            {
+              "heading": "Foundational Principles",
+              "start_line": 46,
+              "end_line": 63,
+              "locator": "#L46-L63"
+            },
+            {
+              "heading": "Audio and Video",
+              "start_line": 64,
+              "end_line": 145,
+              "locator": "#L64-L145"
+            },
+            {
+              "heading": "Design Requirements",
+              "start_line": 146,
+              "end_line": 325,
+              "locator": "#L146-L325"
+            },
+            {
+              "heading": "Editorial and Content",
+              "start_line": 326,
+              "end_line": 371,
+              "locator": "#L326-L371"
+            },
+            {
+              "heading": "Focus and Navigation",
+              "start_line": 372,
+              "end_line": 429,
+              "locator": "#L372-L429"
+            },
+            {
+              "heading": "Structural Requirements",
+              "start_line": 430,
+              "end_line": 459,
+              "locator": "#L430-L459"
+            },
+            {
+              "heading": "Text Equivalents",
+              "start_line": 460,
+              "end_line": 504,
+              "locator": "#L460-L504"
+            },
+            {
+              "heading": "Implementation Recommendations",
+              "start_line": 505,
+              "end_line": 513,
+              "locator": "#L505-L513"
+            },
+            {
+              "heading": "Outcome-Based Validation",
+              "start_line": 514,
+              "end_line": 524,
+              "locator": "#L514-L524"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Relevant multimodal scope.",
+          "sections": [
+            {
+              "heading": "1. Start from human and contextual variability",
+              "start_line": 11,
+              "end_line": 16,
+              "locator": "#L11-L16"
+            },
+            {
+              "heading": "3. Support meaningful input choice",
+              "start_line": 31,
+              "end_line": 42,
+              "locator": "#L31-L42"
+            },
+            {
+              "heading": "4. Design outputs and feedback for the task",
+              "start_line": 43,
+              "end_line": 52,
+              "locator": "#L43-L52"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "9. Apply the principles across contexts",
+              "start_line": 79,
+              "end_line": 87,
+              "locator": "#L79-L87"
+            },
+            {
+              "heading": "10. Research, evaluation, and iteration",
+              "start_line": 88,
+              "end_line": 93,
+              "locator": "#L88-L93"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-38",
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "revision": "89b7040b82fb9af4274f7caee5d537bb3e950792",
+          "path": "Section 1: Introduction.md",
+          "git_blob_sha": "d143d15b01809808f91c81aeb0bb276afe4e4d09",
+          "source_url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/89b7040b82fb9af4274f7caee5d537bb3e950792/Section%201%3A%20Introduction.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Retail owner example.",
+          "sections": [
+            {
+              "heading": "Native HTML First",
+              "start_line": 234,
+              "end_line": 266,
+              "locator": "#L234-L266"
+            },
+            {
+              "heading": "Comparable experience across interaction modes",
+              "start_line": 371,
+              "end_line": 390,
+              "locator": "#L371-L390"
+            },
+            {
+              "heading": "Acceptance Criteria",
+              "start_line": 391,
+              "end_line": 407,
+              "locator": "#L391-L407"
+            },
+            {
+              "heading": "Testing Procedure",
+              "start_line": 436,
+              "end_line": 468,
+              "locator": "#L436-L468"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-17",
+      "path": "applications/customer-and-commercial-experience/whole-relationship.md",
+      "title": "Customer and commercial experience: the whole relationship",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-05",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-14",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-ED07",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "E-Commerce Customer Lifecycle.md",
+          "git_blob_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "All original phases retained as scope; three detailed and outcomes hypotheses.",
+          "sections": [
+            {
+              "heading": "Introduction: Accessibility Across the Customer Lifecycle",
+              "start_line": 6,
+              "end_line": 28,
+              "locator": "#L6-L28"
+            },
+            {
+              "heading": "Why This Matters (Business Context)",
+              "start_line": 29,
+              "end_line": 61,
+              "locator": "#L29-L61"
+            },
+            {
+              "heading": "Approach",
+              "start_line": 62,
+              "end_line": 88,
+              "locator": "#L62-L88"
+            },
+            {
+              "heading": "Lifecycle Overview",
+              "start_line": 89,
+              "end_line": 113,
+              "locator": "#L89-L113"
+            },
+            {
+              "heading": "Phase 1: Awareness and Marketing Communications",
+              "start_line": 114,
+              "end_line": 198,
+              "locator": "#L114-L198"
+            },
+            {
+              "heading": "Phase 2: Discovery and Research",
+              "start_line": 199,
+              "end_line": 282,
+              "locator": "#L199-L282"
+            },
+            {
+              "heading": "Phase 3: Product Evaluation and Decision-Making",
+              "start_line": 283,
+              "end_line": 359,
+              "locator": "#L283-L359"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-02",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+          "git_blob_sha": "22be754b7ecd1e21f8112b73d60c809c36189423",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/customer-experience/01-brand-values-through-customer-journeys.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Current branded journey.",
+          "sections": [
+            {
+              "heading": "2. Turn values into process decisions",
+              "start_line": 35,
+              "end_line": 50,
+              "locator": "#L35-L50"
+            },
+            {
+              "heading": "3. Draw the journey from the branding guidance",
+              "start_line": 51,
+              "end_line": 70,
+              "locator": "#L51-L70"
+            },
+            {
+              "heading": "4. Map the complete relationship using C00–C10",
+              "start_line": 71,
+              "end_line": 88,
+              "locator": "#L71-L88"
+            },
+            {
+              "heading": "5. Apply the retail implementation bridge",
+              "start_line": 89,
+              "end_line": 104,
+              "locator": "#L89-L104"
+            },
+            {
+              "heading": "6. Extend the approach to games, XR and media",
+              "start_line": 105,
+              "end_line": 118,
+              "locator": "#L105-L118"
+            },
+            {
+              "heading": "7. Make email part of the process",
+              "start_line": 119,
+              "end_line": 134,
+              "locator": "#L119-L134"
+            },
+            {
+              "heading": "8. Own the handoffs and cumulative burden",
+              "start_line": 135,
+              "end_line": 151,
+              "locator": "#L135-L151"
+            },
+            {
+              "heading": "9. Evaluate the relationship and improve it",
+              "start_line": 152,
+              "end_line": 170,
+              "locator": "#L152-L170"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-34",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "git_blob_sha": "14e867f8603ffe89d5e720d980620c62deb114ac",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning C00–C10.",
+          "sections": [
+            {
+              "heading": "2 Marketing models and the lifecycle structure",
+              "start_line": 35,
+              "end_line": 79,
+              "locator": "#L35-L79"
+            },
+            {
+              "heading": "3 Brand experience as the organising promise",
+              "start_line": 80,
+              "end_line": 101,
+              "locator": "#L80-L101"
+            },
+            {
+              "heading": "4 Lifecycle mapping",
+              "start_line": 102,
+              "end_line": 224,
+              "locator": "#L102-L224"
+            },
+            {
+              "heading": "5 Cognitive design at every stage",
+              "start_line": 225,
+              "end_line": 243,
+              "locator": "#L225-L243"
+            },
+            {
+              "heading": "9 Functional segmentation and changing needs",
+              "start_line": 325,
+              "end_line": 348,
+              "locator": "#L325-L348"
+            },
+            {
+              "heading": "11 Measurement based on equivalence and satisfaction",
+              "start_line": 365,
+              "end_line": 410,
+              "locator": "#L365-L410"
+            },
+            {
+              "heading": "14 Delivery record and management flow",
+              "start_line": 442,
+              "end_line": 480,
+              "locator": "#L442-L480"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-35",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Shopping_Service_Handoff_Record.md",
+          "git_blob_sha": "5eedafe5650c76e354942d946d1c7dd7dd1f3315",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Shopping_Service_Handoff_Record.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Service seam.",
+          "sections": [
+            {
+              "heading": "Handoff setup",
+              "start_line": 5,
+              "end_line": 23,
+              "locator": "#L5-L23"
+            },
+            {
+              "heading": "Example: an unconfirmed delivery handoff",
+              "start_line": 24,
+              "end_line": 31,
+              "locator": "#L24-L31"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-36",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Shopping_Outcome_and_Experience_Evidence.md",
+          "git_blob_sha": "3d5b370ef1d9188067a6ec696fc8d1b97a398fcc",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Shopping_Outcome_and_Experience_Evidence.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Outcome methods.",
+          "sections": [
+            {
+              "heading": "Begin with what matters to the customer",
+              "start_line": 5,
+              "end_line": 20,
+              "locator": "#L5-L20"
+            },
+            {
+              "heading": "Plan comparable experience",
+              "start_line": 30,
+              "end_line": 35,
+              "locator": "#L30-L35"
+            },
+            {
+              "heading": "Keep evidence roles separate",
+              "start_line": 36,
+              "end_line": 47,
+              "locator": "#L36-L47"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-37",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Agentic_Shopping_and_Delegation.md",
+          "git_blob_sha": "cf3509cafc579f71a3d717b6a0362de3934238b7",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Agentic_Shopping_and_Delegation.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Delegate by mandate.",
+          "sections": [
+            {
+              "heading": "Start with the customer's chosen goal",
+              "start_line": 5,
+              "end_line": 10,
+              "locator": "#L5-L10"
+            },
+            {
+              "heading": "Authority, handoff and recovery",
+              "start_line": 23,
+              "end_line": 34,
+              "locator": "#L23-L34"
+            },
+            {
+              "heading": "Who does the agent serve?",
+              "start_line": 47,
+              "end_line": 55,
+              "locator": "#L47-L55"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-38",
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "revision": "89b7040b82fb9af4274f7caee5d537bb3e950792",
+          "path": "Section 1: Introduction.md",
+          "git_blob_sha": "d143d15b01809808f91c81aeb0bb276afe4e4d09",
+          "source_url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/89b7040b82fb9af4274f7caee5d537bb3e950792/Section%201%3A%20Introduction.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Retail implementation owner.",
+          "sections": [
+            {
+              "heading": "Purpose",
+              "start_line": 5,
+              "end_line": 36,
+              "locator": "#L5-L36"
+            },
+            {
+              "heading": "Customer Goal",
+              "start_line": 102,
+              "end_line": 113,
+              "locator": "#L102-L113"
+            },
+            {
+              "heading": "Comparable experience across interaction modes",
+              "start_line": 371,
+              "end_line": 390,
+              "locator": "#L371-L390"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-40",
+          "repository": "Double-FW/Accessible-Email-Design",
+          "revision": "8683898241339b725337f182c6cc38cfbdcb800f",
+          "path": "Email_Accessibility.md",
+          "git_blob_sha": "f10c59b081582205101cfbfac736d3d994813229",
+          "source_url": "https://github.com/Double-FW/Accessible-Email-Design/blob/8683898241339b725337f182c6cc38cfbdcb800f/Email_Accessibility.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Email specialist.",
+          "sections": [
+            {
+              "heading": "Scope and authority",
+              "start_line": 13,
+              "end_line": 24,
+              "locator": "#L13-L24"
+            },
+            {
+              "heading": "3. Logical Reading Order",
+              "start_line": 61,
+              "end_line": 70,
+              "locator": "#L61-L70"
+            },
+            {
+              "heading": "7. Alternative Text for Images",
+              "start_line": 101,
+              "end_line": 110,
+              "locator": "#L101-L110"
+            },
+            {
+              "heading": "8. Meaningful Link Text",
+              "start_line": 111,
+              "end_line": 120,
+              "locator": "#L111-L120"
+            },
+            {
+              "heading": "10. Responsive Design",
+              "start_line": 131,
+              "end_line": 140,
+              "locator": "#L131-L140"
+            },
+            {
+              "heading": "16. Pre-Send Accessibility Review",
+              "start_line": 191,
+              "end_line": 202,
+              "locator": "#L191-L202"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-18",
+      "path": "applications/media-and-connected-products/experience-application.md",
+      "title": "Media and connected product experiences",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-11",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-ED02",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Accessible_Interactive_Media_Control.md",
+          "git_blob_sha": "b0404e4f809ca2ee77abc14ba0694d9e51a20c12",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Interactive_Media_Control.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only.",
+          "sections": [
+            {
+              "heading": "Accessible Interactive Media Control guidance moved",
+              "start_line": 1,
+              "end_line": 10,
+              "locator": "#L1-L10"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-ED06",
+          "repository": "Double-FW/Inclusive_and_Effective_Design",
+          "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+          "path": "Connected_TV.md",
+          "git_blob_sha": "5b4d858e4bc96e61b43efbe32d1fa33918e93ee2",
+          "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Connected_TV.md",
+          "relationship": "merger_source",
+          "retrieval_role": "routing_only",
+          "use": "Routing only.",
+          "sections": [
+            {
+              "heading": "Connected TV guidance moved",
+              "start_line": 1,
+              "end_line": 9,
+              "locator": "#L1-L9"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "General modality.",
+          "sections": [
+            {
+              "heading": "5. Images, audio, and media meaning",
+              "start_line": 53,
+              "end_line": 58,
+              "locator": "#L53-L58"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "9. Apply the principles across contexts",
+              "start_line": 79,
+              "end_line": 87,
+              "locator": "#L79-L87"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-22",
+          "repository": "Double-FW/Inclusive-Media-Interfaces",
+          "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+          "path": "Accessible_Interactive_Media_Control.md",
+          "git_blob_sha": "da977ceb03344e815de2080109b246af275aa248",
+          "source_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Accessible_Interactive_Media_Control.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Detailed controls, source provenance boundary.",
+          "sections": [
+            {
+              "heading": "Purpose",
+              "start_line": 3,
+              "end_line": 7,
+              "locator": "#L3-L7"
+            },
+            {
+              "heading": "Design requirements",
+              "start_line": 8,
+              "end_line": 48,
+              "locator": "#L8-L48"
+            },
+            {
+              "heading": "Cross-cutting review questions",
+              "start_line": 49,
+              "end_line": 58,
+              "locator": "#L49-L58"
+            },
+            {
+              "heading": "Expected outcomes",
+              "start_line": 59,
+              "end_line": 62,
+              "locator": "#L59-L62"
+            },
+            {
+              "heading": "Terminology and evidence",
+              "start_line": 63,
+              "end_line": 66,
+              "locator": "#L63-L66"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-23",
+          "repository": "Double-FW/Inclusive-Media-Interfaces",
+          "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+          "path": "Connected_TV.md",
+          "git_blob_sha": "f2957055f10540a43a863f3dfd87727f9c64be43",
+          "source_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Connected_TV.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "TV owner.",
+          "sections": [
+            {
+              "heading": "Design for the whole viewing journey",
+              "start_line": 11,
+              "end_line": 69,
+              "locator": "#L11-L69"
+            },
+            {
+              "heading": "Research and evaluation",
+              "start_line": 70,
+              "end_line": 75,
+              "locator": "#L70-L75"
+            },
+            {
+              "heading": "Agent retrieval guide",
+              "start_line": 76,
+              "end_line": 80,
+              "locator": "#L76-L80"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-24",
+          "repository": "Double-FW/Inclusive-Media-Interfaces",
+          "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+          "path": "Physical_and_Connected_Product_Control.md",
+          "git_blob_sha": "689af1026f0609d7f09251a80b1a3ee0eb2fddd9",
+          "source_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Physical_and_Connected_Product_Control.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Physical and connected system.",
+          "sections": [
+            {
+              "heading": "1. Make physical interaction adaptable",
+              "start_line": 9,
+              "end_line": 17,
+              "locator": "#L9-L17"
+            },
+            {
+              "heading": "2. Treat hardware as part of the interface",
+              "start_line": 18,
+              "end_line": 23,
+              "locator": "#L18-L23"
+            },
+            {
+              "heading": "3. Connect controls to system state",
+              "start_line": 24,
+              "end_line": 34,
+              "locator": "#L24-L34"
+            },
+            {
+              "heading": "4. Design for shared and private spaces",
+              "start_line": 35,
+              "end_line": 40,
+              "locator": "#L35-L40"
+            },
+            {
+              "heading": "5. Interoperate with the wider assistive ecosystem",
+              "start_line": 41,
+              "end_line": 49,
+              "locator": "#L41-L49"
+            },
+            {
+              "heading": "6. Research and evaluation",
+              "start_line": 50,
+              "end_line": 55,
+              "locator": "#L50-L55"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-25",
+          "repository": "Double-FW/Inclusive-Media-Interfaces",
+          "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+          "path": "README.md",
+          "git_blob_sha": "2d49eb12a580e640879806d847cb157b61c2afcc",
+          "source_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/README.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owner routing.",
+          "sections": [
+            {
+              "heading": "Purpose and scope",
+              "start_line": 5,
+              "end_line": 12,
+              "locator": "#L5-L12"
+            },
+            {
+              "heading": "Start here",
+              "start_line": 13,
+              "end_line": 26,
+              "locator": "#L13-L26"
+            },
+            {
+              "heading": "Evidence, terminology, and limits",
+              "start_line": 50,
+              "end_line": 57,
+              "locator": "#L50-L57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-19",
+      "path": "applications/immersive-and-spatial-experiences/experience-application.md",
+      "title": "Immersive and spatial experience design",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-KB02",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+          "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Cross-modal principles and sensory protection, not XR mandates.",
+          "sections": [
+            {
+              "heading": "Foundational Principles",
+              "start_line": 46,
+              "end_line": 63,
+              "locator": "#L46-L63"
+            },
+            {
+              "heading": "Design Requirements",
+              "start_line": 146,
+              "end_line": 325,
+              "locator": "#L146-L325"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-MM03",
+          "repository": "Double-FW/Inclusive-Multimodal-UX",
+          "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+          "path": "Multimodal_UX_Design.md",
+          "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+          "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "General method.",
+          "sections": [
+            {
+              "heading": "2. Map meaning before choosing channels",
+              "start_line": 17,
+              "end_line": 30,
+              "locator": "#L17-L30"
+            },
+            {
+              "heading": "3. Support meaningful input choice",
+              "start_line": 31,
+              "end_line": 42,
+              "locator": "#L31-L42"
+            },
+            {
+              "heading": "6. Preserve continuity when modes change",
+              "start_line": 59,
+              "end_line": 64,
+              "locator": "#L59-L64"
+            },
+            {
+              "heading": "8. Consider cognitive effort and emotional experience",
+              "start_line": 71,
+              "end_line": 78,
+              "locator": "#L71-L78"
+            },
+            {
+              "heading": "9. Apply the principles across contexts",
+              "start_line": 79,
+              "end_line": 87,
+              "locator": "#L79-L87"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-26",
+          "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+          "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+          "path": "Inclusive_Design_Guidance_VR_XR_AR.md",
+          "git_blob_sha": "f302356224be5710128fbaeaaf7cfe11647794e9",
+          "source_url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/Inclusive_Design_Guidance_VR_XR_AR.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning handbook; preserve test identities and evidence caveats.",
+          "sections": [
+            {
+              "heading": "1 Evidence and scope",
+              "start_line": 57,
+              "end_line": 100,
+              "locator": "#L57-L100"
+            },
+            {
+              "heading": "2 Design principles",
+              "start_line": 101,
+              "end_line": 136,
+              "locator": "#L101-L136"
+            },
+            {
+              "heading": "3 Research and design methodology",
+              "start_line": 137,
+              "end_line": 170,
+              "locator": "#L137-L170"
+            },
+            {
+              "heading": "5 Physical products and ergonomics",
+              "start_line": 199,
+              "end_line": 238,
+              "locator": "#L199-L238"
+            },
+            {
+              "heading": "6 Input selection and manipulation",
+              "start_line": 239,
+              "end_line": 268,
+              "locator": "#L239-L268"
+            },
+            {
+              "heading": "7 Movement orientation and comfort",
+              "start_line": 269,
+              "end_line": 302,
+              "locator": "#L269-L302"
+            },
+            {
+              "heading": "8 Visual and nonvisual access",
+              "start_line": 303,
+              "end_line": 346,
+              "locator": "#L303-L346"
+            },
+            {
+              "heading": "9 Hearing speech and communication",
+              "start_line": 347,
+              "end_line": 378,
+              "locator": "#L347-L378"
+            },
+            {
+              "heading": "10 Cognition learning and sensory experience",
+              "start_line": 379,
+              "end_line": 408,
+              "locator": "#L379-L408"
+            },
+            {
+              "heading": "11 Additional requirements for AR and mixed reality",
+              "start_line": 409,
+              "end_line": 440,
+              "locator": "#L409-L440"
+            },
+            {
+              "heading": "12 Design redundancies and competing needs",
+              "start_line": 441,
+              "end_line": 477,
+              "locator": "#L441-L477"
+            },
+            {
+              "heading": "13 Software architecture and service design",
+              "start_line": 478,
+              "end_line": 507,
+              "locator": "#L478-L507"
+            },
+            {
+              "heading": "14 Performance reliability and measurement",
+              "start_line": 508,
+              "end_line": 539,
+              "locator": "#L508-L539"
+            },
+            {
+              "heading": "15 Test programme and acceptance criteria",
+              "start_line": 540,
+              "end_line": 691,
+              "locator": "#L540-L691"
+            },
+            {
+              "heading": "16 Safe sessions release and ongoing improvement",
+              "start_line": 692,
+              "end_line": 725,
+              "locator": "#L692-L725"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-27",
+          "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+          "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+          "path": "Applying_LGIR_S_to_XR_Design_Opportunities_and_Evidence.md",
+          "git_blob_sha": "0c5d288f23bb41992120838ff1f8f5360f2bd90b",
+          "source_url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/Applying_LGIR_S_to_XR_Design_Opportunities_and_Evidence.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Agentic scope.",
+          "sections": [
+            {
+              "heading": "Start from an XR design problem",
+              "start_line": 9,
+              "end_line": 20,
+              "locator": "#L9-L20"
+            },
+            {
+              "heading": "Criterion-by-criterion crosswalk",
+              "start_line": 21,
+              "end_line": 67,
+              "locator": "#L21-L67"
+            },
+            {
+              "heading": "How to use the crosswalk in a review",
+              "start_line": 88,
+              "end_line": 100,
+              "locator": "#L88-L100"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-28",
+          "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+          "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+          "path": "Designing_accessible_agentic_XR.md",
+          "git_blob_sha": "de7478276e958c8362a339eada81c427c5da6088",
+          "source_url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/Designing_accessible_agentic_XR.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Optional co-agency and hypothesis.",
+          "sections": [
+            {
+              "heading": "1. Start with the space and the activity",
+              "start_line": 11,
+              "end_line": 18,
+              "locator": "#L11-L18"
+            },
+            {
+              "heading": "3. What LGIR+S changes in a design brief",
+              "start_line": 32,
+              "end_line": 45,
+              "locator": "#L32-L45"
+            },
+            {
+              "heading": "4. Six hypotheses about what could improve",
+              "start_line": 46,
+              "end_line": 54,
+              "locator": "#L46-L54"
+            },
+            {
+              "heading": "What should remain the person's decision?",
+              "start_line": 67,
+              "end_line": 69,
+              "locator": "#L67-L69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-31",
+      "path": "applications/games-and-play/experience-application.md",
+      "title": "Games and play: meaningful challenge, enjoyment and participation",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-02",
+        "ED-04",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-12",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "SRC-PD01",
+          "repository": "Double-FW/Inclusive-Product-Design-Principles",
+          "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+          "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+          "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Design philosophy.",
+          "sections": [
+            {
+              "heading": "A multimodal view of good digital design",
+              "start_line": 189,
+              "end_line": 197,
+              "locator": "#L189-L197"
+            }
+          ]
+        },
+        {
+          "source_id": "SRC-KB06",
+          "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+          "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+          "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+          "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+          "relationship": "merger_source",
+          "retrieval_role": "supporting_guidance",
+          "use": "Player preference lens.",
+          "sections": [
+            {
+              "heading": "5. Fifteen user preferences and strategies",
+              "start_line": 191,
+              "end_line": 216,
+              "locator": "#L191-L216"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-18",
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+          "path": "Accessible Games and other Dynamic Content.md",
+          "git_blob_sha": "e0f93ddbc51096accdbfc38a1e378a829020c902",
+          "source_url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Accessible%20Games%20and%20other%20Dynamic%20Content.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Specialist games themes.",
+          "sections": [
+            {
+              "heading": "1. Foundations of Inclusive Interactive Experiences",
+              "start_line": 7,
+              "end_line": 65,
+              "locator": "#L7-L65"
+            },
+            {
+              "heading": "2. Accessible Game Design Themes",
+              "start_line": 66,
+              "end_line": 171,
+              "locator": "#L66-L171"
+            },
+            {
+              "heading": "3. Motion, Animation, and Sensory Safety",
+              "start_line": 172,
+              "end_line": 235,
+              "locator": "#L172-L235"
+            },
+            {
+              "heading": "5. Dynamic Content and Real-Time Updates",
+              "start_line": 295,
+              "end_line": 394,
+              "locator": "#L295-L394"
+            },
+            {
+              "heading": "6. Timing, Reading, and Processing Considerations",
+              "start_line": 395,
+              "end_line": 413,
+              "locator": "#L395-L413"
+            },
+            {
+              "heading": "7. Multimodal Feedback and Redundancy",
+              "start_line": 414,
+              "end_line": 434,
+              "locator": "#L414-L434"
+            },
+            {
+              "heading": "8. Testing and Iterative Inclusive Design",
+              "start_line": 435,
+              "end_line": 459,
+              "locator": "#L435-L459"
+            },
+            {
+              "heading": "9. Brand and Experience Impact of Inclusive Games and Dynamic Content",
+              "start_line": 460,
+              "end_line": 477,
+              "locator": "#L460-L477"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-19",
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "git_blob_sha": "971845e849bfb0ce50353882bfd2e0c765b06f6c",
+          "source_url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Inclusive_Play_Coverage_and_Practical_Design.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Whole play and physical/social coverage.",
+          "sections": [
+            {
+              "heading": "Choose the game and its context",
+              "start_line": 5,
+              "end_line": 16,
+              "locator": "#L5-L16"
+            },
+            {
+              "heading": "Map the complete journey",
+              "start_line": 17,
+              "end_line": 25,
+              "locator": "#L17-L25"
+            },
+            {
+              "heading": "Design mechanics around the experience",
+              "start_line": 26,
+              "end_line": 40,
+              "locator": "#L26-L40"
+            },
+            {
+              "heading": "Shared and social play",
+              "start_line": 41,
+              "end_line": 44,
+              "locator": "#L41-L44"
+            },
+            {
+              "heading": "Physical and tabletop play",
+              "start_line": 45,
+              "end_line": 48,
+              "locator": "#L45-L48"
+            },
+            {
+              "heading": "Settings, technology and sensory safety",
+              "start_line": 49,
+              "end_line": 54,
+              "locator": "#L49-L54"
+            },
+            {
+              "heading": "Children and chosen support",
+              "start_line": 55,
+              "end_line": 58,
+              "locator": "#L55-L58"
+            },
+            {
+              "heading": "Purchasing games and content",
+              "start_line": 59,
+              "end_line": 62,
+              "locator": "#L59-L62"
+            },
+            {
+              "heading": "Research and evidence",
+              "start_line": 63,
+              "end_line": 67,
+              "locator": "#L63-L67"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-20",
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+          "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "git_blob_sha": "61de1ae519a453812def8c5690aa0a5123267fd8",
+          "source_url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Purchases and agent authority.",
+          "sections": [
+            {
+              "heading": "1. Map the complete purchase journey",
+              "start_line": 17,
+              "end_line": 29,
+              "locator": "#L17-L29"
+            },
+            {
+              "heading": "2. Three purchase routes",
+              "start_line": 30,
+              "end_line": 51,
+              "locator": "#L30-L51"
+            },
+            {
+              "heading": "Purchase and account communications by email",
+              "start_line": 52,
+              "end_line": 59,
+              "locator": "#L52-L59"
+            },
+            {
+              "heading": "3. Respect existing accessibility choices",
+              "start_line": 60,
+              "end_line": 72,
+              "locator": "#L60-L72"
+            },
+            {
+              "heading": "4. Apply LGIR+S when an agent helps",
+              "start_line": 73,
+              "end_line": 86,
+              "locator": "#L73-L86"
+            },
+            {
+              "heading": "6. Children, shared accounts and spending safeguards",
+              "start_line": 102,
+              "end_line": 107,
+              "locator": "#L102-L107"
+            },
+            {
+              "heading": "8. Evidence and research record",
+              "start_line": 128,
+              "end_line": 139,
+              "locator": "#L128-L139"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-21",
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+          "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+          "git_blob_sha": "3c90207e111e5a4b7bcedda0b30eea61aeb247d3",
+          "source_url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Agentic play scope.",
+          "sections": [
+            {
+              "heading": "1. Start with LGIR+S and the player's purpose",
+              "start_line": 9,
+              "end_line": 26,
+              "locator": "#L9-L26"
+            },
+            {
+              "heading": "2. Work from good game design",
+              "start_line": 27,
+              "end_line": 38,
+              "locator": "#L27-L38"
+            },
+            {
+              "heading": "4. Explore roles, authority and interaction",
+              "start_line": 52,
+              "end_line": 77,
+              "locator": "#L52-L77"
+            },
+            {
+              "heading": "6. Protect dignity and privacy",
+              "start_line": 98,
+              "end_line": 105,
+              "locator": "#L98-L105"
+            },
+            {
+              "heading": "7. Design and research methods",
+              "start_line": 106,
+              "end_line": 134,
+              "locator": "#L106-L134"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-32",
+      "path": "applications/people-and-agents/experience-application.md",
+      "title": "Designing experiences for people and their agents",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-02",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "B3-REF-29",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "README.md",
+          "git_blob_sha": "0fd8a988068fddb12ebef4f025fde43179ea8c73",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/README.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Principle roles and status.",
+          "sections": [
+            {
+              "heading": "The one-page model",
+              "start_line": 11,
+              "end_line": 33,
+              "locator": "#L11-L33"
+            },
+            {
+              "heading": "Start with your task",
+              "start_line": 34,
+              "end_line": 52,
+              "locator": "#L34-L52"
+            },
+            {
+              "heading": "Status and publication",
+              "start_line": 59,
+              "end_line": 66,
+              "locator": "#L59-L66"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-30",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "STATUS.md",
+          "git_blob_sha": "85cc4191100ddfe7daef5bc489eae356c276102b",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/STATUS.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Preserve draft status, exact owner definitions, test limitations.",
+          "sections": [
+            {
+              "heading": "Status of this document set",
+              "start_line": 1,
+              "end_line": 13,
+              "locator": "#L1-L13"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-41",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "SPECIFICATION.md",
+          "git_blob_sha": "f41a20350d375b442d7aefe66e738a672821f3d4",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/SPECIFICATION.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Owning specification; route exact definitions and criteria, no local replacements.",
+          "sections": [
+            {
+              "heading": "Status and scope",
+              "start_line": 9,
+              "end_line": 12,
+              "locator": "#L9-L12"
+            },
+            {
+              "heading": "Using the criteria",
+              "start_line": 13,
+              "end_line": 18,
+              "locator": "#L13-L18"
+            },
+            {
+              "heading": "1. Legible",
+              "start_line": 21,
+              "end_line": 102,
+              "locator": "#L21-L102"
+            },
+            {
+              "heading": "2. Governable",
+              "start_line": 103,
+              "end_line": 190,
+              "locator": "#L103-L190"
+            },
+            {
+              "heading": "3. Interpretable",
+              "start_line": 191,
+              "end_line": 268,
+              "locator": "#L191-L268"
+            },
+            {
+              "heading": "4. Robust",
+              "start_line": 269,
+              "end_line": 356,
+              "locator": "#L269-L356"
+            },
+            {
+              "heading": "5. Satisfactory",
+              "start_line": 357,
+              "end_line": 439,
+              "locator": "#L357-L439"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-31",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "implementation/human-agent-legibility-and-co-agency.md",
+          "git_blob_sha": "617cf377b0aed9ab2edcb23421e100fd538db163",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/implementation/human-agent-legibility-and-co-agency.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Authority, interaction, meaningful state and co-agency.",
+          "sections": [
+            {
+              "heading": "Identify the people and their actual rights",
+              "start_line": 7,
+              "end_line": 28,
+              "locator": "#L7-L28"
+            },
+            {
+              "heading": "Make the important state available",
+              "start_line": 29,
+              "end_line": 36,
+              "locator": "#L29-L36"
+            },
+            {
+              "heading": "Design notification priority and control",
+              "start_line": 37,
+              "end_line": 48,
+              "locator": "#L37-L48"
+            },
+            {
+              "heading": "Explain decisions usefully",
+              "start_line": 49,
+              "end_line": 54,
+              "locator": "#L49-L54"
+            },
+            {
+              "heading": "Make control workable",
+              "start_line": 55,
+              "end_line": 60,
+              "locator": "#L55-L60"
+            },
+            {
+              "heading": "Learn from people's experience",
+              "start_line": 61,
+              "end_line": 65,
+              "locator": "#L61-L65"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-32",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "implementation/satisfactory-experience-and-research.md",
+          "git_blob_sha": "6d7249413a9abba3ffb601450e7e66e3d72e7a50",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/implementation/satisfactory-experience-and-research.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Research and overall quality.",
+          "sections": [
+            {
+              "heading": "Define success around the actual purpose",
+              "start_line": 7,
+              "end_line": 12,
+              "locator": "#L7-L12"
+            },
+            {
+              "heading": "Evaluate independence and adaptation",
+              "start_line": 13,
+              "end_line": 24,
+              "locator": "#L13-L24"
+            },
+            {
+              "heading": "Measure total human burden",
+              "start_line": 25,
+              "end_line": 34,
+              "locator": "#L25-L34"
+            },
+            {
+              "heading": "Suggested evidence plan",
+              "start_line": 35,
+              "end_line": 49,
+              "locator": "#L35-L49"
+            },
+            {
+              "heading": "Include the relevant people",
+              "start_line": 50,
+              "end_line": 55,
+              "locator": "#L50-L55"
+            },
+            {
+              "heading": "Compare LGIR+S carefully",
+              "start_line": 68,
+              "end_line": 72,
+              "locator": "#L68-L72"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-33",
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+          "path": "docs/evaluation-and-claims.md",
+          "git_blob_sha": "9d83c81336996cc74381784e712afc5e16c963af",
+          "source_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/docs/evaluation-and-claims.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Scoped evidence and result vocabulary.",
+          "sections": [
+            {
+              "heading": "Establish the assessment boundary",
+              "start_line": 5,
+              "end_line": 12,
+              "locator": "#L5-L12"
+            },
+            {
+              "heading": "Use distinct result states",
+              "start_line": 13,
+              "end_line": 24,
+              "locator": "#L13-L24"
+            },
+            {
+              "heading": "Evaluate the complete task and its boundaries",
+              "start_line": 25,
+              "end_line": 50,
+              "locator": "#L25-L50"
+            },
+            {
+              "heading": "Preserve different evidence roles",
+              "start_line": 51,
+              "end_line": 56,
+              "locator": "#L51-L56"
+            },
+            {
+              "heading": "Report and improve",
+              "start_line": 57,
+              "end_line": 64,
+              "locator": "#L57-L64"
+            },
+            {
+              "heading": "Comparable experience and release decisions",
+              "start_line": 65,
+              "end_line": 79,
+              "locator": "#L65-L79"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-37",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Agentic_Shopping_and_Delegation.md",
+          "git_blob_sha": "cf3509cafc579f71a3d717b6a0362de3934238b7",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Agentic_Shopping_and_Delegation.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Delegated purchase application.",
+          "sections": [
+            {
+              "heading": "Start with the customer's chosen goal",
+              "start_line": 5,
+              "end_line": 10,
+              "locator": "#L5-L10"
+            },
+            {
+              "heading": "Authority, handoff and recovery",
+              "start_line": 23,
+              "end_line": 34,
+              "locator": "#L23-L34"
+            },
+            {
+              "heading": "Repeat purchases: continuing authority and changing circumstances",
+              "start_line": 56,
+              "end_line": 67,
+              "locator": "#L56-L67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asset_id": "DT-33",
+      "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md",
+      "title": "Learning, monitoring, complaints and recovery",
+      "status": "draft_for_review",
+      "editorial_decisions": [
+        "ED-01",
+        "ED-02",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-10",
+        "ED-14",
+        "ED-15",
+        "ED-16",
+        "ED-17",
+        "ED-18",
+        "ED-04"
+      ],
+      "source_mappings": [
+        {
+          "source_id": "B3-REF-11",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Complaints_Recovery_and_Continuous_Improvement.md",
+          "git_blob_sha": "6b14f51e4c6e256a6993e9b00f6a01e1440ff546",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Complaints_Recovery_and_Continuous_Improvement.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Complaints, recovery, learning and impact.",
+          "sections": [
+            {
+              "heading": "What a complaint can and cannot tell us",
+              "start_line": 13,
+              "end_line": 20,
+              "locator": "#L13-L20"
+            },
+            {
+              "heading": "Proposed process",
+              "start_line": 27,
+              "end_line": 41,
+              "locator": "#L27-L41"
+            },
+            {
+              "heading": "Triage by impact and evidence",
+              "start_line": 42,
+              "end_line": 47,
+              "locator": "#L42-L47"
+            },
+            {
+              "heading": "Minimum case record",
+              "start_line": 48,
+              "end_line": 62,
+              "locator": "#L48-L62"
+            },
+            {
+              "heading": "Review signals without gaming the measure",
+              "start_line": 63,
+              "end_line": 70,
+              "locator": "#L63-L70"
+            },
+            {
+              "heading": "Learning and accountability",
+              "start_line": 71,
+              "end_line": 75,
+              "locator": "#L71-L75"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-02",
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+          "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+          "git_blob_sha": "22be754b7ecd1e21f8112b73d60c809c36189423",
+          "source_url": "https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/customer-experience/01-brand-values-through-customer-journeys.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Brand and lifecycle.",
+          "sections": [
+            {
+              "heading": "8. Own the handoffs and cumulative burden",
+              "start_line": 135,
+              "end_line": 151,
+              "locator": "#L135-L151"
+            },
+            {
+              "heading": "9. Evaluate the relationship and improve it",
+              "start_line": 152,
+              "end_line": 170,
+              "locator": "#L152-L170"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-34",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "git_blob_sha": "14e867f8603ffe89d5e720d980620c62deb114ac",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Ongoing change, ownership and review.",
+          "sections": [
+            {
+              "heading": "12 Longitudinal review and ageing",
+              "start_line": 411,
+              "end_line": 426,
+              "locator": "#L411-L426"
+            },
+            {
+              "heading": "14 Delivery record and management flow",
+              "start_line": 442,
+              "end_line": 480,
+              "locator": "#L442-L480"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-36",
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+          "path": "Shopping_Outcome_and_Experience_Evidence.md",
+          "git_blob_sha": "3d5b370ef1d9188067a6ec696fc8d1b97a398fcc",
+          "source_url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/86e3f0ccd99dd3134da0ca5fcafc985f9c343293/Shopping_Outcome_and_Experience_Evidence.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Evidence boundaries and record.",
+          "sections": [
+            {
+              "heading": "Keep evidence roles separate",
+              "start_line": 36,
+              "end_line": 47,
+              "locator": "#L36-L47"
+            },
+            {
+              "heading": "Reusable outcome and evidence record",
+              "start_line": 48,
+              "end_line": 61,
+              "locator": "#L48-L61"
+            }
+          ]
+        },
+        {
+          "source_id": "B3-REF-12",
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+          "path": "Satisfactory_Customer_Experience_Outcomes.md",
+          "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+          "source_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md",
+          "relationship": "supporting_reference",
+          "retrieval_role": "supporting_guidance",
+          "use": "Measurement and evidence.",
+          "sections": [
+            {
+              "heading": "Measurement plan",
+              "start_line": 54,
+              "end_line": 61,
+              "locator": "#L54-L61"
+            },
+            {
+              "heading": "Evidence record template",
+              "start_line": 62,
+              "end_line": 75,
+              "locator": "#L62-L75"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

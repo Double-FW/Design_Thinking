@@ -68,7 +68,7 @@ An affordance is an action possibility in the relationship between a person and 
 
 Design information architecture and semantic structure alongside visual layout. Define purpose, grouping, hierarchy, reading and interaction sequence, navigation, landmarks and role/state relationships. Do not make position or colour the sole way to understand essential relationships. Keep focus and attention appropriate to the interaction; communicate consequential state changes through supported modes. Make direct routes possible, including bypassing repetition. Check whether the person can understand a control in isolation and in sequence, and whether the surrounding context makes the consequences clear.
 
-Use [design practice](../design-practice/from-intent-to-design.md) for the actions/cues audit. The detailed semantic and content-design asset is DT-11 in the [register](../../planning/Proposed_Content_Register.md#dt-11); preserve structural guidance from MM04 for that later consolidation. The [Cognitive UX principles](https://github.com/Double-FW/Cognitive-UX-Design) own the detailed cognitive guidance; typography and reading choices belong with the [typography owner](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems).
+Use [design practice](../design-practice/from-intent-to-design.md) for the actions/cues audit. The [content and information design guide (DT-11)](../../design-disciplines/content-and-information/meaning-structure-and-reading.md) brings the structural guidance from MM04 into the discipline. The [Cognitive UX principles](https://github.com/Double-FW/Cognitive-UX-Design) own the detailed cognitive guidance; typography and reading choices belong with the [typography owner](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems).
 
 ### 5. Design state, timing, transitions and recovery
 
@@ -100,7 +100,7 @@ The mobile source gives prescriptive protections, procedures and example outcome
 | Sensory and media | Appropriate alternatives, timing, user-controlled audio, non-conflicting feedback, access to metadata; prevent hazardous flashing. | Check actual playback, alternative content and controls; assess any flashing through the appropriate technical safety route before exposure. A warning is not a substitute for a required safety limit. |
 | Robustness | Core capability, progressive enhancement where appropriate, fault recovery, retained meaning and state. | Test supported contexts, connectivity, fallbacks, regressions and recovery. |
 
-Detailed mobile requirements and thresholds are planned DT-16. This high-level method does not establish numeric limits, safety or legal findings. Use platform standards and specialist QA according to applicability. Physical, print, spatial and voice contexts may require different modalities and representations; do not confuse a web-specific mechanism with a universal principle.
+The [web and mobile application (DT-16)](../../applications/web-and-mobile/experience-application.md) retains the mobile-source protection topics and routes exact thresholds to applicable owners. This high-level method does not establish numeric limits, safety or legal findings. Use platform standards and specialist QA according to applicability. Physical, print, spatial and voice contexts may require different modalities and representations; do not confuse a web-specific mechanism with a universal principle.
 
 ## Worked example — changing a delivery
 
