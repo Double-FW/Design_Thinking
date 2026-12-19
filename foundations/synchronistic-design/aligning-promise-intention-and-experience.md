@@ -24,7 +24,7 @@ evidence_status: source_grounded_guidance_not_validated_outcome
 
 People experience an organisation as a whole, not as a series of departments, channels, delivery teams or system boundaries. They bring an intention to a particular situation, with needs and preferences. The organisation makes promises through brand, available capabilities and previous encounters. Good experience happens when that promise, the person's intention, the product's behaviour and the person's circumstances align at the moment they matter.
 
-Synchronistic Design is Double FW's model of that alignment. It complements the [Rams multimodal principles](../good-design/rams-multimodal-principles.md) of design quality and the [three dimensions and POURS](../experience-quality/three-dimensions-and-pours.md) of experience quality. It is not a replacement for either, and the principles below are not a constitutional policy or a complete operating model. The formal operating model will be developed separately from the pinned operating-model sources.
+Synchronistic Design is Double FW's model of that alignment. It complements the [Rams multimodal principles](../good-design/rams-multimodal-principles.md) of design quality and the [three dimensions and POURS](../experience-quality/three-dimensions-and-pours.md) of experience quality. It is not a replacement for either, and the principles below are not a constitutional policy or a complete operating model. The [formal operating cycle](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md) is separately drafted from the pinned operating-model sources.
 
 Flow is not simply movement, speed or conversion. A moment of reflection, a pause, a meaningful choice or a turn in a conversation can be exactly what a person needs. The aim is that the relationship and experience make sense for the person, not that a flowchart has been completed.
 
@@ -98,7 +98,7 @@ If a customer begins to compare options using one interaction mode and continues
 
 For review, give each material journey or transition an intention, context, promised value, actual behaviour, meaningful state and next step, owner and evidence gap. Ask which of the ten principles helps explain the discrepancy and what should change. Record a decision and an appropriate way of learning whether it works. An agent may draft or organise this information, pose testable questions and inspect authorised evidence. It cannot declare customer opinions or alignment from a diagram, infer a person's intentions as fact, or decide organisational responsibility without its mandate.
 
-The detailed formal model, governance and playbooks will be developed in a later batch. Use this foundation to frame design decisions without implying the operating model has been deployed or validated.
+The [detailed formal model and governance](../../operating-model/README.md) and [playbooks](../../playbooks/README.md) are separately drafted for review. Use this foundation to frame design decisions without implying the operating model has been deployed or validated.
 
 ## Sources and provenance
 
