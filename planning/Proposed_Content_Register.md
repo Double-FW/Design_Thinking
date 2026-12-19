@@ -1,14 +1,14 @@
 # Proposed content register
 
-**Version 0.4.0 · 18 December 2026 · 13 drafts (foundations, methodology, outcomes/evidence); 25 proposed assets**
+**Version 0.5.0 · 19 December 2026 · 25 drafts (foundations, methodology, outcomes/evidence, disciplines and applications); 13 proposed assets**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the thirteen drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the twenty-five drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
 1. Apply the agreed ED-01–ED-19; develop DT-01–DT-05 and DT-14 (Batch 1 foundation drafts).
 2. Develop multimodal and design methodology, research/co-design, comparative evaluation, IDSO outcome framework, measurement and evidence (DT-06–DT-09, DT-20–DT-22; Batch 2 drafts).
-3. Develop discipline and application assets (DT-10–DT-13, DT-15–DT-19, DT-31–DT-33), starting with brand and communication.
+3. Develop discipline and application assets (DT-10–DT-13, DT-15–DT-19, DT-31–DT-33), starting with brand and communication (Batch 3 drafts).
 4. Develop operating model and playbooks (DT-23–DT-30, DT-34).
 5. Prepare the approved knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
 
@@ -124,9 +124,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-10
 
-**Brand and communication design** — discipline · Proposed
+**Brand and communication design** — discipline · Draft for review
 
-- **Path:** `design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md`
+- **Path:** [`design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md`](../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Connect signal, behaviour, meaning, recognition, visual/verbal/sensory expression, reading and brand promises to outcomes; investigate actual brand values and emotional resonance through quantitative/qualitative research and appropriate needs-based segmentation (ED-17).
 - **Sources:** [SRC-PD01](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md), [SRC-PD04](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md), [SRC-PD05](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md), [SRC-KB05](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md), [SRC-ED01](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md), [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED18](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
 - **Related assets:** [DT-01](#dt-01), [DT-04](#dt-04), [DT-06](#dt-06)
@@ -135,9 +136,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-11
 
-**Content, semantics and reading** — discipline · Proposed
+**Content, semantics and reading** — discipline · Draft for review
 
-- **Path:** `design-disciplines/content-and-information/meaning-structure-and-reading.md`
+- **Path:** [`design-disciplines/content-and-information/meaning-structure-and-reading.md`](../design-disciplines/content-and-information/meaning-structure-and-reading.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Information hierarchy, language, naming, text alternatives, semantic structure, visual/nonvisual reading; route specialist type choices.
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-ED01](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md), [SRC-ED17](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM04](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md)
 - **Related assets:** [DT-03](#dt-03), [DT-06](#dt-06), [DT-07](#dt-07)
@@ -146,9 +148,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-12
 
-**Interaction and usability** — discipline · Proposed
+**Interaction and usability** — discipline · Draft for review
 
-- **Path:** `design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md`
+- **Path:** [`design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md`](../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Affordances, signifiers, conventions, controls, feedback, focus, choices, forms, state, correction, recovery, learning and cognitive effort.
 - **Sources:** [SRC-PD03](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md), [SRC-PD06](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md), [SRC-PD07](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md), [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-KB06](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md), [SRC-ED05](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Cognitive%20Design%20Principles.md), [SRC-ED20](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md), [SRC-MM04](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md)
 - **Related assets:** [DT-03](#dt-03), [DT-05](#dt-05), [DT-06](#dt-06), [DT-11](#dt-11)
@@ -157,9 +160,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-13
 
-**Product and service architecture** — discipline · Proposed
+**Product and service architecture** — discipline · Draft for review
 
-- **Path:** `design-disciplines/product-and-service/capability-and-whole-experience.md`
+- **Path:** [`design-disciplines/product-and-service/capability-and-whole-experience.md`](../design-disciplines/product-and-service/capability-and-whole-experience.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Capabilities, journeys, wider system, interruption, low resources and environment; preserve useful complexity and intended experience.
 - **Sources:** [SRC-KB01](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md), [SRC-ED11](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md)
 - **Related assets:** [DT-01](#dt-01), [DT-03](#dt-03), [DT-04](#dt-04), [DT-06](#dt-06)
@@ -180,9 +184,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-15
 
-**Ethical interaction** — discipline · Proposed
+**Ethical interaction** — discipline · Draft for review
 
-- **Path:** `design-disciplines/ethical-interaction/choice-integrity-and-agency.md`
+- **Path:** [`design-disciplines/ethical-interaction/choice-integrity-and-agency.md`](../design-disciplines/ethical-interaction/choice-integrity-and-agency.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Honest choice, no deceptive pressures or misleading defaults, consent, effort symmetry, ability to refuse, change and leave.
 - **Sources:** [SRC-PD02](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md), [SRC-KB07](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md)
 - **Related assets:** [DT-02](#dt-02), [DT-05](#dt-05), [DT-12](#dt-12)
@@ -191,9 +196,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-16
 
-**Web and mobile** — application · Proposed
+**Web and mobile** — application · Draft for review
 
-- **Path:** `applications/web-and-mobile/experience-application.md`
+- **Path:** [`applications/web-and-mobile/experience-application.md`](../applications/web-and-mobile/experience-application.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Contextualise standard elements, semantic structure, responsive presentation, media, platform input and outcome validation.
 - **Sources:** [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** [DT-06](#dt-06), [DT-11](#dt-11), [DT-12](#dt-12)
@@ -202,9 +208,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-17
 
-**Customer and commercial journeys** — application · Proposed
+**Customer and commercial journeys** — application · Draft for review
 
-- **Path:** `applications/customer-and-commercial-experience/whole-relationship.md`
+- **Path:** [`applications/customer-and-commercial-experience/whole-relationship.md`](../applications/customer-and-commercial-experience/whole-relationship.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Map awareness, choice, purchase, use, fulfilment, support, renewal and leaving; apply promise and honest choice.
 - **Sources:** [SRC-ED07](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md)
 - **Related assets:** [DT-10](#dt-10), [DT-13](#dt-13), [DT-14](#dt-14), [DT-15](#dt-15)
@@ -213,9 +220,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-18
 
-**Media and connected products** — application · Proposed
+**Media and connected products** — application · Draft for review
 
-- **Path:** `applications/media-and-connected-products/experience-application.md`
+- **Path:** [`applications/media-and-connected-products/experience-application.md`](../applications/media-and-connected-products/experience-application.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Access-service discovery, playback and controls, hardware/connected interfaces, social/shared/private contexts.
 - **Sources:** [SRC-ED02](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Interactive_Media_Control.md), [SRC-ED06](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Connected_TV.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** [DT-06](#dt-06), [DT-12](#dt-12), [DT-13](#dt-13)
@@ -224,9 +232,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-19
 
-**XR and spatial experiences** — application · Proposed
+**XR and spatial experiences** — application · Draft for review
 
-- **Path:** `applications/immersive-and-spatial-experiences/experience-application.md`
+- **Path:** [`applications/immersive-and-spatial-experiences/experience-application.md`](../applications/immersive-and-spatial-experiences/experience-application.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Spatial meaning, comfort and control, combined devices/senses, orientation, tracking and recovery; route specialised safety/evidence.
 - **Sources:** [SRC-KB02](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md), [SRC-MM03](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md)
 - **Related assets:** [DT-06](#dt-06), [DT-12](#dt-12), [DT-13](#dt-13)
@@ -359,9 +368,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-31
 
-**Games and play** — application · Proposed
+**Games and play** — application · Draft for review
 
-- **Path:** `applications/games-and-play/experience-application.md`
+- **Path:** [`applications/games-and-play/experience-application.md`](../applications/games-and-play/experience-application.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Meaningful challenge versus incidental barriers, player choices, enjoyment and participation; settings, social play and purchases.
 - **Sources:** New integration / infrastructure; see specialist routes and dependencies.
 - **Related assets:** [DT-01](#dt-01), [DT-04](#dt-04), [DT-06](#dt-06), [DT-13](#dt-13), [DT-15](#dt-15)
@@ -370,9 +380,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-32
 
-**Human-agent design** — application · Proposed
+**Human-agent design** — application · Draft for review
 
-- **Path:** `applications/people-and-agents/experience-application.md`
+- **Path:** [`applications/people-and-agents/experience-application.md`](../applications/people-and-agents/experience-application.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Optional support and delegation, legibility, governability, interpretability, robustness, satisfactory outcomes; direct routes and privacy.
 - **Sources:** New integration / infrastructure; see specialist routes and dependencies.
 - **Related assets:** [DT-04](#dt-04), [DT-06](#dt-06), [DT-14](#dt-14), [DT-22](#dt-22), [DT-24](#dt-24)
@@ -381,9 +392,10 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-33
 
-**Learning and feedback** — evidence · Proposed
+**Learning and feedback** — evidence · Draft for review
 
-- **Path:** `outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md`
+- **Path:** [`outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md`](../outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md)
+- **Batch 3 provenance:** [Section-level source map](../sources/batch-03-source-map.json) · draft excluded from default production retrieval.
 - **Purpose:** Complaints, recovery, support, negative evidence, actual changes and review triggers across a service.
 - **Sources:** New integration / infrastructure; see specialist routes and dependencies.
 - **Related assets:** [DT-20](#dt-20), [DT-21](#dt-21), [DT-22](#dt-22), [DT-23](#dt-23)
@@ -451,4 +463,4 @@ The repository additionally needs an approved README, AGENTS, specification, con
 
 ## Coverage and status
 
-Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31 through DT-38 have no direct mapped substantive source document and represent specialist application, derived learning/governance, or infrastructure proposals. Their support must be verified through named source routes before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
+Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31 through DT-38 have no direct mapped substantive merger-source document and represent specialist application, derived learning/governance, or infrastructure proposals. DT-31–DT-33 now have pinned specialist source relationships in Batch 3; review and validation remain necessary before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 

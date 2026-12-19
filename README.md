@@ -4,7 +4,7 @@
 
 Design Thinking brings together Double FW's design philosophy, multimodal methodology, design practice, experience quality and Synchronistic Design operating model. It starts with people's intentions, needs, preferences and context, and considers emotional, functional and technical design together. It is design-led, not a compliance checklist.
 
-**Status: Batches 1–2 drafted for review (18 December 2026).** Thirteen proposed consolidated guides are available. No consolidated guidance has yet been approved for production use, no knowledge service is deployed and no dataset or live reference has been migrated. The five source repositories continue to own their material until migration is approved.
+**Status: Batches 1–3 drafted for review (19 December 2026).** Twenty-five proposed consolidated guides are available. No consolidated guidance has yet been approved for production use, no knowledge service is deployed and no dataset or live reference has been migrated. The five source repositories continue to own their material until migration is approved.
 
 ## Explore the design foundations
 
@@ -14,6 +14,10 @@ Start with the [foundation knowledge and task index](foundations/README.md): Ram
 
 The [methodology and task index](methodology/README.md) connects multimodal design, general design practice, research and co-design (including data-driven collective personas), and comparative evaluation. The [outcomes and evidence index](outcomes-and-evidence/README.md) brings together the retained IDSO-01–20 framework, meaningful measurement, and evidence/claims guidance. See the [Batch 2 source map](sources/batch-02-source-map.json) for pinned section-level provenance.
 
+## Apply design disciplines and applications
+
+The [design disciplines index](design-disciplines/README.md) covers brand and communication, content and reading, interaction and usability, product and service architecture, and ethical choice. The [applications index](applications/README.md) connects them to web and mobile, commercial relationships, media and connected products, immersive experiences, games and people working with agents. The [learning and monitoring guide](outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md) connects feedback and recovery to continuing improvement. See the [Batch 3 source map](sources/batch-03-source-map.json) for pinned provenance and specialist ownership.
+
 ## Review the repository development
 
 1. [Repository specification](SPECIFICATION.md) — aims, 23 purposes, conceptual and information architecture.
@@ -22,6 +26,6 @@ The [methodology and task index](methodology/README.md) connects multimodal desi
 4. [Proposed content register](planning/Proposed_Content_Register.md) — 38 planned knowledge assets and source relationships.
 5. [Source inventory](planning/source_inventory.json) — machine-readable, pinned provenance for 86 source files.
 
-Use the specification and agreed decisions to review the [Batch 1 foundation record](planning/Batch_01_Foundation_Review.md) and [Batch 2 methodology and evidence review](planning/Batch_02_Methodology_and_Evidence_Review.md), then continue the detailed section/claim audit and author the remaining assets. The [reference cutover plan](planning/Reference_Migration_Plan.md) governs future changes to wider Double-FW links. The five original repositories will remain operational pending a separate decision about their longer-term role. The [agent instructions](AGENTS.md) govern draft knowledge development and retrieval.
+Use the specification and agreed decisions to review the [Batch 1 foundation record](planning/Batch_01_Foundation_Review.md), [Batch 2 methodology and evidence review](planning/Batch_02_Methodology_and_Evidence_Review.md) and [Batch 3 discipline and application review](planning/Batch_03_Discipline_and_Application_Review.md), then continue the detailed section/claim audit and author the remaining assets. The [reference cutover plan](planning/Reference_Migration_Plan.md) governs future changes to wider Double-FW links. The five original repositories will remain operational pending a separate decision about their longer-term role. The [agent instructions](AGENTS.md) govern draft knowledge development and retrieval.
 
 The foundation is Double FW's interpretive adaptation of Dieter Rams's principles, not a claim of exact reproduction of Rams's wording. Specialist repositories remain independent. The [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) framework will govern future structured knowledge and evidence, subject to pinned adoption and review. Original material is subject to the [MIT licence](LICENSE) and source attribution and rights boundaries.
