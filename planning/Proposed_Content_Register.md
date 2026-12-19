@@ -1,6 +1,6 @@
 # Proposed content register
 
-**Version 0.7.0 · 19 December 2026 · 34 drafts (foundations, methodology, outcomes/evidence, disciplines, applications, operating model and playbooks); 4 infrastructure/archive drafts**
+**Version 0.8.0 · 19 December 2026 · 34 drafts (foundations, methodology, outcomes/evidence, disciplines, applications, operating model and playbooks); 4 infrastructure/archive drafts**
 
 These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. All 38 proposed asset paths exist; 34 guide drafts and four infrastructure/archive drafts. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
@@ -472,4 +472,4 @@ The repository additionally needs an approved README, AGENTS, specification, con
 
 ## Coverage and status
 
-Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31–DT-33 were proposed as specialist application or derived learning, DT-34 as derived governance, and DT-35–DT-38 as infrastructure or archive proposals. DT-31–DT-33 have pinned specialist source relationships in Batch 3; DT-34 has merger operating-model and specialist source relationships in Batch 4. DT-35–DT-38 have been drafted in Batch 5. Local validation supports review, not approval or production release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
+Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31–DT-33 were proposed as specialist application or derived learning, DT-34 as derived governance, and DT-35–DT-38 as infrastructure or archive proposals. DT-31–DT-33 have pinned specialist source relationships in Batch 3; DT-34 has merger operating-model and specialist source relationships in Batch 4. DT-35–DT-38 have been drafted in Batch 5. Local validation supports review, not approval or production release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. See the [consolidated assurance review](Consolidated_Editorial_and_Knowledge_Assurance.md) and [purpose crosswalk](../knowledge/registry/purpose-index.json) for detailed validation and routes.

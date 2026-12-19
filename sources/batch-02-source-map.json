@@ -1,6 +1,6 @@
 {
   "title": "Batch 2 — Methodology, research and evidence section-level source map",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "draft_for_review",
   "date": "2026-12-18",
   "source_inventory": "../planning/source_inventory.json",
@@ -218,8 +218,8 @@
             {
               "heading": "Outcome-Based Validation",
               "start_line": 514,
-              "end_line": 525,
-              "locator": "#L514-L525"
+              "end_line": 524,
+              "locator": "#L514-L524"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -317,8 +317,8 @@
             {
               "heading": "10. User Control and Choice",
               "start_line": 86,
-              "end_line": 93,
-              "locator": "#L86-L93"
+              "end_line": 92,
+              "locator": "#L86-L92"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -698,8 +698,8 @@
             {
               "heading": "Inclusive Design Thinking — duplicate content route",
               "start_line": 1,
-              "end_line": 6,
-              "locator": "#L1-L6"
+              "end_line": 5,
+              "locator": "#L1-L5"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -719,8 +719,8 @@
             {
               "heading": "UX design organisational guidance — route",
               "start_line": 1,
-              "end_line": 14,
-              "locator": "#L1-L14"
+              "end_line": 13,
+              "locator": "#L1-L13"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -791,8 +791,8 @@
             {
               "heading": "10. User Control and Choice",
               "start_line": 86,
-              "end_line": 93,
-              "locator": "#L86-L93"
+              "end_line": 92,
+              "locator": "#L86-L92"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -840,8 +840,8 @@
             {
               "heading": "6. The comparisons that should guide decisions",
               "start_line": 326,
-              "end_line": 361,
-              "locator": "#L326-L361"
+              "end_line": 360,
+              "locator": "#L326-L360"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -1020,8 +1020,8 @@
             {
               "heading": "Co-design guidance moved",
               "start_line": 1,
-              "end_line": 8,
-              "locator": "#L1-L8"
+              "end_line": 7,
+              "locator": "#L1-L7"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -1170,8 +1170,8 @@
             {
               "heading": "Publication and model-training boundary",
               "start_line": 79,
-              "end_line": 84,
-              "locator": "#L79-L84"
+              "end_line": 83,
+              "locator": "#L79-L83"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -1236,8 +1236,8 @@
             {
               "heading": "Findings outputs and next workflow",
               "start_line": 46,
-              "end_line": 49,
-              "locator": "#L46-L49"
+              "end_line": 48,
+              "locator": "#L46-L48"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -1377,8 +1377,8 @@
             {
               "heading": "Governance Principles",
               "start_line": 487,
-              "end_line": 513,
-              "locator": "#L487-L513"
+              "end_line": 512,
+              "locator": "#L487-L512"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -1763,8 +1763,8 @@
             {
               "heading": "Findings outputs and next workflow",
               "start_line": 46,
-              "end_line": 49,
-              "locator": "#L46-L49"
+              "end_line": 48,
+              "locator": "#L46-L48"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2072,8 +2072,8 @@
             {
               "heading": "Use limitation",
               "start_line": 704,
-              "end_line": 707,
-              "locator": "#L704-L707"
+              "end_line": 706,
+              "locator": "#L704-L706"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2093,8 +2093,8 @@
             {
               "heading": "UX design organisational guidance — route",
               "start_line": 1,
-              "end_line": 14,
-              "locator": "#L1-L14"
+              "end_line": 13,
+              "locator": "#L1-L13"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2114,8 +2114,8 @@
             {
               "heading": "Superseded EAA Annex I dataset",
               "start_line": 16,
-              "end_line": 35,
-              "locator": "#L16-L35"
+              "end_line": 34,
+              "locator": "#L16-L34"
             },
             {
               "heading": "Current Double-FW guidance",
@@ -2126,8 +2126,8 @@
             {
               "heading": "Retrieval rule",
               "start_line": 32,
-              "end_line": 35,
-              "locator": "#L32-L35"
+              "end_line": 34,
+              "locator": "#L32-L34"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2153,8 +2153,8 @@
             {
               "heading": "Findings outputs and next workflow",
               "start_line": 46,
-              "end_line": 49,
-              "locator": "#L46-L49"
+              "end_line": 48,
+              "locator": "#L46-L48"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2192,8 +2192,8 @@
             {
               "heading": "Stop conditions outputs and handoff",
               "start_line": 53,
-              "end_line": 56,
-              "locator": "#L53-L56"
+              "end_line": 55,
+              "locator": "#L53-L55"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2294,8 +2294,8 @@
             {
               "heading": "Claims requiring current verification",
               "start_line": 332,
-              "end_line": 344,
-              "locator": "#L332-L344"
+              "end_line": 343,
+              "locator": "#L332-L343"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2462,8 +2462,8 @@
             {
               "heading": "Alignment with existing outcome guidance",
               "start_line": 76,
-              "end_line": 81,
-              "locator": "#L76-L81"
+              "end_line": 80,
+              "locator": "#L76-L80"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2706,8 +2706,8 @@
             {
               "heading": "Claims requiring current verification",
               "start_line": 332,
-              "end_line": 344,
-              "locator": "#L332-L344"
+              "end_line": 343,
+              "locator": "#L332-L343"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2805,8 +2805,8 @@
             {
               "heading": "Retrieval rule",
               "start_line": 32,
-              "end_line": 35,
-              "locator": "#L32-L35"
+              "end_line": 34,
+              "locator": "#L32-L34"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2925,8 +2925,8 @@
             {
               "heading": "Alignment with existing outcome guidance",
               "start_line": 76,
-              "end_line": 81,
-              "locator": "#L76-L81"
+              "end_line": 80,
+              "locator": "#L76-L80"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -2997,8 +2997,8 @@
             {
               "heading": "Outputs and next decision",
               "start_line": 45,
-              "end_line": 48,
-              "locator": "#L45-L48"
+              "end_line": 47,
+              "locator": "#L45-L47"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -3048,8 +3048,8 @@
             {
               "heading": "Stop conditions outputs and handoff",
               "start_line": 53,
-              "end_line": 56,
-              "locator": "#L53-L56"
+              "end_line": 55,
+              "locator": "#L53-L55"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",
@@ -3081,8 +3081,8 @@
             {
               "heading": "Governance Principles",
               "start_line": 487,
-              "end_line": 513,
-              "locator": "#L487-L513"
+              "end_line": 512,
+              "locator": "#L487-L512"
             }
           ],
           "attribution": "Double FW; see pinned source for specific source credits and attribution",

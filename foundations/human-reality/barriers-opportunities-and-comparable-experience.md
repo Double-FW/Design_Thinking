@@ -1,7 +1,7 @@
 ---
 asset_id: DT-05
 title: "Barriers, opportunities and comparable experience"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_foundation
 status: draft_for_review
 owner: Double FW
@@ -98,7 +98,7 @@ The [section-level source map](../../sources/batch-01-source-map.json) records t
 - [SRC-PD03 — Inclusive-Product-Design-Principles / Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md) — Compare the core purpose, preserved richness, autonomy and opportunity.
 - [SRC-KB01 — Accessibility-and-Inclusive-Design-Knowledge-Base / Accessibility Is Not Always Equal.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md) — Resource and socioeconomic variation; unverified figures not adopted.
 - [SRC-KB03 — Accessibility-and-Inclusive-Design-Knowledge-Base / Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md) — Preserve four evidence layers and careful use of needs, demographic and market evidence.
-- [SRC-KB06 — Accessibility-and-Inclusive-Design-Knowledge-Base / UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md) — Outcome led comparison, no inferred diagnosis; further methods deferred.
+- [SRC-KB06 — Accessibility-and-Inclusive-Design-Knowledge-Base / UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md) — Outcome led comparison, no inferred diagnosis; further methods in [DT-09](../../methodology/comparative-evaluation/comparing-design-approaches.md).
 - [SRC-ED03 — Inclusive_and_Effective_Design / Age_Related_Inclusion_Data.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md) — No withdrawn estimates.
 - [REF-05 — Terminology-and-Principles / governance/ONTOLOGY.md](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/ONTOLOGY.md) — Constitutional scope and relationships.
 - [REF-08 — Terminology-and-Principles / glossary/foundations.md](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md) — Terminology differentiation in scope.

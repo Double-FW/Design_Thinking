@@ -1,7 +1,7 @@
 ---
 asset_id: DT-29
 title: "Reusable design, alignment and evidence records"
-version: "0.1.0"
+version: "0.1.1"
 content_type: working_template
 status: draft_for_review
 owner: Double FW
@@ -24,7 +24,7 @@ evidence_status: blank_working_templates_not_validated_objects
 
 These are design-task artefacts and preparation records, not new constitutional entity types or independently authored rules. Use only the records needed for the task; they can be related views in an existing system. Allocate actual stable local IDs, versions, owner, scope, date, review status and review triggers. Preserve immutable source references and exact original framework or requirement ID. Store participant material, personal preferences, confidential design and real approval evidence in appropriately controlled local systems; never copy it into this public knowledge base. Record where evidence is held and whether access is permitted. Blank fields do not constitute assent, evaluation or approval.
 
-The [constitutional knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) v1.0.0 and ontology 3.0.0 govern future validated records. Principle registry 1.0.0 records are in review. The following Markdown field lists are not schema-conformant objects merely because they have an ID. The schema adoption, exact contract and validator belong to Batch 5. See [decision and evidence templates](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/993b28a522544dbf879cd0a9152e48656f73bcd5/templates/decision-and-evidence.md) for existing programme objects and source vocabulary rather than copying machine structures.
+The [constitutional knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) v1.0.0 and ontology 3.0.0 govern future validated records. Principle registry 1.0.0 records are in review. The following Markdown field lists are not schema-conformant objects merely because they have an ID. The [local contracts and pinned upstream validator](../knowledge/schemas/README.md) support proposed metadata-only adoption; no local template has become an approved constitutional object. See [decision and evidence templates](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/993b28a522544dbf879cd0a9152e48656f73bcd5/templates/decision-and-evidence.md) for existing programme objects and source vocabulary rather than copying machine structures.
 
 ## A. Project or design brief and experience alignment profile
 

@@ -1,7 +1,7 @@
 ---
 asset_id: DT-12
 title: "Interaction and usability: control, understanding and recovery"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_discipline
 status: draft_for_review
 owner: Double FW
@@ -12,7 +12,7 @@ scope: "Interaction design across digital, physical or hybrid products; detailed
 source_map: ../../sources/batch-03-source-map.json
 source_ids: ["SRC-PD03","SRC-PD06","SRC-PD07","SRC-KB02","SRC-KB06","SRC-ED05","SRC-ED20","SRC-MM04","B3-REF-14","B3-REF-15","B3-REF-16"]
 editorial_decisions: ["ED-02","ED-04","ED-07","ED-08","ED-09","ED-10","ED-14","ED-15","ED-16"]
-framework_references: ["Rams (interpretive adaptation)","POURS (proposed)","Cognitive UX CP01–CP10 (owning specialist)"]
+framework_references: ["Rams (interpretive adaptation)","POURS (proposed)","Cognitive UX CP-01–CP-10 (owning specialist)"]
 evidence_status: source_grounded_guidance_not_validated_outcome
 ---
 
@@ -32,20 +32,20 @@ Keep labels, roles, states, focus and behaviour coherent across modes. Use logic
 
 ## Cognitive design in the whole experience
 
-The [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) repository owns CP01–CP10. Do not create new IDs or use these as a diagnostic test. The following questions are design applications; retrieve the original definitions and practical evidence when making detailed decisions.
+The [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) repository owns CP-01–CP-10. Do not create new IDs or use these as a diagnostic test. The following questions are design applications; retrieve the original definitions and practical evidence when making detailed decisions.
 
 | Existing identifier | Apply in interaction |
 | --- | --- |
-| CP01 Standard elements | Familiar and interoperable controls; actual behaviour agrees with expectations. |
-| CP02 Affordances and signifiers | Discoverability, action, name, meaning, current state and expected effect. |
-| CP03 Simplicity | Remove unnecessary actions and decisions while retaining meaningful complexity, information and control. |
-| CP04 Clear communication | Understand purpose, instructions, terms, choices and consequences; use appropriate language and mode. |
-| CP05 Redundancies | Provide meaningful alternative or complementary cues, not a compulsory burst across all modes. |
-| CP06 Patterns | Learnable arrangement, grouping and behaviour; avoid unexplained changes. |
-| CP07 Recognition rather than recall | Make relevant context, options, previous information and progress available when needed. |
-| CP08 Variable stimuli and pop-out | Meaningful salience without unnecessary attention capture, surprise or movement. |
-| CP09 Feedback and notification | Understand pending, completion, warning, error and change at appropriate priority and timing. Avoid habituation or repeated demands. |
-| CP10 User control and choice | Pace, presentation, input, support, pause, correction and recovery; permit changing and refusing options. |
+| CP-01 Standard elements | Familiar and interoperable controls; actual behaviour agrees with expectations. |
+| CP-02 Affordances and signifiers | Discoverability, action, name, meaning, current state and expected effect. |
+| CP-03 Simplicity | Remove unnecessary actions and decisions while retaining meaningful complexity, information and control. |
+| CP-04 Clear communication | Understand purpose, instructions, terms, choices and consequences; use appropriate language and mode. |
+| CP-05 Redundancies | Provide meaningful alternative or complementary cues, not a compulsory burst across all modes. |
+| CP-06 Patterns | Learnable arrangement, grouping and behaviour; avoid unexplained changes. |
+| CP-07 Recognition rather than recall | Make relevant context, options, previous information and progress available when needed. |
+| CP-08 Variable stimuli and pop-out | Meaningful salience without unnecessary attention capture, surprise or movement. |
+| CP-09 Feedback and notification | Understand pending, completion, warning, error and change at appropriate priority and timing. Avoid habituation or repeated demands. |
+| CP-10 User control and choice | Pace, presentation, input, support, pause, correction and recovery; permit changing and refusing options. |
 
 These questions concern capabilities, capacity and context, not assumed diagnoses. The specialist evidence guide distinguishes scientific rationale from claims that require actual evaluation. Learning an expert tool or solving a puzzle can be part of its value; cognitive support should not erase purposeful challenge.
 

@@ -1,0 +1,1041 @@
+{
+  "status": "draft_review_verification_not_claim_validation",
+  "date": "2026-12-19",
+  "host_base_revision": "07ce73c066c41e380f76559d06de28c24bdcabe0",
+  "scope": "All distinct pinned source repository/revision/path identities in the four batch maps. Git tree identity, downloaded UTF-8 blob hash, start heading and actual inclusive line bounds checked. Source content is not duplicated here; this is a verification snapshot and not substantive evidence or approval.",
+  "source_count": 108,
+  "locator_count": 1266,
+  "corrected_locators": [
+    {
+      "asset_id": "DT-01",
+      "source_id": "SRC-PD01",
+      "source_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "old": "#L189-L198",
+      "new": "#L189-L197"
+    },
+    {
+      "asset_id": "DT-01",
+      "source_id": "REF-09",
+      "source_sha": "e36f653297958781fdfe99fb654558ae00c20d76",
+      "old": "#L19-L35",
+      "new": "#L19-L34"
+    },
+    {
+      "asset_id": "DT-03",
+      "source_id": "SRC-ED03",
+      "source_sha": "77c07071ca4e9e3219bdda078a632afc1e4584f0",
+      "old": "#L25-L34",
+      "new": "#L25-L33"
+    },
+    {
+      "asset_id": "DT-04",
+      "source_id": "SRC-PD01",
+      "source_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "old": "#L189-L198",
+      "new": "#L189-L197"
+    },
+    {
+      "asset_id": "DT-04",
+      "source_id": "SRC-ED18",
+      "source_sha": "86c74df978f2dd9ab4840c329ca04efd838d90da",
+      "old": "#L34-L48",
+      "new": "#L34-L47"
+    },
+    {
+      "asset_id": "DT-04",
+      "source_id": "REF-06",
+      "source_sha": "d81a7810336ae147cf196ac5a7c1591bb0b2e05e",
+      "old": "#L401-L422",
+      "new": "#L401-L421"
+    },
+    {
+      "asset_id": "DT-04",
+      "source_id": "REF-09",
+      "source_sha": "e36f653297958781fdfe99fb654558ae00c20d76",
+      "old": "#L19-L35",
+      "new": "#L19-L34"
+    },
+    {
+      "asset_id": "DT-05",
+      "source_id": "SRC-PD03",
+      "source_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+      "old": "#L326-L361",
+      "new": "#L326-L360"
+    },
+    {
+      "asset_id": "DT-05",
+      "source_id": "SRC-KB03",
+      "source_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "old": "#L332-L344",
+      "new": "#L332-L343"
+    },
+    {
+      "asset_id": "DT-05",
+      "source_id": "SRC-ED03",
+      "source_sha": "77c07071ca4e9e3219bdda078a632afc1e4584f0",
+      "old": "#L25-L34",
+      "new": "#L25-L33"
+    },
+    {
+      "asset_id": "DT-14",
+      "source_id": "SRC-SO02",
+      "source_sha": "cc0859f2bda856f3ceb65c294bc328c2cae4744e",
+      "old": "#L225-L234",
+      "new": "#L225-L233"
+    },
+    {
+      "asset_id": "DT-14",
+      "source_id": "SRC-KB04",
+      "source_sha": "97f2a4bb2d4b5f5e5ca9784f7dade46337bcdc0d",
+      "old": "#L241-L250",
+      "new": "#L241-L249"
+    },
+    {
+      "asset_id": "DT-14",
+      "source_id": "SRC-KB05",
+      "source_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+      "old": "#L168-L187",
+      "new": "#L168-L186"
+    },
+    {
+      "asset_id": "DT-14",
+      "source_id": "SRC-ED07",
+      "source_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+      "old": "#L283-L360",
+      "new": "#L283-L359"
+    },
+    {
+      "asset_id": "DT-06",
+      "source_id": "SRC-KB02",
+      "source_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+      "old": "#L514-L525",
+      "new": "#L514-L524"
+    },
+    {
+      "asset_id": "DT-06",
+      "source_id": "B2-REF-03",
+      "source_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+      "old": "#L86-L93",
+      "new": "#L86-L92"
+    },
+    {
+      "asset_id": "DT-07",
+      "source_id": "SRC-ED13",
+      "source_sha": "d2685bc2c97ba7ec212a75e17fb6155ef8046529",
+      "old": "#L1-L6",
+      "new": "#L1-L5"
+    },
+    {
+      "asset_id": "DT-07",
+      "source_id": "SRC-ED19",
+      "source_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+      "old": "#L1-L14",
+      "new": "#L1-L13"
+    },
+    {
+      "asset_id": "DT-07",
+      "source_id": "B2-REF-03",
+      "source_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+      "old": "#L86-L93",
+      "new": "#L86-L92"
+    },
+    {
+      "asset_id": "DT-08",
+      "source_id": "SRC-PD03",
+      "source_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+      "old": "#L326-L361",
+      "new": "#L326-L360"
+    },
+    {
+      "asset_id": "DT-08",
+      "source_id": "SRC-ED04",
+      "source_sha": "53e4391ac81191ae22aee247d50bfceec421e316",
+      "old": "#L1-L8",
+      "new": "#L1-L7"
+    },
+    {
+      "asset_id": "DT-08",
+      "source_id": "B2-REF-01",
+      "source_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+      "old": "#L79-L84",
+      "new": "#L79-L83"
+    },
+    {
+      "asset_id": "DT-08",
+      "source_id": "B2-REF-07",
+      "source_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "old": "#L46-L49",
+      "new": "#L46-L48"
+    },
+    {
+      "asset_id": "DT-08",
+      "source_id": "B2-REF-13",
+      "source_sha": "352bf43a2d34fe620be8c2852fe6d1f128df0be7",
+      "old": "#L487-L513",
+      "new": "#L487-L512"
+    },
+    {
+      "asset_id": "DT-09",
+      "source_id": "B2-REF-07",
+      "source_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "old": "#L46-L49",
+      "new": "#L46-L48"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "SRC-ED14",
+      "source_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+      "old": "#L704-L707",
+      "new": "#L704-L706"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "SRC-ED19",
+      "source_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+      "old": "#L1-L14",
+      "new": "#L1-L13"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "SRC-ED08",
+      "source_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+      "old": "#L16-L35",
+      "new": "#L16-L34"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "SRC-ED08",
+      "source_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+      "old": "#L32-L35",
+      "new": "#L32-L34"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "B2-REF-07",
+      "source_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "old": "#L46-L49",
+      "new": "#L46-L48"
+    },
+    {
+      "asset_id": "DT-20",
+      "source_id": "B2-REF-09",
+      "source_sha": "659896254b3f35eddc1349f062d8e47ecdd47e1c",
+      "old": "#L53-L56",
+      "new": "#L53-L55"
+    },
+    {
+      "asset_id": "DT-21",
+      "source_id": "SRC-KB03",
+      "source_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "old": "#L332-L344",
+      "new": "#L332-L343"
+    },
+    {
+      "asset_id": "DT-21",
+      "source_id": "B2-REF-02",
+      "source_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+      "old": "#L76-L81",
+      "new": "#L76-L80"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "SRC-KB03",
+      "source_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "old": "#L332-L344",
+      "new": "#L332-L343"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "SRC-ED08",
+      "source_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+      "old": "#L32-L35",
+      "new": "#L32-L34"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "B2-REF-02",
+      "source_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+      "old": "#L76-L81",
+      "new": "#L76-L80"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "B2-REF-08",
+      "source_sha": "742e666f45fd6674cc17cf3b1764f91e4b497d95",
+      "old": "#L45-L48",
+      "new": "#L45-L47"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "B2-REF-09",
+      "source_sha": "659896254b3f35eddc1349f062d8e47ecdd47e1c",
+      "old": "#L53-L56",
+      "new": "#L53-L55"
+    },
+    {
+      "asset_id": "DT-22",
+      "source_id": "B2-REF-13",
+      "source_sha": "352bf43a2d34fe620be8c2852fe6d1f128df0be7",
+      "old": "#L487-L513",
+      "new": "#L487-L512"
+    }
+  ],
+  "records": [
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Accessibility Is Not Always Equal.md",
+      "git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+      "line_count": 845
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+      "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+      "line_count": 524
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "line_count": 343
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Synchronistic_UX Design_Principles.md",
+      "git_blob_sha": "97f2a4bb2d4b5f5e5ca9784f7dade46337bcdc0d",
+      "line_count": 249
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "The_Synchronicity_of_Good_Experience.md",
+      "git_blob_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+      "line_count": 186
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+      "line_count": 394
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+      "line_count": 288
+    },
+    {
+      "repository": "Double-FW/Accessibility_Demographics",
+      "revision": "983a6d7d47fa58e54c03d63092da9ecc42675896",
+      "path": "guides/research-and-measurement.md",
+      "git_blob_sha": "b83b915a285acf79bb70af1f9c81e8cf065633de",
+      "line_count": 46
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "framework/decision-routing.md",
+      "git_blob_sha": "4cc284f1ac7f858f5294ebebaa9279e4da519617",
+      "line_count": 40
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "framework/design-and-brand-systems.md",
+      "git_blob_sha": "4fed30ed0fe68c4f09a020022ae68b0b41f6c1db",
+      "line_count": 69
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "framework/human-ai-responsibilities.md",
+      "git_blob_sha": "55cce87e3111378ea39f5464e291c7c611ec606f",
+      "line_count": 46
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "framework/programme-cycle.md",
+      "git_blob_sha": "39d628f2a60c966ec79cc7f9d8f2c963766a9f13",
+      "line_count": 208
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "framework/reporting-and-learning.md",
+      "git_blob_sha": "79479add6ed8d2f4bab80aa2d3e5f007752ca015",
+      "line_count": 47
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "path": "templates/decision-and-evidence.md",
+      "git_blob_sha": "9b5ef9f1df1427dbd8e4fa4dbb1830071754c966",
+      "line_count": 143
+    },
+    {
+      "repository": "Double-FW/Accessible-Email-Design",
+      "revision": "8683898241339b725337f182c6cc38cfbdcb800f",
+      "path": "Email_Accessibility.md",
+      "git_blob_sha": "f10c59b081582205101cfbfac736d3d994813229",
+      "line_count": 217
+    },
+    {
+      "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+      "revision": "12b23c2231a9da037e6ec8bfb5798d054c302c31",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "git_blob_sha": "1216e883e5322190d344d3c033f1d86f16133338",
+      "line_count": 437
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+      "git_blob_sha": "22be754b7ecd1e21f8112b73d60c809c36189423",
+      "line_count": 185
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "governance/inclusive-brand-and-communications-governance.md",
+      "git_blob_sha": "fad6ab4aedc05acd4bcc2aa95d790d0d5b066392",
+      "line_count": 138
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/01-foundations/brand-experience.md",
+      "git_blob_sha": "a592e71fea05c4a29f1fec533d76e49932337fdf",
+      "line_count": 83
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/03-colour/palette-and-meaning.md",
+      "git_blob_sha": "c39361564e243b6b3357c2d4942e1790f74bab4f",
+      "line_count": 83
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/04-identity/logos-icons-and-shape.md",
+      "git_blob_sha": "2ec89903238abe40915e5a978ccab2c3c77b7f88",
+      "line_count": 75
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/05-imagery/photography-and-representation.md",
+      "git_blob_sha": "969c096847ed6e0c62205ff9158e41fdaf657509",
+      "line_count": 73
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/06-text-alternatives/decision-process.md",
+      "git_blob_sha": "9380c81eb318d8c8d31d15e5e25701b97c3ae92e",
+      "line_count": 86
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/07-language/voice-tone-and-comprehension.md",
+      "git_blob_sha": "20773000f7ada2bb7ae6ffdb1dd8ec7397e334ed",
+      "line_count": 71
+    },
+    {
+      "repository": "Double-FW/Accessible_Branding_Systems",
+      "revision": "c222a0f85f2ebf37323a1e48df92fd17aae40f00",
+      "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+      "git_blob_sha": "d9857b8af435edb8846cbbd2e0bbe15a3ea007e3",
+      "line_count": 78
+    },
+    {
+      "repository": "Double-FW/Cognitive-UX-Design",
+      "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+      "path": "Cognitive Design Principles.md",
+      "git_blob_sha": "9a79558f2f247d3459a5a481130019d8bc86a780",
+      "line_count": 92
+    },
+    {
+      "repository": "Double-FW/Cognitive-UX-Design",
+      "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+      "path": "Interruption_Recovery_and_Task_Continuity.md",
+      "git_blob_sha": "fb14616a461266c5b867b8d82b789c6912fcea1c",
+      "line_count": 104
+    },
+    {
+      "repository": "Double-FW/Cognitive-UX-Design",
+      "revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+      "path": "Warnings_Habituation_and_Notification_Management.md",
+      "git_blob_sha": "217677076d61d023eee099f37b0905ae7e09ead2",
+      "line_count": 104
+    },
+    {
+      "repository": "Double-FW/Data_Ethics_and_Disability",
+      "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "git_blob_sha": "2dea42d0df12f66d15af2b9900d98178cf1ae13f",
+      "line_count": 221
+    },
+    {
+      "repository": "Double-FW/Data_Ethics_and_Disability",
+      "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "git_blob_sha": "352bf43a2d34fe620be8c2852fe6d1f128df0be7",
+      "line_count": 512
+    },
+    {
+      "repository": "Double-FW/Data_Ethics_and_Disability",
+      "revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "git_blob_sha": "8ed4f412c00699f2f85522c3434181bbab56fa0c",
+      "line_count": 217
+    },
+    {
+      "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+      "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+      "path": "guides/01-scope-and-applicability.md",
+      "git_blob_sha": "a7f74f63292433bacce20509b1974d7db501f203",
+      "line_count": 47
+    },
+    {
+      "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+      "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+      "path": "guides/02-requirements-and-assessment.md",
+      "git_blob_sha": "742e666f45fd6674cc17cf3b1764f91e4b497d95",
+      "line_count": 47
+    },
+    {
+      "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+      "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+      "path": "guides/04-customer-outcomes-and-research.md",
+      "git_blob_sha": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "line_count": 48
+    },
+    {
+      "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+      "revision": "5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+      "path": "guides/05-evidence-conformity-and-claims.md",
+      "git_blob_sha": "659896254b3f35eddc1349f062d8e47ecdd47e1c",
+      "line_count": 55
+    },
+    {
+      "repository": "Double-FW/Executive-and-Organisational-Commitments",
+      "revision": "39596ca42b1f2efc19141c5aaea1d144b2a334cc",
+      "path": "prompts/05-delivery-and-measurement.md",
+      "git_blob_sha": "7367788eda022f9e350b2004bddf99b6d2482134",
+      "line_count": 28
+    },
+    {
+      "repository": "Double-FW/Executive-and-Organisational-Commitments",
+      "revision": "39596ca42b1f2efc19141c5aaea1d144b2a334cc",
+      "path": "prompts/06-assurance.md",
+      "git_blob_sha": "385872630fcdcc492dbfee1038087bf90e88d9c2",
+      "line_count": 28
+    },
+    {
+      "repository": "Double-FW/Fair_Trade_UX_design_system",
+      "revision": "89b7040b82fb9af4274f7caee5d537bb3e950792",
+      "path": "Section 1: Introduction.md",
+      "git_blob_sha": "d143d15b01809808f91c81aeb0bb276afe4e4d09",
+      "line_count": 500
+    },
+    {
+      "repository": "Double-FW/Fair_Trade_UX_design_system",
+      "revision": "89b7040b82fb9af4274f7caee5d537bb3e950792",
+      "path": "Section 29: Dark Patterns and Inclusive Experience Review.md",
+      "git_blob_sha": "06f3ac6cb722d8d59e9b2f84dd77b19b394e83bd",
+      "line_count": 568
+    },
+    {
+      "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+      "revision": "45dda545e3f3faca9dcd3eb3ec4189c4da829f6d",
+      "path": "Accessibility_and_Inclusion_Policy_Creation_Guide.md",
+      "git_blob_sha": "04705b8d9d58e683ebcd3e73b71e2994860896af",
+      "line_count": 337
+    },
+    {
+      "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+      "revision": "45dda545e3f3faca9dcd3eb3ec4189c4da829f6d",
+      "path": "Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md",
+      "git_blob_sha": "695955c82786e8f6a2d5e85639913ad041107ebc",
+      "line_count": 348
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "path": "Accessible Games and other Dynamic Content.md",
+      "git_blob_sha": "e0f93ddbc51096accdbfc38a1e378a829020c902",
+      "line_count": 477
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+      "git_blob_sha": "61de1ae519a453812def8c5690aa0a5123267fd8",
+      "line_count": 139
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+      "git_blob_sha": "971845e849bfb0ce50353882bfd2e0c765b06f6c",
+      "line_count": 67
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "revision": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+      "git_blob_sha": "3c90207e111e5a4b7bcedda0b30eea61aeb247d3",
+      "line_count": 147
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "path": "Accessible_Interactive_Media_Control.md",
+      "git_blob_sha": "da977ceb03344e815de2080109b246af275aa248",
+      "line_count": 72
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "path": "Connected_TV.md",
+      "git_blob_sha": "f2957055f10540a43a863f3dfd87727f9c64be43",
+      "line_count": 80
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "path": "Physical_and_Connected_Product_Control.md",
+      "git_blob_sha": "689af1026f0609d7f09251a80b1a3ee0eb2fddd9",
+      "line_count": 74
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "revision": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "path": "README.md",
+      "git_blob_sha": "2d49eb12a580e640879806d847cb157b61c2afcc",
+      "line_count": 80
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_Design_Maturity_Model.md",
+      "git_blob_sha": "a93eeb65c7456480d37808a2423901cfd4705373",
+      "line_count": 64
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_UX_Agent_Prompt_Guide.md",
+      "git_blob_sha": "b98ac1f01470f565f17043361f47db991e0d24fd",
+      "line_count": 58
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_UX_Design.md",
+      "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+      "line_count": 118
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+      "line_count": 78
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "line_count": 197
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "git_blob_sha": "4d353a779ebf1ef63cc50634a077078e3c8153a5",
+      "line_count": 206
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+      "line_count": 360
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "git_blob_sha": "4bd985cbe560e137ae2901f1ac8ece1670f4195d",
+      "line_count": 316
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "git_blob_sha": "4c63386d307e0d1d150916e569b84b1434de9d7e",
+      "line_count": 298
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Principles_First_Person_Sighted_Perspective.md",
+      "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+      "line_count": 466
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "UX_Practice_From_Principles_to_People.md",
+      "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+      "line_count": 521
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Accessible_Fonts_and_Typography.md",
+      "git_blob_sha": "f5f69c75b946d3495761f69383a4b13f1d49cc1a",
+      "line_count": 459
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Accessible_Interactive_Media_Control.md",
+      "git_blob_sha": "b0404e4f809ca2ee77abc14ba0694d9e51a20c12",
+      "line_count": 10
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Age_Related_Inclusion_Data.md",
+      "git_blob_sha": "77c07071ca4e9e3219bdda078a632afc1e4584f0",
+      "line_count": 33
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Codesign.md",
+      "git_blob_sha": "53e4391ac81191ae22aee247d50bfceec421e316",
+      "line_count": 7
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Cognitive Design Principles.md",
+      "git_blob_sha": "46bc371340317ebdada28620a57a572e831225ae",
+      "line_count": 7
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Connected_TV.md",
+      "git_blob_sha": "5b4d858e4bc96e61b43efbe32d1fa33918e93ee2",
+      "line_count": 9
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "E-Commerce Customer Lifecycle.md",
+      "git_blob_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+      "line_count": 359
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "EAA Annex 1 — Training Dataset (Websites & Online Applications).md",
+      "git_blob_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+      "line_count": 34
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Leadership.md",
+      "git_blob_sha": "0fe31021518a2a36720d3c3464312d0b8d6f449e",
+      "line_count": 13
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Management.md",
+      "git_blob_sha": "7a832dac1b0aa07cdf03b68e61c78551c317f148",
+      "line_count": 13
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Practice.md",
+      "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+      "line_count": 366
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Strategy.md",
+      "git_blob_sha": "7a34faee45b2cabf3c3a779ef906c5c53644cb2d",
+      "line_count": 15
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Thinking.md",
+      "git_blob_sha": "d2685bc2c97ba7ec212a75e17fb6155ef8046529",
+      "line_count": 5
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+      "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+      "line_count": 706
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Integrated_Accessibility_and_Inclusion_ Organisational Implementation Guidance.md",
+      "git_blob_sha": "f9259edaeccd94301bf811bb3d552251fed12a9a",
+      "line_count": 14
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Multimodal_UX_Design.md",
+      "git_blob_sha": "5424bbd73e85ed8b88c000e8c7c5aa4f95319f8a",
+      "line_count": 15
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "git_blob_sha": "80f7c6bc569384d7e48dcfda6f8522825a9211f5",
+      "line_count": 9
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+      "git_blob_sha": "86c74df978f2dd9ab4840c329ca04efd838d90da",
+      "line_count": 47
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "UX_Design_Organisational_Guidance.md",
+      "git_blob_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+      "line_count": 13
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Understanding Forms as Cognitive Journeys.md",
+      "git_blob_sha": "dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28",
+      "line_count": 325
+    },
+    {
+      "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+      "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+      "path": "Agentic_Shopping_and_Delegation.md",
+      "git_blob_sha": "cf3509cafc579f71a3d717b6a0362de3934238b7",
+      "line_count": 74
+    },
+    {
+      "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+      "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+      "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+      "git_blob_sha": "14e867f8603ffe89d5e720d980620c62deb114ac",
+      "line_count": 518
+    },
+    {
+      "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+      "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+      "path": "Shopping_Outcome_and_Experience_Evidence.md",
+      "git_blob_sha": "3d5b370ef1d9188067a6ec696fc8d1b97a398fcc",
+      "line_count": 61
+    },
+    {
+      "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+      "revision": "86e3f0ccd99dd3134da0ca5fcafc985f9c343293",
+      "path": "Shopping_Service_Handoff_Record.md",
+      "git_blob_sha": "5eedafe5650c76e354942d946d1c7dd7dd1f3315",
+      "line_count": 37
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "README.md",
+      "git_blob_sha": "0fd8a988068fddb12ebef4f025fde43179ea8c73",
+      "line_count": 77
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "SPECIFICATION.md",
+      "git_blob_sha": "f41a20350d375b442d7aefe66e738a672821f3d4",
+      "line_count": 439
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "STATUS.md",
+      "git_blob_sha": "85cc4191100ddfe7daef5bc489eae356c276102b",
+      "line_count": 13
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "docs/evaluation-and-claims.md",
+      "git_blob_sha": "9d83c81336996cc74381784e712afc5e16c963af",
+      "line_count": 79
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "implementation/human-agent-legibility-and-co-agency.md",
+      "git_blob_sha": "617cf377b0aed9ab2edcb23421e100fd538db163",
+      "line_count": 65
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "revision": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "path": "implementation/satisfactory-experience-and-research.md",
+      "git_blob_sha": "6d7249413a9abba3ffb601450e7e66e3d72e7a50",
+      "line_count": 72
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+      "git_blob_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+      "line_count": 83
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "path": "Complaints_Recovery_and_Continuous_Improvement.md",
+      "git_blob_sha": "6b14f51e4c6e256a6993e9b00f6a01e1440ff546",
+      "line_count": 75
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "path": "POURS_Access_Experience_and_Brand_Promise.md",
+      "git_blob_sha": "2ba2abdf992af3012b53d090e9147bd0ebe6d7f9",
+      "line_count": 90
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "revision": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "path": "Satisfactory_Customer_Experience_Outcomes.md",
+      "git_blob_sha": "72796af1e04d775e805357a403017e19b7759a4b",
+      "line_count": 80
+    },
+    {
+      "repository": "Double-FW/QA_Accessibility_Testing",
+      "revision": "c1c834dfa991cdbe9e234efffaaa378a3e8df276",
+      "path": "Accessibility_Assurance_Framework_and_Execution_Model.md",
+      "git_blob_sha": "ac21ba61185c04c3a02a6d7f2a9f66d6ef81a5b2",
+      "line_count": 151
+    },
+    {
+      "repository": "Double-FW/QA_Accessibility_Testing",
+      "revision": "c1c834dfa991cdbe9e234efffaaa378a3e8df276",
+      "path": "QA_and_Comparative_Evaluation_Evidence_Map.md",
+      "git_blob_sha": "088fc0403cfb7e9ccbf97d916aeef55fdce12846",
+      "line_count": 67
+    },
+    {
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "path": "Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "git_blob_sha": "e8234bcc090e0a81c5faeefbc67149522294e383",
+      "line_count": 528
+    },
+    {
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "path": "Synchronistic_Design_Principles.md",
+      "git_blob_sha": "cc0859f2bda856f3ceb65c294bc328c2cae4744e",
+      "line_count": 233
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "frameworks/POURS_and_Digital_Design_Principles.md",
+      "git_blob_sha": "e36f653297958781fdfe99fb654558ae00c20d76",
+      "line_count": 34
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "glossary/experience.md",
+      "git_blob_sha": "d81a7810336ae147cf196ac5a7c1591bb0b2e05e",
+      "line_count": 421
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "glossary/foundations.md",
+      "git_blob_sha": "d946d31f30109503acba107fffb8ad0ac97f4d0f",
+      "line_count": 508
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "governance/KNOWLEDGE_OBJECT_SPECIFICATION.md",
+      "git_blob_sha": "8a1964983f10079dd8b00d4bdcd972f211a41761",
+      "line_count": 171
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "governance/ONTOLOGY.md",
+      "git_blob_sha": "e8f1f96d4bb9a59112ce1ef288dd3a592ca12b8d",
+      "line_count": 49
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "governance/PRINCIPLE_REGISTRY.md",
+      "git_blob_sha": "628c530a75d98cc10384bfbcc8eb3b4b66353dee",
+      "line_count": 167
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+      "path": "governance/REPOSITORY_GOVERNANCE.md",
+      "git_blob_sha": "c9647549fbd733bc5f36ba3dff61acffee198fec",
+      "line_count": 70
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+      "path": "Applying_LGIR_S_to_XR_Design_Opportunities_and_Evidence.md",
+      "git_blob_sha": "0c5d288f23bb41992120838ff1f8f5360f2bd90b",
+      "line_count": 100
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+      "path": "Designing_accessible_agentic_XR.md",
+      "git_blob_sha": "de7478276e958c8362a339eada81c427c5da6088",
+      "line_count": 69
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "revision": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+      "path": "Inclusive_Design_Guidance_VR_XR_AR.md",
+      "git_blob_sha": "f302356224be5710128fbaeaaf7cfe11647794e9",
+      "line_count": 896
+    }
+  ]
+}

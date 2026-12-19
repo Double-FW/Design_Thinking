@@ -83,6 +83,23 @@
     },
     "source_framework": {
       "type": "object"
+    },
+    "evidence_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance_granularity": {
+      "enum": [
+        "document_source_map",
+        "exact_original_outcome_record"
+      ]
+    },
+    "ancestor_context": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     }
   },
   "required": [
@@ -104,7 +121,10 @@
     "source_map",
     "limitation",
     "parent_context",
-    "text"
+    "text",
+    "evidence_status",
+    "provenance_granularity",
+    "ancestor_context"
   ],
   "additionalProperties": false,
   "allOf": [

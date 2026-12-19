@@ -1,7 +1,7 @@
 ---
 asset_id: DT-04
 title: "The three dimensions of experience quality and POURS"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_foundation
 status: draft_for_review
 owner: Double FW
@@ -87,7 +87,7 @@ LGIR+S addresses the human experience of interacting with or through agents; it 
 
 ## Design and assurance handoff
 
-For a decision, record the intended outcome, brand value and people/context; design choices for all three dimensions; functional outcome and requirement where relevant; separate emotional, functional and technical evidence; and contradictions, uncertainties and further work. Preserve significant adverse findings alongside positive ones. Compare the experience with [the comparison foundation](../human-reality/barriers-opportunities-and-comparable-experience.md). Route specialist implementation and brand research to their owning repositories; later discipline guidance will connect the methods without duplicating them.
+For a decision, record the intended outcome, brand value and people/context; design choices for all three dimensions; functional outcome and requirement where relevant; separate emotional, functional and technical evidence; and contradictions, uncertainties and further work. Preserve significant adverse findings alongside positive ones. Compare the experience with [the comparison foundation](../human-reality/barriers-opportunities-and-comparable-experience.md). Route specialist implementation and brand research to their owning repositories; use [brand design (DT-10)](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md) for the bridge, and [research (DT-08)](../../methodology/research-and-co-design/research-planning-and-participation.md) and [measurement (DT-21)](../../outcomes-and-evidence/measurement/meaningful-measurement.md) to design evidence collection.
 
 Use the sources below as interpretive and research guidance; no participant study, validated brand outcome or conformance assessment was performed in producing this guide.
 
@@ -103,6 +103,6 @@ The [section-level source map](../../sources/batch-01-source-map.json) records t
 - [REF-02 — POUR-for-Branding-Systems-and-CX / Satisfactory_Customer_Experience_Outcomes.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Satisfactory_Customer_Experience_Outcomes.md) — Operational evidence and scope.
 - [REF-03 — Accessible_Branding_Systems / guidance/01-foundations/brand-experience.md](https://github.com/Double-FW/Accessible_Branding_Systems/blob/c222a0f85f2ebf37323a1e48df92fd17aae40f00/guidance/01-foundations/brand-experience.md) — Brand signal, behaviour, meaning and the three dimensions.
 - [REF-06 — Terminology-and-Principles / glossary/experience.md](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/experience.md) — Use terminology within its scoped status.
-- [SRC-ED14 — Inclusive_and_Effective_Design / Inclusive_Digital_Service_Outcome_Dataset.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md) — Retain existing outcome identifiers; detailed mapping deferred. (Also REF-07 in the editorial comparison register.)
+- [SRC-ED14 — Inclusive_and_Effective_Design / Inclusive_Digital_Service_Outcome_Dataset.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md) — Retain existing outcome identifiers; see [DT-20](../../outcomes-and-evidence/outcome-framework/service-outcomes.md) for exact migrated outcome records. (Also REF-07 in the editorial comparison register.)
 - [REF-09 — Terminology-and-Principles / frameworks/POURS_and_Digital_Design_Principles.md](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/frameworks/POURS_and_Digital_Design_Principles.md) — Maintain distinct framework scopes.
 - [REF-10 — LGIR-S-Agentic-Experience-Principles / README.md](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/README.md) — Separate agentic framework; no forced agentic implementation.

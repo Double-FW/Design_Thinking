@@ -1,7 +1,7 @@
 ---
 asset_id: DT-14
 title: "Synchronistic Design: aligning promise, intention and experience"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_foundation
 status: draft_for_review
 owner: Double FW
@@ -104,7 +104,7 @@ The [detailed formal model and governance](../../operating-model/README.md) and 
 
 The [section-level source map](../../sources/batch-01-source-map.json) records the exact source revisions, blob identities and line ranges; the [editorial decisions](../../planning/Editorial_Decisions_and_Resolutions.md) govern the treatment of the source content. The linked materials retain their own scope, author and review status. The five source repositories remain unchanged.
 
-- [SRC-SO02 — Synchronistic-Design-Formal-Operating-Model / Synchronistic_Design_Principles.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md) — Primary ten principles, three alignment aspects; detailed operating model deferred.
+- [SRC-SO02 — Synchronistic-Design-Formal-Operating-Model / Synchronistic_Design_Principles.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md) — Primary ten principles, three alignment aspects; detailed operating model in [DT-23](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md).
 - [SRC-KB04 — Accessibility-and-Inclusive-Design-Knowledge-Base / Synchronistic_UX Design_Principles.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md) — Reconcile near duplicate, retain prompts, timing, restart, feedback and measurement nuances.
 - [SRC-KB05 — Accessibility-and-Inclusive-Design-Knowledge-Base / The_Synchronicity_of_Good_Experience.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md) — Preserve organisation as experience and distinction between flow and speed, prediction and understanding.
 - [SRC-ED07 — Inclusive_and_Effective_Design / E-Commerce Customer Lifecycle.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md) — Illustrate journey, distinguish three detailed phases and overview; complete method later.

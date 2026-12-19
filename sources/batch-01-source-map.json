@@ -1,6 +1,6 @@
 {
   "title": "Batch 1 foundations — section-level source mapping",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "draft_for_review",
   "date": "2026-12-18",
   "source_inventory": "../planning/source_inventory.json",
@@ -113,8 +113,8 @@
             {
               "heading": "A multimodal view of good digital design",
               "start_line": 189,
-              "end_line": 198,
-              "locator": "#L189-L198"
+              "end_line": 197,
+              "locator": "#L189-L197"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -133,8 +133,8 @@
             {
               "heading": "Rams and digital, multimodal design",
               "start_line": 19,
-              "end_line": 35,
-              "locator": "#L19-L35"
+              "end_line": 34,
+              "locator": "#L19-L34"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -571,8 +571,8 @@
             {
               "heading": "Interpretation rules",
               "start_line": 25,
-              "end_line": 34,
-              "locator": "#L25-L34"
+              "end_line": 33,
+              "locator": "#L25-L33"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -749,8 +749,8 @@
             {
               "heading": "A multimodal view of good digital design",
               "start_line": 189,
-              "end_line": 198,
-              "locator": "#L189-L198"
+              "end_line": 197,
+              "locator": "#L189-L197"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -887,8 +887,8 @@
             {
               "heading": "Brand promise and evidence",
               "start_line": 34,
-              "end_line": 48,
-              "locator": "#L34-L48"
+              "end_line": 47,
+              "locator": "#L34-L47"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1075,8 +1075,8 @@
             {
               "heading": "POURS",
               "start_line": 401,
-              "end_line": 422,
-              "locator": "#L401-L422"
+              "end_line": 421,
+              "locator": "#L401-L421"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1133,8 +1133,8 @@
             {
               "heading": "Rams and digital, multimodal design",
               "start_line": 19,
-              "end_line": 35,
-              "locator": "#L19-L35"
+              "end_line": 34,
+              "locator": "#L19-L34"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1213,8 +1213,8 @@
             {
               "heading": "6. The comparisons that should guide decisions",
               "start_line": 326,
-              "end_line": 361,
-              "locator": "#L326-L361"
+              "end_line": 360,
+              "locator": "#L326-L360"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1307,8 +1307,8 @@
             {
               "heading": "Claims requiring current verification",
               "start_line": 332,
-              "end_line": 344,
-              "locator": "#L332-L344"
+              "end_line": 343,
+              "locator": "#L332-L343"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1377,8 +1377,8 @@
             {
               "heading": "Interpretation rules",
               "start_line": 25,
-              "end_line": 34,
-              "locator": "#L25-L34"
+              "end_line": 33,
+              "locator": "#L25-L33"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1641,8 +1641,8 @@
             {
               "heading": "A working proposition",
               "start_line": 225,
-              "end_line": 234,
-              "locator": "#L225-L234"
+              "end_line": 233,
+              "locator": "#L225-L233"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1733,8 +1733,8 @@
             {
               "heading": "A working proposition",
               "start_line": 241,
-              "end_line": 250,
-              "locator": "#L241-L250"
+              "end_line": 249,
+              "locator": "#L241-L249"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1795,8 +1795,8 @@
             {
               "heading": "The experience is the organisation",
               "start_line": 168,
-              "end_line": 187,
-              "locator": "#L168-L187"
+              "end_line": 186,
+              "locator": "#L168-L186"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",
@@ -1833,8 +1833,8 @@
             {
               "heading": "Phase 3: Product Evaluation and Decision-Making",
               "start_line": 283,
-              "end_line": 360,
-              "locator": "#L283-L360"
+              "end_line": 359,
+              "locator": "#L283-L359"
             }
           ],
           "attribution": "Double FW; see pinned original for specific credits and source notes",

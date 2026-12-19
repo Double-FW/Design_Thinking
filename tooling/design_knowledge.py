@@ -7,12 +7,14 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path, PurePosixPath
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator, ValidationError
 
 REGISTRY = "knowledge/registry/task-routing.json"
+PURPOSES = "knowledge/registry/purpose-index.json"
+SOURCE_AUDIT = "sources/source-snapshot-audit.json"
 LEGACY = "sources/legacy-routing.json"
 ARCHIVE = "historical-reference/edit-register.json"
 LOCK = "knowledge/schemas/constitutional-lock.json"
@@ -135,6 +137,8 @@ class Knowledge:
     def __init__(self, snapshot):
         self.snapshot = snapshot
         self.registry = snapshot.json(REGISTRY)
+        self.purposes = snapshot.json(PURPOSES)
+        self.source_audit = snapshot.json(SOURCE_AUDIT)
         self.legacy = snapshot.json(LEGACY)["records"]
         self.archive = snapshot.json(ARCHIVE)["records"]
         self.docs, self.chunks, self.historical = {}, {}, {}
@@ -149,6 +153,16 @@ class Knowledge:
         routes = self.registry["routes"]
         route_ids = {r["id"] for r in routes}
         require(len(routes) == len(route_ids), "Duplicate route ID")
+        rows = self.purposes["purposes"]
+        require(self.purposes["status"] == "draft_for_review" and self.purposes["default_retrieval"] is False, "Purpose crosswalk not a draft")
+        spec = s.read("SPECIFICATION.md").decode().split("## 3. Purposes and intended uses", 1)[1].split("## 4. Conceptual architecture", 1)[0]
+        expected_purposes = [row.split("|")[1].strip() for row in spec.splitlines() if row.startswith("| ") and not row.startswith("| Purpose ")]
+        require(len(rows) == 23 and [r["purpose"] for r in rows] == expected_purposes, "Purpose crosswalk does not match specification")
+        require(all(r["expected_output"] and isinstance(r["additional_required_context"], list) and all(isinstance(key, str) and key for key in r["additional_required_context"]) and r["routes"] and len(r["routes"]) == len(set(r["routes"])) and set(r["routes"]) <= route_ids for r in rows), "Invalid purpose route")
+        self.source_paths = {(r["repository"], r["revision"], r["path"]): r for r in self.source_audit["records"]}
+        require(self.source_audit["status"] == "draft_review_verification_not_claim_validation" and len(self.source_paths) == self.source_audit["source_count"] == len(self.source_audit["records"]), "Source snapshot audit invalid")
+        used_source_paths = set()
+        locator_count = 0
         for r in routes:
             require(set(r["asset_ids"]) <= ids, "Unknown route target")
         inventory = {r["id"]: r for r in s.json("planning/source_inventory.json")["records"]}
@@ -167,16 +181,23 @@ class Knowledge:
             require(set(meta["source_ids"]) == {r["source_id"] for r in provenance}, f"Provenance IDs mismatch {ident}")
             for source in provenance:
                 require(SHA.fullmatch(source["revision"]) and SHA.fullmatch(source["git_blob_sha"]), "Unpinned source")
+                require(unquote(source["source_url"]) == f"https://github.com/{source['repository']}/blob/{source['revision']}/{source['path']}", "Source URL does not resolve exact pinned path")
                 if source["source_id"] in inventory:
                     found = inventory[source["source_id"]]
                     require(all(source[k] == found[k] for k in ("repository", "revision", "path", "git_blob_sha")), "Inventory source mismatch")
+                key = (source["repository"], source["revision"], source["path"])
+                audited = self.source_paths.get(key)
+                require(audited is not None and audited["git_blob_sha"] == source["git_blob_sha"], "Source absent from verified snapshot")
+                used_source_paths.add(key)
                 for sec in source["sections"]:
-                    require(1 <= sec["start_line"] <= sec["end_line"] and sec["locator"] == f"#L{sec['start_line']}-L{sec['end_line']}", "Invalid source locator")
+                    locator_count += 1
+                    require(1 <= sec["start_line"] <= sec["end_line"] <= audited["line_count"] and sec["locator"] == f"#L{sec['start_line']}-L{sec['end_line']}", "Invalid source locator or audited line bounds")
             document = {"id": ident, "kind": "design_guide", "revision": s.revision, "uri": f"dfw://double-fw/design-thinking/{s.revision}/design_guide/{ident}", "path": path, "url": s.url(path), "metadata": meta, "registry": a, "source_map": a["source_map"], "provenance": provenance, "limitation": LIMIT, "text": content}
             self.docs[ident] = document
             used = set()
             first = next(iter(sections(content)), None)
             context = "\n".join(content.splitlines()[:first[0]-1]) if first else content
+            ancestor_bodies = {}
             for start, end, heading, crumbs, body in sections(content):
                 match = re.match(r"\[(IDSO-\d\d)\]", heading) if ident == "DT-20" else None
                 key = match[1] if match else f"{ident}--{slug(heading)}"
@@ -187,11 +208,20 @@ class Knowledge:
                 used.add(key)
                 kind = "source_outcome" if match else "design_section"
                 row = {"id": key, "kind": kind, "revision": s.revision, "uri": f"dfw://double-fw/design-thinking/{s.revision}/{kind}/{quote(key)}", "parent_id": ident, "path": path, "url": s.url(path, start, end), "heading": heading, "breadcrumbs": crumbs, "start_line": start, "end_line": end, "status": meta["status"], "default_retrieval": False, "scope": meta["scope"], "version": meta["version"], "source_map": a["source_map"], "limitation": LIMIT, "parent_context": context, "text": body}
+                row["evidence_status"] = meta["evidence_status"]
+                row["provenance_granularity"] = "document_source_map"
+                row["ancestor_context"] = [ancestor_bodies[tuple(crumbs[:n])] for n in range(2, len(crumbs)) if tuple(crumbs[:n]) in ancestor_bodies]
+                ancestor_bodies[tuple(crumbs)] = body
                 if match:
-                    row["source_framework"] = {"id": key, "version": meta["source_framework_version"], "status": meta["source_framework_status"], "provenance": [p for p in provenance if p["source_id"] == "SRC-ED14"]}
+                    original = next(p for p in provenance if p["source_id"] == "SRC-ED14")
+                    exact = [sec for sec in original["sections"] if sec["heading"] == heading]
+                    require(len(exact) == 1, f"Original IDSO locator not unique: {key}")
+                    row["provenance_granularity"] = "exact_original_outcome_record"
+                    row["source_framework"] = {"id": key, "version": meta["source_framework_version"], "status": meta["source_framework_status"], "provenance": [{**original, "sections": exact}], "original_url": original["source_url"] + exact[0]["locator"]}
                 validate_schema(s, "section", row)
                 require(key not in self.chunks, "Duplicate section ID")
                 self.chunks[key] = row
+        require(used_source_paths == set(self.source_paths) and locator_count == self.source_audit["locator_count"], "Source audit coverage or range count mismatch")
         require({k for k in self.chunks if k.startswith("IDSO-")} == {f"IDSO-{i:02}" for i in range(1,21)}, "Missing exact IDSO record")
         require(len(self.legacy) == 40 and len({r["id"] for r in self.legacy}) == 40, "Expected 40 legacy routes")
         require(len(self.archive) == 26 and len({r["source_id"] for r in self.archive}) == 26, "Expected 26 unique archives")
@@ -229,6 +259,16 @@ class Knowledge:
             return {**result, "parent_provenance": self.docs[result["parent_id"]]["provenance"]}
         return result
 
+    def resolve(self, mode, uri):
+        """Resolve one exact local revision-qualified URI; no URI normalisation or network access."""
+        parsed = urlsplit(uri)
+        parts = parsed.path.split("/")
+        require(parsed.scheme == "dfw" and parsed.netloc == "double-fw" and not parsed.query and not parsed.fragment and len(parts) == 5 and parts[1] == "design-thinking", "Invalid local resource URI")
+        require(parts[2] == self.snapshot.revision, "Resource revision unavailable in this snapshot")
+        row = self.get(mode, unquote(parts[4]))
+        require(row["uri"] == uri and row["kind"] == parts[3], "Resource kind or exact URI mismatch")
+        return row
+
     def route(self, mode, query):
         require(mode in MODES, "Invalid retrieval mode")
         require(mode != "historical", "Historical mode uses exact SRC IDs or explicit search, not current task routes")
@@ -239,17 +279,95 @@ class Knowledge:
         route = matches[0]
         return {"mode": mode, "status": "draft_review_only" if mode == "review" else "no_approved_guidance", "route": {k:v for k,v in route.items() if k != "asset_ids"}, "assets": [{"id": i, "uri": self.docs[i]["uri"], "status": "draft_for_review"} for i in route["asset_ids"]] if mode == "review" else [], "limitation": LIMIT}
 
+    def plan(self, mode, selectors, context=None):
+        """Prepare a read-only review packet for explicit routes or specification purposes."""
+        require(mode in MODES and mode != "historical", "Planning is not a historical retrieval function")
+        require(selectors and all(isinstance(q, str) and q.strip() for q in selectors), "Supply at least one exact route or purpose")
+        require(len(selectors) <= 12, "Limit planning to 12 selectors")
+        context = {} if context is None else context
+        require(isinstance(context, dict), "Context must be a JSON object")
+        if mode == "production":
+            return {"mode": mode, "status": "no_approved_guidance", "assets": [], "limitation": LIMIT, "action_permission": "none"}
+        routes = {r["id"]: r for r in self.registry["routes"]}
+        purpose_by = {r["purpose"].casefold(): r for r in self.purposes["purposes"]}
+        chosen, requested_outputs, unresolved, purpose_required = [], [], [], []
+        for selector in selectors:
+            query = selector.strip().casefold()
+            if query in purpose_by:
+                purpose = purpose_by[query]
+                chosen.extend(purpose["routes"])
+                purpose_required.extend(purpose["additional_required_context"])
+                requested_outputs.append({"purpose": purpose["purpose"], "expected_output": purpose["expected_output"]})
+            else:
+                route = self.route("review", selector)
+                if route["status"] == "draft_review_only":
+                    chosen.append(route["route"]["id"])
+                else:
+                    unresolved.append({"selector": selector, "status": route["status"], "options": route["options"]})
+        if unresolved:
+            return {"mode": mode, "status": "clarification_required", "unresolved": unresolved, "assets": [], "action_permission": "none", "limitation": LIMIT}
+        chosen = list(dict.fromkeys(chosen))
+        required = list(dict.fromkeys([key for i in chosen for key in routes[i]["required_context"]] + purpose_required))
+        # Presence checks only: they cannot authenticate, establish sufficiency, or approve use.
+        def present(key):
+            val = context.get(key)
+            return val is not None and (not isinstance(val, (str, list, dict)) or bool(val.strip() if isinstance(val, str) else val))
+        missing = [key for key in required if not present(key)]
+        ids = list(dict.fromkeys(asset_id for i in chosen for asset_id in routes[i]["asset_ids"]))
+        return {"mode": mode, "status": "context_required" if missing else "review_plan_only",
+                "revision": self.snapshot.revision, "routes": [dict(id=i, purpose=routes[i]["purpose"], boundary=routes[i]["boundary"]) for i in chosen],
+                "expected_outputs": requested_outputs, "required_context": required, "missing_context": missing,
+                "context_present_unverified": [key for key in required if present(key)],
+                "assets": [{"id": i, "uri": self.docs[i]["uri"], "url": self.docs[i]["url"], "title": self.docs[i]["metadata"]["title"], "status": self.docs[i]["metadata"]["status"], "evidence_status": self.docs[i]["metadata"]["evidence_status"], "scope": self.docs[i]["metadata"]["scope"]} for i in ids],
+                "infrastructure_references": [dict(path=p, url=self.snapshot.url(p), status="draft_for_review") for p in ("knowledge/README.md", "knowledge/schemas/README.md", "tooling/README.md")] if "knowledge_interop" in chosen else [],
+                "action_permission": "none", "limitation": LIMIT + " Context presence is not verified sufficiency, applicability or authorisation; resolve missing or conflicting inputs and consult exact records before proposing action. No evidence or decision is produced."}
+
+    def verify_source_blobs(self, root):
+        """Verify exact bytes, original headings and line ranges; do not fetch or execute source."""
+        root = Path(root)
+        lines_by_sha = {}
+        for source in self.source_paths.values():
+            sha = source["git_blob_sha"]
+            if sha not in lines_by_sha:
+                data = (root / sha).read_bytes()
+                require(git_blob(data) == sha, f"Pinned source blob mismatch: {sha}")
+                lines = data.decode().split("\n")
+                if lines and lines[-1] == "":
+                    lines.pop()
+                lines_by_sha[sha] = lines
+            require(len(lines_by_sha[sha]) == source["line_count"], f"Source line count mismatch: {sha}")
+        for doc in self.docs.values():
+            for source in doc["provenance"]:
+                lines = lines_by_sha[source["git_blob_sha"]]
+                for sec in source["sections"]:
+                    require(not sec["heading"] or lines[sec["start_line"]-1].strip("# ").strip() == sec["heading"].strip(), f"Source heading mismatch: {source['path']} {sec['locator']}")
+        for key, row in self.chunks.items():
+            if row["kind"] == "source_outcome":
+                source = row["source_framework"]["provenance"][0]
+                sec = source["sections"][0]
+                exact = "\n".join(lines_by_sha[source["git_blob_sha"]][sec["start_line"]-1:sec["end_line"]]) + "\n"
+                require(exact == row["text"], f"Original outcome record differs: {key}")
+        return {"source_paths": len(self.source_paths), "unique_blobs": len(lines_by_sha), "locators": self.source_audit["locator_count"], "exact_idso_records": 20}
+
     def search(self, mode, query, limit):
         require(1 <= limit <= 50, "Limit must be 1–50")
+        records = self.records(mode)
+        identifier = query.strip()
+        # Exact identifier query: never guess a nearby record, including in another mode.
+        if identifier in records or re.fullmatch(r"(?:DT-\d{2}(?:--\S+)?|IDSO-\d{2}|SRC-[A-Z0-9]+)", identifier, re.IGNORECASE):
+            if identifier not in records:
+                return []
+            row = records[identifier]
+            return [{"id": identifier, "match": "exact_id", "kind": row["kind"], "url": row["url"], "uri": row["uri"], "limitation": row["limitation"]}]
         terms = set(re.findall(r"\w+", query.casefold()))
         require(terms, "Search query cannot be empty")
         matches = []
-        for ident, row in self.records(mode).items():
+        for ident, row in records.items():
             words = set(re.findall(r"\w+", (ident + " " + row["text"]).casefold()))
             score = len(terms & words)
             if score:
                 matches.append((score, ident))
-        return [{"id": ident, "score": score, "kind": self.records(mode)[ident]["kind"], "url": self.records(mode)[ident]["url"], "uri": self.records(mode)[ident]["uri"], "limitation": self.records(mode)[ident]["limitation"]} for score, ident in sorted(matches, key=lambda x: (-x[0], x[1]))[:limit]]
+        return [{"id": ident, "match": "lexical", "score": score, "kind": records[ident]["kind"], "url": records[ident]["url"], "uri": records[ident]["uri"], "limitation": records[ident]["limitation"]} for score, ident in sorted(matches, key=lambda x: (-x[0], x[1]))[:limit]]
 
     def build(self, mode):
         return {"revision": self.snapshot.revision, "mode": mode, "records": [self.get(mode, k) for k in sorted(self.records(mode))], "limitation": HIST_LIMIT if mode == "historical" else LIMIT}
@@ -262,10 +380,14 @@ def main():
     parser.add_argument("--mode", choices=MODES, default="production")
     parser.add_argument("--constitution", type=Path, help="Optional hash-verified pinned upstream dependency for validate")
     parser.add_argument("--originals", type=Path, help="Optional pinned original SRC-ID.md files for byte-exact comparison")
+    parser.add_argument("--source-blobs", type=Path, help="Optional directory of independently retrieved pinned raw files named by Git blob SHA for validate")
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("validate")
     sub.add_parser("build")
-    for action in ("get", "route", "search", "legacy"):
+    plan = sub.add_parser("plan")
+    plan.add_argument("selectors", nargs="+")
+    plan.add_argument("--context", type=Path, help="Optional local JSON object; only context-key presence is returned")
+    for action in ("get", "resolve", "route", "search", "legacy"):
         p = sub.add_parser(action)
         p.add_argument("query")
         if action == "search":
@@ -275,17 +397,24 @@ def main():
         s = Snapshot(args.repo, args.revision)
         k = Knowledge(s)
         if args.action == "validate":
-            result = {"status": "local_validation_passed", "revision": s.revision, "guides": len(k.docs), "sections": len(k.chunks), "historical": len(k.historical), "legacy": len(k.legacy), "production_records": len(k.records("production")), "constitution": "not_run"}
+            result = {"status": "local_validation_passed", "revision": s.revision, "guides": len(k.docs), "sections": len(k.chunks), "historical": len(k.historical), "legacy": len(k.legacy), "production_records": len(k.records("production")), "constitution": "not_run", "purposes": len(k.purposes["purposes"]), "routes": len(k.registry["routes"]), "source_audit_paths": len(k.source_paths), "source_audit_locators": k.source_audit["locator_count"], "source_blobs": "not_run"}
             if args.constitution:
                 result["constitution"] = validate_constitution(s, args.constitution)
+            if args.source_blobs:
+                result["source_blobs"] = k.verify_source_blobs(args.source_blobs)
             if args.originals:
                 for r in k.archive:
                     require(replay(r, s.read(r["archive_path"]).decode()).encode() == (args.originals / (r["source_id"] + ".md")).read_bytes(), "Original source bytes mismatch")
                 result["originals_compared"] = len(k.archive)
         elif args.action == "build":
             result = k.build(args.mode)
+        elif args.action == "plan":
+            context = json.loads(args.context.read_text()) if args.context else {}
+            result = k.plan(args.mode, args.selectors, context)
         elif args.action == "get":
             result = k.get(args.mode, args.query)
+        elif args.action == "resolve":
+            result = k.resolve(args.mode, args.query)
         elif args.action == "route":
             result = k.route(args.mode, args.query)
         elif args.action == "search":
