@@ -1,0 +1,1267 @@
+{
+  "asset_id": "DT-35",
+  "title": "Design Thinking task routing",
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "default_retrieval": false,
+  "authority": "guidance",
+  "route_semantics": "Exact route ID or exact case-insensitive alias; ambiguous matches require clarification. Asset IDs identify guidance drafts, not constitutional concepts. Topic contexts and principle references are editorial proposed mappings, not applicability decisions.",
+  "assets": [
+    {
+      "asset_id": "DT-01",
+      "path": "foundations/good-design/rams-multimodal-principles.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "brand",
+        "multimodal",
+        "product_service"
+      ],
+      "contexts": [
+        "product",
+        "brand",
+        "service"
+      ],
+      "principle_refs": [
+        "P-001"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-02",
+      "path": "foundations/good-design/indifference-and-design-responsibility.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "governance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-03",
+      "path": "foundations/human-reality/needs-preferences-and-context.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "multimodal",
+        "research"
+      ],
+      "contexts": [
+        "variable_context",
+        "functional_needs",
+        "preferences"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-003"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-04",
+      "path": "foundations/experience-quality/three-dimensions-and-pours.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "brand",
+        "games",
+        "immersive",
+        "human_agent",
+        "comparison"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-204"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-05",
+      "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "multimodal",
+        "comparison"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-103",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-06",
+      "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "multimodal",
+        "reading_content",
+        "interaction",
+        "product_service",
+        "web_mobile",
+        "media",
+        "games",
+        "immersive"
+      ],
+      "contexts": [
+        "input",
+        "output",
+        "state",
+        "transitions"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-103"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-07",
+      "path": "methodology/design-practice/from-intent-to-design.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "interaction"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-08",
+      "path": "methodology/research-and-co-design/research-planning-and-participation.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "brand",
+        "research"
+      ],
+      "contexts": [
+        "functional_needs",
+        "research",
+        "participants",
+        "preference",
+        "data"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-201",
+        "P-202",
+        "P-304"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-09",
+      "path": "methodology/comparative-evaluation/comparing-design-approaches.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "research",
+        "comparison",
+        "assurance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-201",
+        "P-204"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-10",
+      "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "brand",
+        "reading_content",
+        "product_service",
+        "commercial",
+        "media"
+      ],
+      "contexts": [
+        "brand",
+        "meaning",
+        "emotion"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-204"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-11",
+      "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "reading_content",
+        "interaction",
+        "web_mobile"
+      ],
+      "contexts": [
+        "language",
+        "reading",
+        "visual",
+        "nonvisual"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-101"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-12",
+      "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "multimodal",
+        "reading_content",
+        "interaction",
+        "web_mobile"
+      ],
+      "contexts": [
+        "cognition",
+        "forms",
+        "input",
+        "state"
+      ],
+      "principle_refs": [
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-13",
+      "path": "design-disciplines/product-and-service/capability-and-whole-experience.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "process_design",
+        "product_service",
+        "commercial",
+        "media",
+        "immersive"
+      ],
+      "contexts": [
+        "product",
+        "service",
+        "physical",
+        "digital"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-101"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-14",
+      "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-01-source-map.json",
+      "route_ids": [
+        "process_design"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-15",
+      "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "interaction",
+        "commercial",
+        "games"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-16",
+      "path": "applications/web-and-mobile/experience-application.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "web_mobile",
+        "assurance"
+      ],
+      "contexts": [
+        "web",
+        "mobile",
+        "touch",
+        "keyboard",
+        "supported_AT"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-104"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-17",
+      "path": "applications/customer-and-commercial-experience/whole-relationship.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "process_design",
+        "brand",
+        "commercial",
+        "games",
+        "learning"
+      ],
+      "contexts": [
+        "commerce",
+        "retail",
+        "customer_journey"
+      ],
+      "principle_refs": [
+        "P-102",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-18",
+      "path": "applications/media-and-connected-products/experience-application.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "product_service",
+        "media"
+      ],
+      "contexts": [
+        "media",
+        "connected",
+        "audio",
+        "visual",
+        "physical"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-103"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-19",
+      "path": "applications/immersive-and-spatial-experiences/experience-application.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "immersive"
+      ],
+      "contexts": [
+        "xr",
+        "spatial",
+        "motion",
+        "haptic"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-20",
+      "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "comparison",
+        "assurance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-104",
+        "P-201"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-21",
+      "path": "outcomes-and-evidence/measurement/meaningful-measurement.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "brand",
+        "reading_content",
+        "research",
+        "comparison",
+        "learning"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-201",
+        "P-202",
+        "P-204",
+        "P-205"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-22",
+      "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-02-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "governance",
+        "interaction",
+        "web_mobile",
+        "human_agent",
+        "comparison",
+        "assurance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-002",
+        "P-003",
+        "P-004",
+        "P-201",
+        "P-205"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-23",
+      "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "process_design",
+        "governance",
+        "human_agent",
+        "learning",
+        "maturity"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-004",
+        "P-005",
+        "P-301",
+        "P-305"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-24",
+      "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "governance",
+        "human_agent",
+        "assurance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-004",
+        "P-005",
+        "P-301"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-25",
+      "path": "operating-model/organisational-adapters/design-governance-and-capability.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "governance",
+        "learning",
+        "maturity"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-005"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-26",
+      "path": "operating-model/maturity-and-development/multimodal-maturity.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "governance",
+        "maturity"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-202",
+        "P-204"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-27",
+      "path": "playbooks/design-execution/design-brief-and-review.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "design_execution"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-301",
+        "P-302",
+        "P-304"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-28",
+      "path": "playbooks/process-design/process-and-journey.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "process_design",
+        "commercial"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-105",
+        "P-005"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-29",
+      "path": "templates/design-and-evidence-records.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "design_execution",
+        "process_design",
+        "governance"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-004",
+        "P-201",
+        "P-305"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-30",
+      "path": "examples/paired-perspective-and-design-exercises.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "research"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-001",
+        "P-304"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-31",
+      "path": "applications/games-and-play/experience-application.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "games"
+      ],
+      "contexts": [
+        "games",
+        "play",
+        "challenge"
+      ],
+      "principle_refs": [
+        "P-101",
+        "P-105"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-32",
+      "path": "applications/people-and-agents/experience-application.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "immersive",
+        "human_agent"
+      ],
+      "contexts": [
+        "agentic",
+        "human_agent",
+        "delegation"
+      ],
+      "principle_refs": [
+        "P-105",
+        "P-301",
+        "P-302"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-33",
+      "path": "outcomes-and-evidence/continuous-improvement/learning-and-monitoring.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-03-source-map.json",
+      "route_ids": [
+        "process_design",
+        "commercial",
+        "learning"
+      ],
+      "contexts": [
+        "complaints",
+        "support",
+        "monitoring"
+      ],
+      "principle_refs": [
+        "P-005",
+        "P-205"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    },
+    {
+      "asset_id": "DT-34",
+      "path": "playbooks/governance/design-governance.md",
+      "review_status": "draft_for_review",
+      "default_retrieval": false,
+      "source_map": "sources/batch-04-source-map.json",
+      "route_ids": [
+        "governance",
+        "maturity"
+      ],
+      "contexts": [
+        "cross_context"
+      ],
+      "principle_refs": [
+        "P-003",
+        "P-005",
+        "P-301",
+        "P-305"
+      ],
+      "principle_mapping_status": "proposed_for_review",
+      "approval_reference": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "design_execution",
+      "purpose": "Prepare a design brief, concept, specification, critique or bounded change",
+      "aliases": [
+        "design",
+        "design brief",
+        "design execution",
+        "prototype",
+        "design review"
+      ],
+      "asset_ids": [
+        "DT-27",
+        "DT-01",
+        "DT-03",
+        "DT-06",
+        "DT-07",
+        "DT-04",
+        "DT-29",
+        "DT-22"
+      ],
+      "required_context": [
+        "purpose",
+        "affected_people_and_context",
+        "actual_promise",
+        "constraints_and_permission"
+      ],
+      "boundary": "Draft alternatives, meaning/action/state map, evaluation and review plan; no implementation permission or observed outcome."
+    },
+    {
+      "id": "process_design",
+      "purpose": "Design a whole journey, process, handoff or recovery",
+      "aliases": [
+        "design",
+        "process design",
+        "service design",
+        "handoff",
+        "journey"
+      ],
+      "asset_ids": [
+        "DT-28",
+        "DT-14",
+        "DT-23",
+        "DT-13",
+        "DT-17",
+        "DT-33",
+        "DT-29"
+      ],
+      "required_context": [
+        "human_goal",
+        "current_and_proposed_process",
+        "people_and_context",
+        "owners_and_state"
+      ],
+      "boundary": "Verify actual handoff state and choice; a diagram or transmission is not an accepted handoff."
+    },
+    {
+      "id": "governance",
+      "purpose": "Design strategy, governance, policy, authority and decisions",
+      "aliases": [
+        "design",
+        "governance",
+        "strategy",
+        "policy",
+        "release decision",
+        "exception"
+      ],
+      "asset_ids": [
+        "DT-34",
+        "DT-24",
+        "DT-02",
+        "DT-23",
+        "DT-25",
+        "DT-26",
+        "DT-22",
+        "DT-29"
+      ],
+      "required_context": [
+        "scope_and_decision",
+        "actual_authority",
+        "affected_people",
+        "evidence"
+      ],
+      "boundary": "Separate source authority, evidence, actual delegation and approval; no fabricated approval or waiver."
+    },
+    {
+      "id": "brand",
+      "purpose": "Brand expression, actual values and emotional resonance",
+      "aliases": [
+        "branding",
+        "brand",
+        "brand values",
+        "emotional resonance",
+        "customer trust"
+      ],
+      "asset_ids": [
+        "DT-10",
+        "DT-04",
+        "DT-01",
+        "DT-17",
+        "DT-08",
+        "DT-21"
+      ],
+      "required_context": [
+        "approved_brand_values",
+        "audience_and_context",
+        "meaning_and_behaviour",
+        "evidence"
+      ],
+      "boundary": "Preserve character and meaningful expression; evidence of emotional response is distinct from functional or technical evidence."
+    },
+    {
+      "id": "multimodal",
+      "purpose": "Meaning, modality choice, transitions and user preference",
+      "aliases": [
+        "multimodal",
+        "multimodality",
+        "modality",
+        "input and output",
+        "preferences"
+      ],
+      "asset_ids": [
+        "DT-06",
+        "DT-03",
+        "DT-05",
+        "DT-12",
+        "DT-01"
+      ],
+      "required_context": [
+        "task",
+        "context",
+        "essential_meaning_and_actions",
+        "supported_modes"
+      ],
+      "boundary": "Appropriate modes, not universal redundancy; do not assume diagnoses, capability or support."
+    },
+    {
+      "id": "reading_content",
+      "purpose": "Reading, typography, language, content and semantics",
+      "aliases": [
+        "reading",
+        "typography",
+        "content",
+        "semantics",
+        "navigation"
+      ],
+      "asset_ids": [
+        "DT-11",
+        "DT-10",
+        "DT-06",
+        "DT-12",
+        "DT-21"
+      ],
+      "required_context": [
+        "purpose",
+        "language_and_script",
+        "reading_context",
+        "preferences"
+      ],
+      "boundary": "No universally best font or size; evaluate comprehension, character, effort and adaptability."
+    },
+    {
+      "id": "interaction",
+      "purpose": "Interaction, forms, cognition and ethical choice",
+      "aliases": [
+        "forms",
+        "interaction",
+        "usability",
+        "cognitive design",
+        "ethical choice",
+        "dark patterns"
+      ],
+      "asset_ids": [
+        "DT-12",
+        "DT-15",
+        "DT-11",
+        "DT-06",
+        "DT-07",
+        "DT-22"
+      ],
+      "required_context": [
+        "goal",
+        "states_and_actions",
+        "contexts_and_routes",
+        "constraints"
+      ],
+      "boundary": "Preserve consent, correction, refusal, recovery and expected behaviour; do not infer deceptive intent."
+    },
+    {
+      "id": "product_service",
+      "purpose": "Product/service architecture and physical or connected control",
+      "aliases": [
+        "product design",
+        "service architecture",
+        "connected product",
+        "physical controls"
+      ],
+      "asset_ids": [
+        "DT-13",
+        "DT-18",
+        "DT-01",
+        "DT-06",
+        "DT-10"
+      ],
+      "required_context": [
+        "purpose",
+        "conditions_and_context",
+        "capabilities",
+        "supported_technologies"
+      ],
+      "boundary": "Preserve meaningful challenge and capability; use appropriate specialist safety and technical owners."
+    },
+    {
+      "id": "web_mobile",
+      "purpose": "Web and mobile experiences and relevant technical requirements",
+      "aliases": [
+        "web",
+        "mobile",
+        "responsive",
+        "touch"
+      ],
+      "asset_ids": [
+        "DT-16",
+        "DT-12",
+        "DT-06",
+        "DT-11",
+        "DT-22"
+      ],
+      "required_context": [
+        "platform_and_version",
+        "task",
+        "contexts",
+        "applicable_requirements"
+      ],
+      "boundary": "Local source labels are not automatically external obligations; exact safety and technical threshold authority stays separate."
+    },
+    {
+      "id": "commercial",
+      "purpose": "Commercial experience, complete customer relationship and retail",
+      "aliases": [
+        "retail",
+        "shopping",
+        "customer journey",
+        "customer lifecycle",
+        "checkout"
+      ],
+      "asset_ids": [
+        "DT-17",
+        "DT-10",
+        "DT-15",
+        "DT-13",
+        "DT-28",
+        "DT-33"
+      ],
+      "required_context": [
+        "actual_customer_goal",
+        "brand_promise",
+        "lifecycle_stage",
+        "available_routes"
+      ],
+      "boundary": "Keep C00–C10 source identities and full relationship; assess value, trust, effort, autonomy and fulfilment, not conversion alone."
+    },
+    {
+      "id": "media",
+      "purpose": "Media and connected experiences",
+      "aliases": [
+        "media",
+        "video",
+        "streaming",
+        "connected tv"
+      ],
+      "asset_ids": [
+        "DT-18",
+        "DT-06",
+        "DT-10",
+        "DT-13"
+      ],
+      "required_context": [
+        "creative_intent",
+        "audience_and_context",
+        "content_and_controls"
+      ],
+      "boundary": "Meaning and expressive quality, not identical channels. Route detailed media/physical methods to owner."
+    },
+    {
+      "id": "games",
+      "purpose": "Games and play",
+      "aliases": [
+        "games",
+        "play",
+        "gaming",
+        "player"
+      ],
+      "asset_ids": [
+        "DT-31",
+        "DT-15",
+        "DT-04",
+        "DT-06",
+        "DT-17"
+      ],
+      "required_context": [
+        "player_intent",
+        "meaningful_challenge",
+        "context",
+        "participation_choices"
+      ],
+      "boundary": "Preserve challenge/enjoyment, choice and fairness; incidental barriers and monetisation require review."
+    },
+    {
+      "id": "immersive",
+      "purpose": "VR, XR, AR and spatial design",
+      "aliases": [
+        "xr",
+        "vr",
+        "ar",
+        "immersive",
+        "spatial"
+      ],
+      "asset_ids": [
+        "DT-19",
+        "DT-06",
+        "DT-13",
+        "DT-04",
+        "DT-32"
+      ],
+      "required_context": [
+        "experience_purpose",
+        "device_and_environment",
+        "interaction_and_safety_scope"
+      ],
+      "boundary": "No exposure to known hazardous stimuli; no simulated safety evidence or universal technical rules."
+    },
+    {
+      "id": "human_agent",
+      "purpose": "Experience for people and their agents (LGIR+S draft)",
+      "aliases": [
+        "agentic experience",
+        "human agent",
+        "delegation",
+        "agents",
+        "lgir+s"
+      ],
+      "asset_ids": [
+        "DT-32",
+        "DT-04",
+        "DT-24",
+        "DT-23",
+        "DT-22"
+      ],
+      "required_context": [
+        "human_goal",
+        "direct_and_agent_routes",
+        "authority_and_affected_people",
+        "environment"
+      ],
+      "boundary": "Owner LGIR+S candidate criteria remain draft; chosen help, affected-party rights, permission, actual state and recovery."
+    },
+    {
+      "id": "research",
+      "purpose": "Accessible research, co-design and data-driven collective personas",
+      "aliases": [
+        "research",
+        "co-design",
+        "persona",
+        "collective persona",
+        "simulated experience",
+        "user research"
+      ],
+      "asset_ids": [
+        "DT-08",
+        "DT-03",
+        "DT-21",
+        "DT-09",
+        "DT-30"
+      ],
+      "required_context": [
+        "decision_question",
+        "real_evidence_or_gap",
+        "functional_needs_and_context",
+        "privacy_and_participation"
+      ],
+      "boundary": "Generated responses never supply new participant evidence; actual group measures/sample/uncertainty are essential."
+    },
+    {
+      "id": "comparison",
+      "purpose": "Comparable experience, meaningful outcomes and measurement",
+      "aliases": [
+        "comparison",
+        "equivalence",
+        "idso",
+        "measurement",
+        "satisfaction",
+        "outcomes"
+      ],
+      "asset_ids": [
+        "DT-09",
+        "DT-05",
+        "DT-20",
+        "DT-21",
+        "DT-04",
+        "DT-22"
+      ],
+      "required_context": [
+        "task_and_context",
+        "comparison_groups",
+        "dimensions_and_measures",
+        "actual_evidence"
+      ],
+      "boundary": "Same endpoint or positive aggregate is not equivalence; preserve failures, gaps, dimensions and source statuses."
+    },
+    {
+      "id": "assurance",
+      "purpose": "Technical evidence, findings, bounded claims and requirements",
+      "aliases": [
+        "qa",
+        "assurance",
+        "assessment",
+        "compliance",
+        "technical evidence"
+      ],
+      "asset_ids": [
+        "DT-22",
+        "DT-20",
+        "DT-24",
+        "DT-16",
+        "DT-09"
+      ],
+      "required_context": [
+        "scope_and_version",
+        "authority",
+        "actual_procedure_and_evidence",
+        "decision"
+      ],
+      "boundary": "Technical pass is not whole experience, legal conclusion or release. Route specialist applicability/testing; owner decides."
+    },
+    {
+      "id": "learning",
+      "purpose": "Monitoring, complaints, recovery and improvement",
+      "aliases": [
+        "feedback",
+        "complaints",
+        "recovery",
+        "monitoring",
+        "continuous improvement"
+      ],
+      "asset_ids": [
+        "DT-33",
+        "DT-23",
+        "DT-21",
+        "DT-17",
+        "DT-25"
+      ],
+      "required_context": [
+        "actual_signal",
+        "purpose_and_context",
+        "owners",
+        "evidence_and_review"
+      ],
+      "boundary": "Investigate underlying barriers and actual outcomes; absence of complaint or a closed case is not satisfaction."
+    },
+    {
+      "id": "maturity",
+      "purpose": "Multimodal capability and development reflection",
+      "aliases": [
+        "maturity",
+        "capability",
+        "design systems",
+        "leadership"
+      ],
+      "asset_ids": [
+        "DT-26",
+        "DT-25",
+        "DT-23",
+        "DT-34"
+      ],
+      "required_context": [
+        "team_and_scope",
+        "period",
+        "actual_evidence_by_dimension",
+        "owners"
+      ],
+      "boundary": "Five levels and seven separate dimensions; no aggregate score or conformity conclusion."
+    }
+  ]
+}

@@ -1,0 +1,1317 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "scope": "26 retained articles and 14 original pointers/withdrawn notices. Route metadata only; never active guidance or migration approval.",
+  "records": [
+    {
+      "id": "SRC-PD01",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-01",
+        "DT-04",
+        "DT-10"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-01",
+          "path": "foundations/good-design/rams-multimodal-principles.md"
+        },
+        {
+          "asset_id": "DT-04",
+          "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+        },
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD02",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "git_blob_sha": "4d353a779ebf1ef63cc50634a077078e3c8153a5",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-02",
+        "DT-15"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-02",
+          "path": "foundations/good-design/indifference-and-design-responsibility.md"
+        },
+        {
+          "asset_id": "DT-15",
+          "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD03",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-08",
+        "DT-11",
+        "DT-12"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-05",
+          "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+        },
+        {
+          "asset_id": "DT-08",
+          "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD04",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "git_blob_sha": "4bd985cbe560e137ae2901f1ac8ece1670f4195d",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10",
+        "DT-30"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-04",
+          "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+        },
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-30",
+          "path": "examples/paired-perspective-and-design-exercises.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD05",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "git_blob_sha": "4c63386d307e0d1d150916e569b84b1434de9d7e",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10",
+        "DT-30"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-04",
+          "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+        },
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-30",
+          "path": "examples/paired-perspective-and-design-exercises.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD06",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Principles_First_Person_Sighted_Perspective.md",
+      "git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-07",
+        "DT-08",
+        "DT-11",
+        "DT-12",
+        "DT-30"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Principles_First_Person_Sighted_Perspective.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-07",
+          "path": "methodology/design-practice/from-intent-to-design.md"
+        },
+        {
+          "asset_id": "DT-08",
+          "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        },
+        {
+          "asset_id": "DT-30",
+          "path": "examples/paired-perspective-and-design-exercises.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-PD07",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "UX_Practice_From_Principles_to_People.md",
+      "git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+      "source_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-06",
+        "DT-07",
+        "DT-08",
+        "DT-09",
+        "DT-11",
+        "DT-12",
+        "DT-27",
+        "DT-29",
+        "DT-30"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/UX_Practice_From_Principles_to_People.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-06",
+          "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+        },
+        {
+          "asset_id": "DT-07",
+          "path": "methodology/design-practice/from-intent-to-design.md"
+        },
+        {
+          "asset_id": "DT-08",
+          "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+        },
+        {
+          "asset_id": "DT-09",
+          "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        },
+        {
+          "asset_id": "DT-29",
+          "path": "templates/design-and-evidence-records.md"
+        },
+        {
+          "asset_id": "DT-30",
+          "path": "examples/paired-perspective-and-design-exercises.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB01",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Accessibility Is Not Always Equal.md",
+      "git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-13",
+        "DT-21"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Accessibility Is Not Always Equal.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-05",
+          "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+        },
+        {
+          "asset_id": "DT-13",
+          "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+        },
+        {
+          "asset_id": "DT-21",
+          "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB02",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+      "git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-06",
+        "DT-11",
+        "DT-12",
+        "DT-16",
+        "DT-19",
+        "DT-27"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-06",
+          "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        },
+        {
+          "asset_id": "DT-16",
+          "path": "applications/web-and-mobile/experience-application.md"
+        },
+        {
+          "asset_id": "DT-19",
+          "path": "applications/immersive-and-spatial-experiences/experience-application.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB03",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-05",
+        "DT-21",
+        "DT-22"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-05",
+          "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+        },
+        {
+          "asset_id": "DT-21",
+          "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+        },
+        {
+          "asset_id": "DT-22",
+          "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB04",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "Synchronistic_UX Design_Principles.md",
+      "git_blob_sha": "97f2a4bb2d4b5f5e5ca9784f7dade46337bcdc0d",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-14",
+        "DT-23"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Synchronistic_UX Design_Principles.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-14",
+          "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+        },
+        {
+          "asset_id": "DT-23",
+          "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB05",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "The_Synchronicity_of_Good_Experience.md",
+      "git_blob_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-14",
+        "DT-23"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/The_Synchronicity_of_Good_Experience.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-14",
+          "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+        },
+        {
+          "asset_id": "DT-23",
+          "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB06",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-08",
+        "DT-12",
+        "DT-21",
+        "DT-22",
+        "DT-24",
+        "DT-27"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-05",
+          "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+        },
+        {
+          "asset_id": "DT-08",
+          "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        },
+        {
+          "asset_id": "DT-21",
+          "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+        },
+        {
+          "asset_id": "DT-22",
+          "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+        },
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-KB07",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+      "source_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-15",
+        "DT-22",
+        "DT-27"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-15",
+          "path": "design-disciplines/ethical-interaction/choice-integrity-and-agency.md"
+        },
+        {
+          "asset_id": "DT-22",
+          "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED01",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Accessible_Fonts_and_Typography.md",
+      "git_blob_sha": "f5f69c75b946d3495761f69383a4b13f1d49cc1a",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md",
+      "disposition": "consolidate_and_route",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-11"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Accessible_Fonts_and_Typography.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED02",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Accessible_Interactive_Media_Control.md",
+      "git_blob_sha": "b0404e4f809ca2ee77abc14ba0694d9e51a20c12",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Interactive_Media_Control.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-18"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-18",
+          "path": "applications/media-and-connected-products/experience-application.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED03",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Age_Related_Inclusion_Data.md",
+      "git_blob_sha": "77c07071ca4e9e3219bdda078a632afc1e4584f0",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Age_Related_Inclusion_Data.md",
+      "disposition": "withdrawn_pointer",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-05",
+          "path": "foundations/human-reality/barriers-opportunities-and-comparable-experience.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED04",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Codesign.md",
+      "git_blob_sha": "53e4391ac81191ae22aee247d50bfceec421e316",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Codesign.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-08"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-08",
+          "path": "methodology/research-and-co-design/research-planning-and-participation.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED05",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Cognitive Design Principles.md",
+      "git_blob_sha": "46bc371340317ebdada28620a57a572e831225ae",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Cognitive%20Design%20Principles.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-12"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED06",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Connected_TV.md",
+      "git_blob_sha": "5b4d858e4bc96e61b43efbe32d1fa33918e93ee2",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Connected_TV.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-18"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-18",
+          "path": "applications/media-and-connected-products/experience-application.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED07",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "E-Commerce Customer Lifecycle.md",
+      "git_blob_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md",
+      "disposition": "consolidate_and_route",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-14",
+        "DT-17"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/E-Commerce Customer Lifecycle.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-14",
+          "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+        },
+        {
+          "asset_id": "DT-17",
+          "path": "applications/customer-and-commercial-experience/whole-relationship.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED08",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "EAA Annex 1 — Training Dataset (Websites & Online Applications).md",
+      "git_blob_sha": "80df48388857ce163351dd5f065caf4b6bebd6e4",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md",
+      "disposition": "withdrawn_pointer",
+      "proposed_asset_ids": [
+        "DT-22",
+        "DT-24"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-22",
+          "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+        },
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED09",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Leadership.md",
+      "git_blob_sha": "0fe31021518a2a36720d3c3464312d0b8d6f449e",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Leadership.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-24",
+        "DT-25"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        },
+        {
+          "asset_id": "DT-25",
+          "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED10",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Management.md",
+      "git_blob_sha": "7a832dac1b0aa07cdf03b68e61c78551c317f148",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Management.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-24",
+        "DT-25"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        },
+        {
+          "asset_id": "DT-25",
+          "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED11",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Practice.md",
+      "git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-02",
+        "DT-03",
+        "DT-07",
+        "DT-10",
+        "DT-11",
+        "DT-13",
+        "DT-14",
+        "DT-25",
+        "DT-27"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Inclusive_Design_Practice.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-02",
+          "path": "foundations/good-design/indifference-and-design-responsibility.md"
+        },
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-07",
+          "path": "methodology/design-practice/from-intent-to-design.md"
+        },
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        },
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-13",
+          "path": "design-disciplines/product-and-service/capability-and-whole-experience.md"
+        },
+        {
+          "asset_id": "DT-14",
+          "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+        },
+        {
+          "asset_id": "DT-25",
+          "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED12",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Strategy.md",
+      "git_blob_sha": "7a34faee45b2cabf3c3a779ef906c5c53644cb2d",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Strategy.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-24",
+        "DT-25"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        },
+        {
+          "asset_id": "DT-25",
+          "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED13",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Design_Thinking.md",
+      "git_blob_sha": "d2685bc2c97ba7ec212a75e17fb6155ef8046529",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Thinking.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-07"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-07",
+          "path": "methodology/design-practice/from-intent-to-design.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED14",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+      "git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-20",
+        "DT-21",
+        "DT-22"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Inclusive_Digital_Service_Outcome_Dataset.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-20",
+          "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md"
+        },
+        {
+          "asset_id": "DT-21",
+          "path": "outcomes-and-evidence/measurement/meaningful-measurement.md"
+        },
+        {
+          "asset_id": "DT-22",
+          "path": "outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED15",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Integrated_Accessibility_and_Inclusion_ Organisational Implementation Guidance.md",
+      "git_blob_sha": "f9259edaeccd94301bf811bb3d552251fed12a9a",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Integrated_Accessibility_and_Inclusion_%20Organisational%20Implementation%20Guidance.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-23",
+        "DT-24"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-23",
+          "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+        },
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED16",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Multimodal_UX_Design.md",
+      "git_blob_sha": "5424bbd73e85ed8b88c000e8c7c5aa4f95319f8a",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-06",
+        "DT-09",
+        "DT-26",
+        "DT-27"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-06",
+          "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+        },
+        {
+          "asset_id": "DT-09",
+          "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+        },
+        {
+          "asset_id": "DT-26",
+          "path": "operating-model/maturity-and-development/multimodal-maturity.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED17",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "git_blob_sha": "80f7c6bc569384d7e48dcfda6f8522825a9211f5",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-11"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED18",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+      "git_blob_sha": "86c74df978f2dd9ab4840c329ca04efd838d90da",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+      "disposition": "consolidate_and_route",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-04",
+          "path": "foundations/experience-quality/three-dimensions-and-pours.md"
+        },
+        {
+          "asset_id": "DT-10",
+          "path": "design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED19",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "UX_Design_Organisational_Guidance.md",
+      "git_blob_sha": "980231902c2723d68c440aa1c5c75641be69e2f3",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/UX_Design_Organisational_Guidance.md",
+      "disposition": "pointer",
+      "proposed_asset_ids": [
+        "DT-07",
+        "DT-20",
+        "DT-24"
+      ],
+      "scope": "routing_only",
+      "default_retrieval": false,
+      "archive_path": null,
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-07",
+          "path": "methodology/design-practice/from-intent-to-design.md"
+        },
+        {
+          "asset_id": "DT-20",
+          "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md"
+        },
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-ED20",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "path": "Understanding Forms as Cognitive Journeys.md",
+      "git_blob_sha": "dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28",
+      "source_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-11",
+        "DT-12",
+        "DT-27",
+        "DT-29"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Understanding Forms as Cognitive Journeys.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        },
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        },
+        {
+          "asset_id": "DT-29",
+          "path": "templates/design-and-evidence-records.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-MM01",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_Design_Maturity_Model.md",
+      "git_blob_sha": "a93eeb65c7456480d37808a2423901cfd4705373",
+      "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_Design_Maturity_Model.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-26"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_Design_Maturity_Model.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-26",
+          "path": "operating-model/maturity-and-development/multimodal-maturity.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-MM02",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_UX_Agent_Prompt_Guide.md",
+      "git_blob_sha": "b98ac1f01470f565f17043361f47db991e0d24fd",
+      "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md",
+      "disposition": "consolidate",
+      "proposed_asset_ids": [
+        "DT-27",
+        "DT-28"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_UX_Agent_Prompt_Guide.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-27",
+          "path": "playbooks/design-execution/design-brief-and-review.md"
+        },
+        {
+          "asset_id": "DT-28",
+          "path": "playbooks/process-design/process-and-journey.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-MM03",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Multimodal_UX_Design.md",
+      "git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+      "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-06",
+        "DT-09",
+        "DT-16",
+        "DT-18",
+        "DT-19"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_UX_Design.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-03",
+          "path": "foundations/human-reality/needs-preferences-and-context.md"
+        },
+        {
+          "asset_id": "DT-06",
+          "path": "methodology/multimodal-design/meaning-input-output-and-continuity.md"
+        },
+        {
+          "asset_id": "DT-09",
+          "path": "methodology/comparative-evaluation/comparing-design-approaches.md"
+        },
+        {
+          "asset_id": "DT-16",
+          "path": "applications/web-and-mobile/experience-application.md"
+        },
+        {
+          "asset_id": "DT-18",
+          "path": "applications/media-and-connected-products/experience-application.md"
+        },
+        {
+          "asset_id": "DT-19",
+          "path": "applications/immersive-and-spatial-experiences/experience-application.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-MM04",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+      "source_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-11",
+        "DT-12"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-11",
+          "path": "design-disciplines/content-and-information/meaning-structure-and-reading.md"
+        },
+        {
+          "asset_id": "DT-12",
+          "path": "design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-SO01",
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "path": "Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "git_blob_sha": "e8234bcc090e0a81c5faeefbc67149522294e383",
+      "source_url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-23",
+        "DT-24",
+        "DT-25",
+        "DT-28",
+        "DT-29"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Synchronistic-Design-Formal-Operating-Model/Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-23",
+          "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+        },
+        {
+          "asset_id": "DT-24",
+          "path": "operating-model/roles-and-decision-rights/authority-and-responsibilities.md"
+        },
+        {
+          "asset_id": "DT-25",
+          "path": "operating-model/organisational-adapters/design-governance-and-capability.md"
+        },
+        {
+          "asset_id": "DT-28",
+          "path": "playbooks/process-design/process-and-journey.md"
+        },
+        {
+          "asset_id": "DT-29",
+          "path": "templates/design-and-evidence-records.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    },
+    {
+      "id": "SRC-SO02",
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "path": "Synchronistic_Design_Principles.md",
+      "git_blob_sha": "cc0859f2bda856f3ceb65c294bc328c2cae4744e",
+      "source_url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md",
+      "disposition": "canonical_migration",
+      "proposed_asset_ids": [
+        "DT-14",
+        "DT-23"
+      ],
+      "scope": "historical_reference",
+      "default_retrieval": false,
+      "archive_path": "historical-reference/Synchronistic-Design-Formal-Operating-Model/Synchronistic_Design_Principles.md",
+      "mapped_drafts": [
+        {
+          "asset_id": "DT-14",
+          "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md"
+        },
+        {
+          "asset_id": "DT-23",
+          "path": "operating-model/alignment-and-routing/synchronistic-operating-cycle.md"
+        }
+      ],
+      "cutover_status": "not_approved_not_migrated"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Proposed metadata-only adoption; not an assertion of active governance or approval.
+repository:
+  id: double-fw/design-thinking
+  title: Design Thinking
+  version: 0.1.0
+  owner: Double FW
+  ontology_version: 3.0.0
+  principle_registry_version: 1.0.0
+  authority_level: guidance
+  authority_sources:
+    - source: https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/REPOSITORY_GOVERNANCE.md
+      revision: 2cda0c2457e5283b38b7fadd1100ce3e0aa276ec
+      locator: Authority and conflict resolution
