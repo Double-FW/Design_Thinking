@@ -1,0 +1,8 @@
+[
+ {"id":"H-MEDIA","query":"The TV remote and voice interface have different ways to pause and resume a programme; how do we retain state and meaningful media control?","selectors":["media","multimodal"],"expect":["DT-18","DT-06"]},
+ {"id":"H-XR","query":"An immersive museum guide mixes visual spatial cues and spoken instructions; preserve orientation and exit while investigating discomfort.","selectors":["immersive"],"expect":["DT-19"]},
+ {"id":"H-LEARNING","query":"What do recurring complaints show about lost control and how can we track whether repair work actually changes experience?","selectors":["learning"],"expect":["DT-33"]},
+ {"id":"H-PHILOSOPHY","query":"We want to reduce steps and visual noise but preserve the product's expressive character and intended activity. How does good design inform a critique?","selectors":["education"],"expect":["DT-01","DT-02"]},
+ {"id":"H-PRODUCT","query":"The promise of easy repair depends on support channels, replacement parts and lifecycle capability, not the interface alone.","selectors":["product_service"],"expect":["DT-13"]},
+ {"id":"H-MATURITY","query":"We have inconsistent practices across teams and want to evaluate organisational capability without making one aggregate maturity score.","selectors":["maturity"],"expect":["DT-26"]}
+]
