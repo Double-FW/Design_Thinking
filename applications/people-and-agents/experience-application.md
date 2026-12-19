@@ -1,7 +1,7 @@
 ---
 asset_id: DT-32
 title: "Designing experiences for people and their agents"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_application
 status: draft_for_review
 owner: Double FW
@@ -10,7 +10,7 @@ license: MIT
 default_retrieval: false
 scope: "Human and agent-mediated products, services and shared activities; a design application of the owning draft LGIR+S, not a new criterion set, a validated conformance scheme or authorisation to act."
 source_map: ../../sources/batch-03-source-map.json
-source_ids: ["B3-REF-29","B3-REF-30","B3-REF-41","B3-REF-31","B3-REF-32","B3-REF-33","B3-REF-37"]
+source_ids: ["B3-REF-29","B3-REF-30","B3-REF-41","B3-REF-31","B3-REF-32","B3-REF-33","B3-REF-37","REF-08"]
 editorial_decisions: ["ED-01","ED-02","ED-06","ED-07","ED-08","ED-10","ED-14","ED-15","ED-16","ED-17","ED-18"]
 framework_references: ["Rams (interpretive adaptation)","POURS (proposed)","LGIR+S (owning specialist draft)"]
 evidence_status: source_grounded_guidance_not_validated_outcome
@@ -22,7 +22,7 @@ evidence_status: source_grounded_guidance_not_validated_outcome
 
 ## Start with the person, not the agent
 
-An agent can help a person achieve a purpose, participate, choose, understand or enjoy an experience in a way previously unavailable. It can also create new dependency, effort, privacy concerns and consequences for other people. Ask what the person wants to do, what matters about the activity, what they want to retain control of, and what they want the agent to do for them. Chosen help is independence; mandatory delegation is not.
+An agent can help a person achieve a purpose, participate, choose, understand or enjoy an experience in a way previously unavailable. It can also create new dependency, effort, privacy concerns and consequences for other people. Ask what the person wants to do, what matters about the activity, what they want to retain control of, and what they want the agent to do for them. Chosen help can preserve autonomy: people control whether and how support is used. Record independently achieved and assisted outcomes separately, and distinguish chosen assistance from forced dependency ([DFW-T0011](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md#dfw-t0011) and [DT-03](../../foundations/human-reality/needs-preferences-and-context.md)). Mandatory delegation can restrict autonomy. This does not assume every assisted outcome is independently achieved.
 
 Use [Rams's principles](../../foundations/good-design/rams-multimodal-principles.md), [multimodal design](../../methodology/multimodal-design/meaning-input-output-and-continuity.md) and [Synchronistic Design](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md). Keep the promise across the agent, human interface, tools, service providers, support and recovery. Design direct human routes as well as agent-mediated routes to comparable service outcomes; do not make an agent the gatekeeper for ordinary participation or remedy.
 

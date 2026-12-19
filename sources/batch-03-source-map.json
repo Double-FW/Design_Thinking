@@ -3645,6 +3645,27 @@
               "locator": "#L56-L67"
             }
           ]
+        },
+        {
+          "source_id": "REF-08",
+          "repository": "Double-FW/Terminology-and-Principles",
+          "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+          "path": "glossary/foundations.md",
+          "git_blob_sha": "d946d31f30109503acba107fffb8ad0ac97f4d0f",
+          "source_url": "https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/glossary/foundations.md",
+          "relationship": "supporting_reference",
+          "use": "Distinguish chosen assistance and control over support from independently achieved outcomes; proposed owner glossary entry.",
+          "sections": [
+            {
+              "heading": "Autonomy",
+              "start_line": 212,
+              "end_line": 231,
+              "locator": "#L212-L231"
+            }
+          ],
+          "attribution": "Double FW; see pinned original for specific credits and source notes",
+          "licence_boundary": "Source repository licensing and attribution apply; linked sources are not imported wholesale.",
+          "retrieval_role": "supporting_guidance"
         }
       ]
     },

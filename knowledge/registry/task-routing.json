@@ -1,7 +1,7 @@
 {
   "asset_id": "DT-35",
   "title": "Design Thinking task routing",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft_for_review",
   "default_retrieval": false,
   "authority": "guidance",
@@ -15,9 +15,13 @@
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
         "design_execution",
+        "governance",
         "brand",
         "multimodal",
-        "product_service"
+        "product_service",
+        "maturity",
+        "education",
+        "design_system"
       ],
       "contexts": [
         "product",
@@ -37,7 +41,9 @@
       "default_retrieval": false,
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
-        "governance"
+        "design_execution",
+        "governance",
+        "education"
       ],
       "contexts": [
         "cross_context"
@@ -57,8 +63,10 @@
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
         "design_execution",
+        "process_design",
         "multimodal",
-        "research"
+        "research",
+        "education"
       ],
       "contexts": [
         "variable_context",
@@ -80,11 +88,20 @@
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
         "design_execution",
+        "process_design",
+        "governance",
         "brand",
+        "multimodal",
+        "reading_content",
+        "product_service",
         "games",
         "immersive",
         "human_agent",
-        "comparison"
+        "research",
+        "comparison",
+        "learning",
+        "education",
+        "design_system"
       ],
       "contexts": [
         "cross_context"
@@ -103,8 +120,13 @@
       "default_retrieval": false,
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
+        "design_execution",
+        "process_design",
         "multimodal",
-        "comparison"
+        "product_service",
+        "comparison",
+        "assurance",
+        "procurement"
       ],
       "contexts": [
         "cross_context"
@@ -125,6 +147,8 @@
       "source_map": "sources/batch-02-source-map.json",
       "route_ids": [
         "design_execution",
+        "process_design",
+        "brand",
         "multimodal",
         "reading_content",
         "interaction",
@@ -132,7 +156,11 @@
         "web_mobile",
         "media",
         "games",
-        "immersive"
+        "immersive",
+        "human_agent",
+        "maturity",
+        "education",
+        "design_system"
       ],
       "contexts": [
         "input",
@@ -155,7 +183,9 @@
       "source_map": "sources/batch-02-source-map.json",
       "route_ids": [
         "design_execution",
-        "interaction"
+        "multimodal",
+        "interaction",
+        "education"
       ],
       "contexts": [
         "cross_context"
@@ -175,6 +205,7 @@
       "source_map": "sources/batch-02-source-map.json",
       "route_ids": [
         "brand",
+        "human_agent",
         "research"
       ],
       "contexts": [
@@ -226,7 +257,8 @@
         "reading_content",
         "product_service",
         "commercial",
-        "media"
+        "media",
+        "design_system"
       ],
       "contexts": [
         "brand",
@@ -247,9 +279,11 @@
       "default_retrieval": false,
       "source_map": "sources/batch-03-source-map.json",
       "route_ids": [
+        "brand",
         "reading_content",
         "interaction",
-        "web_mobile"
+        "web_mobile",
+        "design_system"
       ],
       "contexts": [
         "language",
@@ -274,7 +308,8 @@
         "multimodal",
         "reading_content",
         "interaction",
-        "web_mobile"
+        "web_mobile",
+        "design_system"
       ],
       "contexts": [
         "cognition",
@@ -299,7 +334,8 @@
         "product_service",
         "commercial",
         "media",
-        "immersive"
+        "immersive",
+        "procurement"
       ],
       "contexts": [
         "product",
@@ -321,7 +357,11 @@
       "default_retrieval": false,
       "source_map": "sources/batch-01-source-map.json",
       "route_ids": [
-        "process_design"
+        "design_execution",
+        "process_design",
+        "governance",
+        "human_agent",
+        "education"
       ],
       "contexts": [
         "cross_context"
@@ -361,7 +401,8 @@
       "source_map": "sources/batch-03-source-map.json",
       "route_ids": [
         "web_mobile",
-        "assurance"
+        "assurance",
+        "design_system"
       ],
       "contexts": [
         "web",
@@ -456,7 +497,8 @@
       "source_map": "sources/batch-02-source-map.json",
       "route_ids": [
         "comparison",
-        "assurance"
+        "assurance",
+        "procurement"
       ],
       "contexts": [
         "cross_context"
@@ -507,7 +549,11 @@
         "web_mobile",
         "human_agent",
         "comparison",
-        "assurance"
+        "assurance",
+        "learning",
+        "procurement",
+        "design_system",
+        "knowledge_interop"
       ],
       "contexts": [
         "cross_context"
@@ -556,7 +602,9 @@
       "route_ids": [
         "governance",
         "human_agent",
-        "assurance"
+        "assurance",
+        "procurement",
+        "knowledge_interop"
       ],
       "contexts": [
         "cross_context"
@@ -578,7 +626,9 @@
       "route_ids": [
         "governance",
         "learning",
-        "maturity"
+        "maturity",
+        "procurement",
+        "design_system"
       ],
       "contexts": [
         "cross_context"
@@ -616,7 +666,8 @@
       "default_retrieval": false,
       "source_map": "sources/batch-04-source-map.json",
       "route_ids": [
-        "design_execution"
+        "design_execution",
+        "design_system"
       ],
       "contexts": [
         "cross_context"
@@ -637,7 +688,9 @@
       "source_map": "sources/batch-04-source-map.json",
       "route_ids": [
         "process_design",
-        "commercial"
+        "product_service",
+        "commercial",
+        "procurement"
       ],
       "contexts": [
         "cross_context"
@@ -658,7 +711,9 @@
       "route_ids": [
         "design_execution",
         "process_design",
-        "governance"
+        "governance",
+        "procurement",
+        "knowledge_interop"
       ],
       "contexts": [
         "cross_context"
@@ -678,7 +733,8 @@
       "default_retrieval": false,
       "source_map": "sources/batch-04-source-map.json",
       "route_ids": [
-        "research"
+        "research",
+        "education"
       ],
       "contexts": [
         "cross_context"
@@ -742,8 +798,10 @@
       "source_map": "sources/batch-03-source-map.json",
       "route_ids": [
         "process_design",
+        "brand",
         "commercial",
-        "learning"
+        "learning",
+        "design_system"
       ],
       "contexts": [
         "complaints",
@@ -765,7 +823,9 @@
       "source_map": "sources/batch-04-source-map.json",
       "route_ids": [
         "governance",
-        "maturity"
+        "maturity",
+        "procurement",
+        "knowledge_interop"
       ],
       "contexts": [
         "cross_context"
@@ -789,7 +849,15 @@
         "design brief",
         "design execution",
         "prototype",
-        "design review"
+        "design review",
+        "design concept",
+        "opportunity identification",
+        "creative concept",
+        "visual design",
+        "design critique",
+        "ai-assisted design execution",
+        "design requirements",
+        "implementation brief"
       ],
       "asset_ids": [
         "DT-27",
@@ -799,7 +867,10 @@
         "DT-07",
         "DT-04",
         "DT-29",
-        "DT-22"
+        "DT-22",
+        "DT-02",
+        "DT-14",
+        "DT-05"
       ],
       "required_context": [
         "purpose",
@@ -817,7 +888,10 @@
         "process design",
         "service design",
         "handoff",
-        "journey"
+        "journey",
+        "operating model",
+        "service journey",
+        "process mapping"
       ],
       "asset_ids": [
         "DT-28",
@@ -826,7 +900,11 @@
         "DT-13",
         "DT-17",
         "DT-33",
-        "DT-29"
+        "DT-29",
+        "DT-03",
+        "DT-05",
+        "DT-04",
+        "DT-06"
       ],
       "required_context": [
         "human_goal",
@@ -845,7 +923,11 @@
         "strategy",
         "policy",
         "release decision",
-        "exception"
+        "exception",
+        "design strategy",
+        "design leadership",
+        "design charter",
+        "design policy"
       ],
       "asset_ids": [
         "DT-34",
@@ -855,7 +937,10 @@
         "DT-25",
         "DT-26",
         "DT-22",
-        "DT-29"
+        "DT-29",
+        "DT-01",
+        "DT-14",
+        "DT-04"
       ],
       "required_context": [
         "scope_and_decision",
@@ -873,7 +958,11 @@
         "brand",
         "brand values",
         "emotional resonance",
-        "customer trust"
+        "customer trust",
+        "brand strategy",
+        "identity design",
+        "aesthetic design",
+        "brand experience"
       ],
       "asset_ids": [
         "DT-10",
@@ -881,7 +970,10 @@
         "DT-01",
         "DT-17",
         "DT-08",
-        "DT-21"
+        "DT-21",
+        "DT-06",
+        "DT-11",
+        "DT-33"
       ],
       "required_context": [
         "approved_brand_values",
@@ -899,14 +991,18 @@
         "multimodality",
         "modality",
         "input and output",
-        "preferences"
+        "preferences",
+        "multimodal design",
+        "multimodal experience design"
       ],
       "asset_ids": [
         "DT-06",
         "DT-03",
         "DT-05",
         "DT-12",
-        "DT-01"
+        "DT-01",
+        "DT-04",
+        "DT-07"
       ],
       "required_context": [
         "task",
@@ -924,14 +1020,19 @@
         "typography",
         "content",
         "semantics",
-        "navigation"
+        "navigation",
+        "information design",
+        "content design",
+        "communication design",
+        "reading experience"
       ],
       "asset_ids": [
         "DT-11",
         "DT-10",
         "DT-06",
         "DT-12",
-        "DT-21"
+        "DT-21",
+        "DT-04"
       ],
       "required_context": [
         "purpose",
@@ -950,7 +1051,11 @@
         "usability",
         "cognitive design",
         "ethical choice",
-        "dark patterns"
+        "dark patterns",
+        "ux",
+        "interaction design",
+        "ux design",
+        "ethical interaction"
       ],
       "asset_ids": [
         "DT-12",
@@ -975,14 +1080,19 @@
         "product design",
         "service architecture",
         "connected product",
-        "physical controls"
+        "physical controls",
+        "product and service design",
+        "product architecture"
       ],
       "asset_ids": [
         "DT-13",
         "DT-18",
         "DT-01",
         "DT-06",
-        "DT-10"
+        "DT-10",
+        "DT-04",
+        "DT-05",
+        "DT-28"
       ],
       "required_context": [
         "purpose",
@@ -1024,7 +1134,9 @@
         "shopping",
         "customer journey",
         "customer lifecycle",
-        "checkout"
+        "checkout",
+        "customer experience",
+        "commercial experience"
       ],
       "asset_ids": [
         "DT-17",
@@ -1120,14 +1232,20 @@
         "human agent",
         "delegation",
         "agents",
-        "lgir+s"
+        "lgir+s",
+        "people and agents",
+        "agentic design",
+        "human-agent experience"
       ],
       "asset_ids": [
         "DT-32",
         "DT-04",
         "DT-24",
         "DT-23",
-        "DT-22"
+        "DT-22",
+        "DT-06",
+        "DT-14",
+        "DT-08"
       ],
       "required_context": [
         "human_goal",
@@ -1146,14 +1264,18 @@
         "persona",
         "collective persona",
         "simulated experience",
-        "user research"
+        "user research",
+        "audience understanding",
+        "user research and co-design",
+        "data-driven collective persona"
       ],
       "asset_ids": [
         "DT-08",
         "DT-03",
         "DT-21",
         "DT-09",
-        "DT-30"
+        "DT-30",
+        "DT-04"
       ],
       "required_context": [
         "decision_question",
@@ -1172,7 +1294,10 @@
         "idso",
         "measurement",
         "satisfaction",
-        "outcomes"
+        "outcomes",
+        "comparative evaluation",
+        "outcome measurement",
+        "comparable experience"
       ],
       "asset_ids": [
         "DT-09",
@@ -1205,7 +1330,8 @@
         "DT-20",
         "DT-24",
         "DT-16",
-        "DT-09"
+        "DT-09",
+        "DT-05"
       ],
       "required_context": [
         "scope_and_version",
@@ -1223,14 +1349,18 @@
         "complaints",
         "recovery",
         "monitoring",
-        "continuous improvement"
+        "continuous improvement",
+        "learning and improvement",
+        "continuous learning"
       ],
       "asset_ids": [
         "DT-33",
         "DT-23",
         "DT-21",
         "DT-17",
-        "DT-25"
+        "DT-25",
+        "DT-04",
+        "DT-22"
       ],
       "required_context": [
         "actual_signal",
@@ -1246,14 +1376,17 @@
       "aliases": [
         "maturity",
         "capability",
-        "design systems",
-        "leadership"
+        "leadership",
+        "capability development",
+        "coaching"
       ],
       "asset_ids": [
         "DT-26",
         "DT-25",
         "DT-23",
-        "DT-34"
+        "DT-34",
+        "DT-01",
+        "DT-06"
       ],
       "required_context": [
         "team_and_scope",
@@ -1262,6 +1395,129 @@
         "owners"
       ],
       "boundary": "Five levels and seven separate dimensions; no aggregate score or conformity conclusion."
+    },
+    {
+      "id": "education",
+      "purpose": "Teach, critique and apply good design philosophy and analytical exercises",
+      "aliases": [
+        "design education",
+        "education",
+        "teach design",
+        "rams",
+        "design philosophy",
+        "design training",
+        "design workshop"
+      ],
+      "asset_ids": [
+        "DT-01",
+        "DT-02",
+        "DT-03",
+        "DT-04",
+        "DT-06",
+        "DT-07",
+        "DT-14",
+        "DT-30"
+      ],
+      "required_context": [
+        "learning_purpose",
+        "audience_and_context",
+        "experience_or_example",
+        "participation_preferences"
+      ],
+      "boundary": "Prepare source-grounded training and labelled exercises; no simulated participant or universal experience claim."
+    },
+    {
+      "id": "procurement",
+      "purpose": "Prepare traceable design and outcome requirements for procurement, supplier selection, renewal or acceptance review",
+      "aliases": [
+        "procurement",
+        "supplier requirements",
+        "supplier evaluation",
+        "supplier selection",
+        "supplier renewal",
+        "procurement brief",
+        "acceptance requirements"
+      ],
+      "asset_ids": [
+        "DT-34",
+        "DT-13",
+        "DT-05",
+        "DT-20",
+        "DT-22",
+        "DT-24",
+        "DT-25",
+        "DT-28",
+        "DT-29"
+      ],
+      "required_context": [
+        "intended_outcomes_and_people",
+        "product_and_supplier_scope",
+        "actual_promise_and_requirements",
+        "integration_and_acceptance_evidence",
+        "decision_owner_and_permission"
+      ],
+      "boundary": "Draft requirements, evidence questions and options; do not treat supplier claims as verified delivery, sign contracts, accept risk or approve release."
+    },
+    {
+      "id": "design_system",
+      "purpose": "Translate experience goals into maintainable design and brand-system assets, state contracts and acceptance evidence",
+      "aliases": [
+        "design systems",
+        "design system",
+        "brand system",
+        "pattern library",
+        "component requirements",
+        "design tokens",
+        "system stewardship"
+      ],
+      "asset_ids": [
+        "DT-25",
+        "DT-27",
+        "DT-01",
+        "DT-04",
+        "DT-06",
+        "DT-10",
+        "DT-11",
+        "DT-12",
+        "DT-16",
+        "DT-22",
+        "DT-33"
+      ],
+      "required_context": [
+        "system_scope_and_consumers",
+        "intended_meaning_and_behaviour",
+        "actual_brand_values_and_preferences",
+        "supported_platforms_and_states",
+        "version_evidence_and_owner"
+      ],
+      "boundary": "Propose versioned requirements, pattern behaviour, adaptation and evaluation; no generic component test establishes whole-experience outcomes or approves a release."
+    },
+    {
+      "id": "knowledge_interop",
+      "purpose": "Plan curated guidance retrieval, traceable draft records and read-only interoperability",
+      "aliases": [
+        "knowledge interoperability",
+        "knowledge system",
+        "rag",
+        "mcp",
+        "llm knowledge base",
+        "agent knowledge",
+        "retrieval architecture",
+        "knowledge graph"
+      ],
+      "asset_ids": [
+        "DT-22",
+        "DT-24",
+        "DT-29",
+        "DT-34"
+      ],
+      "required_context": [
+        "consumer_and_task",
+        "snapshot_and_retrieval_mode",
+        "authority_and_source_scope",
+        "data_permissions_and_review_owner"
+      ],
+      "boundary": "Follow draft local contracts and pinned constitutional dependencies; no approved production corpus, live service, training permission, object approval or deployment."
     }
   ]
 }

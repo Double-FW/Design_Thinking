@@ -1,7 +1,7 @@
 ---
 asset_id: DT-06
 title: "Multimodal design: meaning, input, output and continuity"
-version: "0.1.0"
+version: "0.1.1"
 content_type: design_method
 status: draft_for_review
 owner: Double FW
@@ -12,7 +12,7 @@ scope: "Product, service, communication and experience design; not a platform-sp
 source_map: ../../sources/batch-02-source-map.json
 source_ids: ["SRC-MM03","SRC-PD07","SRC-KB02","SRC-MM04","SRC-ED16","B2-REF-03","B2-REF-04"]
 editorial_decisions: ["ED-02","ED-04","ED-07","ED-08","ED-09","ED-10","ED-14","ED-15","ED-18"]
-framework_references: ["Rams (interpretive adaptation)","POURS (proposed)","Cognitive UX CP01–CP10 (owning specialist)"]
+framework_references: ["Rams (interpretive adaptation)","POURS (proposed)","Cognitive UX CP-01–CP-10 (owning specialist)"]
 evidence_status: source_grounded_guidance_not_validated_outcome
 ---
 
@@ -125,7 +125,7 @@ The [section-level source map](../../sources/batch-02-source-map.json) records e
 
 - [SRC-MM03 — Inclusive-Multimodal-UX / Multimodal_UX_Design.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md) — Primary method; preserve meaning, choice, state, timing, effort, transitions and evaluation.
 - [SRC-PD07 — Inclusive-Product-Design-Principles / UX_Practice_From_Principles_to_People.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md) — Connect interaction meaning, paired lenses and workflow.
-- [SRC-KB02 — Accessibility-and-Inclusive-Design-Knowledge-Base / Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md) — Preserve protection families; detailed platform requirements deferred; authority/safety not inferred from wording.
+- [SRC-KB02 — Accessibility-and-Inclusive-Design-Knowledge-Base / Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md) — Preserve protection families; detailed platform route in [DT-16](../../applications/web-and-mobile/experience-application.md); authority/safety not inferred from wording.
 - [SRC-MM04 — Inclusive-Multimodal-UX / Structural Accessibility and Semantic Design for Multi-Modal Experiences.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md) — Use structural semantics as meaning lens; detailed structural asset later.
 - [SRC-ED16 — Inclusive_and_Effective_Design / Multimodal_UX_Design.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Multimodal_UX_Design.md) — Routing metadata only; follow MM03/MM04 and retain distinct future assets. **Routing only.**
 - [B2-REF-03 — Cognitive-UX-Design / Cognitive Design Principles.md](https://github.com/Double-FW/Cognitive-UX-Design/blob/4b6190eca7a89b03f6ce13ed59683e784559004f/Cognitive%20Design%20Principles.md) — Owning specialist links; preserve CP identities.

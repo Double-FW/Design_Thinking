@@ -1,0 +1,213 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "default_retrieval": false,
+  "scope": "Crosswalk of the exact 23 purposes in SPECIFICATION.md section 3. The routes identify starting guidance rather than applicability or authority. For specialist work clarify the domain and add the exact application route.",
+  "purposes": [
+    {
+      "purpose": "Design philosophy and education",
+      "routes": [
+        "education"
+      ],
+      "expected_output": "Teaching notes, source-grounded critique and labelled design exercises",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Design strategy and leadership",
+      "routes": [
+        "governance",
+        "maturity"
+      ],
+      "expected_output": "Design charter, priorities, ownership and review plan",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Brand strategy and identity",
+      "routes": [
+        "brand",
+        "design_execution"
+      ],
+      "expected_output": "Brand promise, identity and expression brief linked to outcomes and evidence",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Audience understanding",
+      "routes": [
+        "research"
+      ],
+      "expected_output": "Audience, needs, preferences, context and research coverage record",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Opportunity identification and creative concept development",
+      "routes": [
+        "design_execution",
+        "multimodal"
+      ],
+      "expected_output": "Concept alternatives, capabilities and testable hypotheses",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "UX and interaction design",
+      "routes": [
+        "interaction",
+        "design_execution"
+      ],
+      "expected_output": "Interaction and state contract with recovery and evaluation plan",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Multimodal experience design",
+      "routes": [
+        "multimodal",
+        "design_execution"
+      ],
+      "expected_output": "Meaning, input, output, state and transition map",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Content, communication and information design",
+      "routes": [
+        "reading_content",
+        "design_execution"
+      ],
+      "expected_output": "Content structure, representation and reading specification",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Visual, sensory and aesthetic design",
+      "routes": [
+        "brand",
+        "multimodal"
+      ],
+      "expected_output": "Sensory and aesthetic expression brief with adaptations and resonance questions",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Product and service design",
+      "routes": [
+        "product_service",
+        "process_design"
+      ],
+      "expected_output": "Capability and whole-journey/service blueprint",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Customer experience and lifecycle design",
+      "routes": [
+        "commercial",
+        "brand",
+        "process_design"
+      ],
+      "expected_output": "Customer lifecycle and handoff proposal linked to promise and evidence",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Ethical and honest interaction",
+      "routes": [
+        "interaction",
+        "comparison"
+      ],
+      "expected_output": "Choice-integrity review and alternatives with bounded evidence",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Design systems and implementation briefs",
+      "routes": [
+        "design_system",
+        "design_execution"
+      ],
+      "expected_output": "Design system pattern or implementation requirements, consumers and retest",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "User research and co-design",
+      "routes": [
+        "research",
+        "comparison"
+      ],
+      "expected_output": "Participation plan, task/instrument and evidence boundaries",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Design critique and comparative evaluation",
+      "routes": [
+        "comparison",
+        "design_execution"
+      ],
+      "expected_output": "Scoped critique, alternatives, comparison criteria and evidence needs",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Outcome measurement and improvement",
+      "routes": [
+        "comparison",
+        "learning"
+      ],
+      "expected_output": "Measurement and monitoring plan, denominators, differences and owners",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Specialist design applications",
+      "routes": [
+        "design_execution"
+      ],
+      "expected_output": "Scoped design brief plus relevant context-specific route; clarify domain before selecting specialist",
+      "additional_required_context": [
+        "specialist_domain"
+      ]
+    },
+    {
+      "purpose": "Design for people and their agents",
+      "routes": [
+        "human_agent",
+        "design_execution"
+      ],
+      "expected_output": "Human intent, authority, meaningful state, direct routes and evaluation",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Procurement and supplier requirements",
+      "routes": [
+        "procurement"
+      ],
+      "expected_output": "Supplier brief, traceable requirements, evidence and acceptance review plan",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Operating-model and process design",
+      "routes": [
+        "process_design",
+        "governance"
+      ],
+      "expected_output": "Operating workflow and handoff contracts; delegated owner and review plan",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Capability development and coaching",
+      "routes": [
+        "maturity",
+        "education"
+      ],
+      "expected_output": "Evidence-scoped capability reflection, learning needs and improvement plan",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "AI-assisted design execution",
+      "routes": [
+        "design_execution",
+        "governance"
+      ],
+      "expected_output": "Bounded AI-assisted design proposal, evidence needs and permissions",
+      "additional_required_context": []
+    },
+    {
+      "purpose": "Knowledge-system interoperability",
+      "routes": [
+        "knowledge_interop"
+      ],
+      "expected_output": "Review retrieval and integration plan; explicit contracts, scope and limits",
+      "additional_required_context": []
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 ---
 asset_id: DT-23
 title: "Synchronistic Design: the operating cycle"
-version: "0.1.0"
+version: "0.1.1"
 content_type: operating_model
 status: draft_for_review
 owner: Double FW
@@ -88,7 +88,7 @@ Use the [record templates](../../templates/design-and-evidence-records.md) rathe
 
 The source's seven outputs are (1) experience alignment profile, (2) repository routing record, (3) evidence map, (4) alignment assessment, (5) action and ownership record, (6) decision or exception record, and (7) learning update. They may be views of related records in existing systems, not seven mandatory duplicate documents. A decision may remain pending.
 
-Use five [organisation adapters](../organisational-adapters/design-governance-and-capability.md) for values/brand, governance/authority, delivery, technology and evidence/measurement. Each connected repository or system should declare purpose, boundaries, authority, answerable questions, required inputs, outputs/evidence, stable IDs, provenance, owner, escalation and version/supersession. Retrieve the exact owning source and scope; do not copy specialist definitions. The registry and exchange contracts remain Batch 5 work.
+Use five [organisation adapters](../organisational-adapters/design-governance-and-capability.md) for values/brand, governance/authority, delivery, technology and evidence/measurement. Each connected repository or system should declare purpose, boundaries, authority, answerable questions, required inputs, outputs/evidence, stable IDs, provenance, owner, escalation and version/supersession. Retrieve the exact owning source and scope; do not copy specialist definitions. The draft [registry and local knowledge contracts](../../knowledge/README.md) now support review routing and exact retrieval; production interoperability and deployment remain unapproved.
 
 ## Illustrative reasoning trace
 
