@@ -1,0 +1,1364 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "date": "2026-12-19",
+  "scope": "Exact transform log in execution order; original blobs preserved at pinned source URLs. No change to sources. Metadata and provenance wrappers are distinguished from substantive alignment.",
+  "records": [
+    {
+      "source_id": "SRC-PD01",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "original_git_blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "archive_git_blob_sha": "6bdeaa556174ad37d8f33f1e2be7786d8122360f",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-01",
+        "DT-04",
+        "DT-10"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Route broader brand outcome lens to current owning POURS guide.",
+          "original": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+          "replacement": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Ten principles for good digital product design\n",
+          "replacement": "# Ten principles for good digital product design\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `b682e8b05b64f13fa7af5d8709855fda0febc0aa`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-01](../../foundations/good-design/rams-multimodal-principles.md), [DT-04](../../foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD02",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "original_git_blob_sha": "4d353a779ebf1ef63cc50634a077078e3c8153a5",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Dieter_Rams_Indifference_Cardinal_Sin_Design.md",
+      "archive_git_blob_sha": "e5f9196b0a18f621ecdef778b83e2db5f2918d6b",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-02",
+        "DT-15"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Route broader brand outcome lens to current owning POURS guide.",
+          "original": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+          "replacement": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Indifference: the cardinal sin in design\n",
+          "replacement": "# Indifference: the cardinal sin in design\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / Dieter_Rams_Indifference_Cardinal_Sin_Design.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Indifference_Cardinal_Sin_Design.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `4d353a779ebf1ef63cc50634a077078e3c8153a5`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-02](../../foundations/good-design/indifference-and-design-responsibility.md), [DT-15](../../design-disciplines/ethical-interaction/choice-integrity-and-agency.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD03",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "original_git_blob_sha": "bfa9f835efc1725680443b0d243c12b1e188514d",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md",
+      "archive_git_blob_sha": "249e5f474709d4e7ed50f599816e2aeb74c3c1dd",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-08",
+        "DT-11",
+        "DT-12"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-16"
+          ],
+          "reason": "Qualify first-person perspective without changing voice.",
+          "original": "## User expectations, needs, preferences and outcomes from a congenitally blind perspective",
+          "replacement": "## User expectations, needs, preferences and outcomes from a congenitally blind perspective\n\n**Scope:** This authored analytical perspective is not a participant quotation, a population finding or a universal account of congenital blindness. Its questions inform design and research; actual people and their choices require their own evidence.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Don’t Make Me Construct the Interface\n",
+          "replacement": "# Don’t Make Me Construct the Interface\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Nonvisual_User_Expectations_Needs_Preferences_and_Outcomes.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `bfa9f835efc1725680443b0d243c12b1e188514d`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-05](../../foundations/human-reality/barriers-opportunities-and-comparable-experience.md), [DT-08](../../methodology/research-and-co-design/research-planning-and-participation.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD04",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "original_git_blob_sha": "4bd985cbe560e137ae2901f1ac8ece1670f4195d",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md",
+      "archive_git_blob_sha": "6fafa409a24af22f05dc100532cac43fd05b3079",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10",
+        "DT-30"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Use the five current complementary emotional perspectives.",
+          "original": "whether an experience helps me feel seen, capable, confident, or safe.",
+          "replacement": "whether an experience helps me feel seen, capable, confident, safe or valued.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Align the fifth lens with current POURS; participant response remains optional and unguaranteed.",
+          "original": "In this model, **feeling valued** is an optional lens across the four discussions. It is not a guaranteed outcome. I might explore whether the product respects my time, privacy, choices, and experience.",
+          "replacement": "In this model, **feeling valued** is my emotional lens for the proposed Double FW Satisfactory principle, alongside the four WCAG principles. It is not a guaranteed outcome. I might explore whether the product respects my time, privacy, choices, and experience.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Update only the outdated heading; WCAG remains four principles.",
+          "original": "# Optional brand-experience lens: feeling valued",
+          "replacement": "# 5. Satisfactory: I feel valued",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Preserve the original first-person lens and distinguish POURS from WCAG.",
+          "original": "Here it is a proposed lens for examining",
+          "replacement": "Here it is the emotional lens of Double FW’s proposed Satisfactory principle, for examining",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# WCAG POUR through brand experience: a nonvisual perspective model\n",
+          "replacement": "# WCAG POUR through brand experience: a nonvisual perspective model\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Nonvisual_Perspective.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `4bd985cbe560e137ae2901f1ac8ece1670f4195d`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-04](../../foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-30](../../examples/paired-perspective-and-design-exercises.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD05",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "original_git_blob_sha": "4c63386d307e0d1d150916e569b84b1434de9d7e",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md",
+      "archive_git_blob_sha": "7f21485106dcf327675a274e8d77b019c07eb8ab",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10",
+        "DT-30"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Use the five current complementary emotional perspectives.",
+          "original": "whether an experience helps me feel seen, capable, confident, or safe.",
+          "replacement": "whether an experience helps me feel seen, capable, confident, safe or valued.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Align the fifth lens with current POURS; participant response remains optional and unguaranteed.",
+          "original": "In this model, **feeling valued** is an optional lens across the four discussions. It is not a guaranteed result. I might explore whether the system respects my time, attention, decisions, and circumstances.",
+          "replacement": "In this model, **feeling valued** is my emotional lens for the proposed Double FW Satisfactory principle, alongside the four WCAG principles. It is not a guaranteed result. I might explore whether the system respects my time, attention, decisions, and circumstances.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Update only the outdated heading; WCAG remains four principles.",
+          "original": "# Optional brand-experience lens: feeling valued",
+          "replacement": "# 5. Satisfactory: I feel valued",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Preserve original boundary and add correct framework attribution.",
+          "original": "Feeling valued is a proposed research lens, not a test that proves the four principles have been met.",
+          "replacement": "Feeling valued is the emotional lens of Double FW’s proposed Satisfactory principle, not a fifth WCAG principle or a test that proves the four WCAG principles have been met.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# WCAG POUR through brand experience: a sighted perspective model\n",
+          "replacement": "# WCAG POUR through brand experience: a sighted perspective model\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / POUR_Brand_Experience_Outcomes_Sighted_Perspective.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/POUR_Brand_Experience_Outcomes_Sighted_Perspective.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `4c63386d307e0d1d150916e569b84b1434de9d7e`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-04](../../foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-30](../../examples/paired-perspective-and-design-exercises.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD06",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "Principles_First_Person_Sighted_Perspective.md",
+      "original_git_blob_sha": "0f419424ab0626e8cdb8004323cb5513bc29c34f",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/Principles_First_Person_Sighted_Perspective.md",
+      "archive_git_blob_sha": "aaec05e7953282be47276422a68aa0bd77b9c2d3",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-07",
+        "DT-08",
+        "DT-11",
+        "DT-12",
+        "DT-30"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-16"
+          ],
+          "reason": "Protect the authored lens from being mistaken for empirical evidence.",
+          "original": "# UX Principles and Methods",
+          "replacement": "# UX Principles and Methods\n\n**Scope:** This authored practical sighted perspective generates design and research questions, not participant evidence or universal sighted-user traits.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# UX Principles and Methods\n",
+          "replacement": "# UX Principles and Methods\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / Principles_First_Person_Sighted_Perspective.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Principles_First_Person_Sighted_Perspective.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `0f419424ab0626e8cdb8004323cb5513bc29c34f`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-07](../../methodology/design-practice/from-intent-to-design.md), [DT-08](../../methodology/research-and-co-design/research-planning-and-participation.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-30](../../examples/paired-perspective-and-design-exercises.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-PD07",
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "revision": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "source_path": "UX_Practice_From_Principles_to_People.md",
+      "original_git_blob_sha": "5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f",
+      "original_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md",
+      "archive_path": "historical-reference/Inclusive-Product-Design-Principles/UX_Practice_From_Principles_to_People.md",
+      "archive_git_blob_sha": "847791d6898e7b0efd256fee7dca320a65a7a31d",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-06",
+        "DT-07",
+        "DT-08",
+        "DT-09",
+        "DT-11",
+        "DT-12",
+        "DT-27",
+        "DT-29",
+        "DT-30"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Route broader brand outcome lens to current owning POURS guide.",
+          "original": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+          "replacement": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# From principles to people: a practical guide to visual-first and nonvisual-first UX\n",
+          "replacement": "# From principles to people: a practical guide to visual-first and nonvisual-first UX\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Product-Design-Principles / UX_Practice_From_Principles_to_People.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/UX_Practice_From_Principles_to_People.md) at `bf53256476ebd69ef3403b45be317f5401466f68` (blob `5fbd31c7d6cf22e3581bb7fa57b49bc019e2a52f`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-06](../../methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-07](../../methodology/design-practice/from-intent-to-design.md), [DT-08](../../methodology/research-and-co-design/research-planning-and-participation.md), [DT-09](../../methodology/comparative-evaluation/comparing-design-approaches.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md), [DT-29](../../templates/design-and-evidence-records.md), [DT-30](../../examples/paired-perspective-and-design-exercises.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB01",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "Accessibility Is Not Always Equal.md",
+      "original_git_blob_sha": "01a58a124537b94798d1a551acb703481a220409",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Accessibility Is Not Always Equal.md",
+      "archive_git_blob_sha": "cc469618a0858af9da2300f7798359420732df7f",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-13",
+        "DT-21"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"Accessibility Is Not Always Equal\"\nversion: \"1.0.0\"\nauthor: \"Gareth Ford Williams; Double FW\"\ndate: \"2026-10-13\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"knowledge_article\"\nuse_case:\n  - policy_and_guidance_drafting\n  - product_design_and_delivery\n  - service_delivery\n  - research\n  - training_resource_preparation\nschema_version: \"1.0\"\nconceptual_entities:\n  person: \"A person with intentions, access needs, preferences and lived experience; never reducible to a diagnosis.\"\n  context: \"Task, language, device, connectivity, environment and socioeconomic circumstances.\"\n  barrier: \"A feature of a system, process or environment that obstructs access or participation.\"\n  interaction: \"A sequence of choices, states, feedback, recovery and channel transitions.\"\n  outcome: \"Task success together with understanding, effort, agency, privacy, dignity and comparative experience.\"\n  organisational_promise: \"The commitment a product, policy or service must make real.\"\n  evidence: \"An attributed observation, report, test or argument with scope and limitations.\"\n  decision: \"An accountable choice linked to evidence, affected people, alternatives and validation.\"\n  escalation: \"An unresolved material issue referred to an accountable human with a recorded disposition.\"\n---\n",
+          "replacement": "---\ntitle: \"Accessibility Is Not Always Equal\"\nversion: \"1.0.0\"\nauthor: \"Gareth Ford Williams; Double FW\"\ndate: \"2026-10-13\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"knowledge_article\"\nuse_case:\n  - policy_and_guidance_drafting\n  - product_design_and_delivery\n  - service_delivery\n  - research\n  - training_resource_preparation\nschema_version: \"1.0\"\nconceptual_entities:\n  person: \"A person with intentions, access needs, preferences and lived experience; never reducible to a diagnosis.\"\n  context: \"Task, language, device, connectivity, environment and socioeconomic circumstances.\"\n  barrier: \"A feature of a system, process or environment that obstructs access or participation.\"\n  interaction: \"A sequence of choices, states, feedback, recovery and channel transitions.\"\n  outcome: \"Task success together with understanding, effort, agency, privacy, dignity and comparative experience.\"\n  organisational_promise: \"The commitment a product, policy or service must make real.\"\n  evidence: \"An attributed observation, report, test or argument with scope and limitations.\"\n  decision: \"An accountable choice linked to evidence, affected people, alternatives and validation.\"\n  escalation: \"An unresolved material issue referred to an accountable human with a recorded disposition.\"\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Digital Disability Access Through Socioeconomic and Cultural Lenses\n",
+          "replacement": "# Digital Disability Access Through Socioeconomic and Cultural Lenses\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / Accessibility Is Not Always Equal.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Accessibility%20Is%20Not%20Always%20Equal.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `01a58a124537b94798d1a551acb703481a220409`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-05](../../foundations/human-reality/barriers-opportunities-and-comparable-experience.md), [DT-13](../../design-disciplines/product-and-service/capability-and-whole-experience.md), [DT-21](../../outcomes-and-evidence/measurement/meaningful-measurement.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB02",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+      "original_git_blob_sha": "11d2f6f733e751cfca84b8d4d3da4d2a5736f501",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md",
+      "archive_git_blob_sha": "f1f97817bce3d1b67b76f671c285d316d39bc308",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-06",
+        "DT-11",
+        "DT-12",
+        "DT-16",
+        "DT-19",
+        "DT-27"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-08",
+            "ED-09"
+          ],
+          "reason": "Preserve all 29 topics and original labels; qualify local authority and appropriate mode choice.",
+          "original": "## Foundational Principles",
+          "replacement": "## Foundational Principles\n\n**Scope of requirements:** The original “must”, “must not” and “should” labels below indicate design protection and test intent. Establish the applicable standard, platform, contract and exact conditions before using them as external requirements. Preserve essential meaning and action through appropriate supported modes; this does not require every available modality simultaneously. A test or warning alone does not establish safety, conformance or equivalent experience.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-08",
+            "ED-09"
+          ],
+          "reason": "Avoid universal modality requirement while preserving essential access.",
+          "original": "Users must be able to interact with content using different input methods, including touch, keyboard, voice, and assistive technologies. No single method should be required to complete an action.",
+          "replacement": "Users must be able to interact with essential content and actions through appropriate supported input methods, such as touch, keyboard, voice and assistive technologies, where one method would introduce an incidental barrier. Preserve modality choice and relevant binding requirements.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-09"
+          ],
+          "reason": "Do not present an isolated frequency as a complete safety rule.",
+          "original": "Content must not flash more than three times per second.",
+          "replacement": "Avoid hazardous flashing; the source threshold of more than three flashes per second is a flag for assessment, not a complete safety criterion. Evaluate the full applicable technical safety conditions.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-09"
+          ],
+          "reason": "Remove misleading inference of safety from warnings.",
+          "original": "- Content is safe or includes warnings and controls",
+          "replacement": "- Flashing content is assessed against applicable safety criteria; warnings and controls do not establish safety or replace an applicable limit. Do not expose participants to known hazardous stimuli.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches\"\nversion: \"1.0\"\nauthor: \"Double FW Ltd\"\ndate: \"2026-10-14\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"guidance_document\"\nuse_case: \"mobile_first_accessibility_design_and_testing\"\nentities:\n  - platform_standards\n  - standard_interface_controls\n  - platform_accessibility\n  - multiple_interaction_modes\n  - audio_visual_alternatives\n  - autoplay_control\n  - media_metadata\n  - volume_control\n  - audio_conflict\n  - colour_contrast\n  - colour_meaning\n  - styling_readability\n  - touch_target_size\n  - spacing\n  - content_resizing\n  - actionable_elements\n  - visible_focus\n  - consistency\n  - choice\n  - adjustability\n  - flicker_safety\n  - labelling_and_language\n  - instructions\n  - focus_and_navigation\n  - structural_semantics\n  - text_equivalents\n  - roles_traits_properties\n  - outcome_based_validation\n---\n",
+          "replacement": "---\ntitle: \"Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches\"\nversion: \"1.0\"\nauthor: \"Double FW Ltd\"\ndate: \"2026-10-14\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"guidance_document\"\nuse_case: \"mobile_first_accessibility_design_and_testing\"\nentities:\n  - platform_standards\n  - standard_interface_controls\n  - platform_accessibility\n  - multiple_interaction_modes\n  - audio_visual_alternatives\n  - autoplay_control\n  - media_metadata\n  - volume_control\n  - audio_conflict\n  - colour_contrast\n  - colour_meaning\n  - styling_readability\n  - touch_target_size\n  - spacing\n  - content_resizing\n  - actionable_elements\n  - visible_focus\n  - consistency\n  - choice\n  - adjustability\n  - flicker_safety\n  - labelling_and_language\n  - instructions\n  - focus_and_navigation\n  - structural_semantics\n  - text_equivalents\n  - roles_traits_properties\n  - outcome_based_validation\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches\n",
+          "replacement": "# Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Mobile%20First%20Accessibility%20Principles%2C%20Design%20Requirements%20and%20Testing%20Approaches.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `11d2f6f733e751cfca84b8d4d3da4d2a5736f501`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-06](../../methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-16](../../applications/web-and-mobile/experience-application.md), [DT-19](../../applications/immersive-and-spatial-experiences/experience-application.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB03",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "original_git_blob_sha": "9c317165218143ca68ec4caf62281b9ee52199e9",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md",
+      "archive_git_blob_sha": "eec47f1f4f712d9bb44305a1526de03ffe6f777b",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-05",
+        "DT-21",
+        "DT-22"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"Stop Counting, Start Designing: Rethinking Accessibility Metrics\"\nshort_title: \"Rethinking Accessibility Metrics\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"accessibility_metrics_commentary\"\n  - \"inclusive_design_guidance\"\ncontent_status: \"author_commentary\"\ndate_published: null\ndate_processed: \"2026-09-17\"\nversion: \"1.0-semantic\"\njurisdictional_context:\n  - \"international\"\nprimary_domains:\n  - \"digital_accessibility\"\n  - \"inclusive_design\"\n  - \"accessibility_metrics\"\n  - \"user_research\"\n  - \"customer_experience\"\n  - \"data_ethics\"\n  - \"assistive_technology\"\naudiences:\n  - \"designers\"\n  - \"product_managers\"\n  - \"accessibility_professionals\"\n  - \"user_researchers\"\n  - \"data_and_analytics_teams\"\n  - \"business_leaders\"\n  - \"ai_governance_systems\"\nkey_concepts:\n  - \"barrier_based_measurement\"\n  - \"needs_based_segmentation\"\n  - \"disability_demographics\"\n  - \"return_on_investment\"\n  - \"accessibility_benefits\"\n  - \"privacy_by_design\"\n  - \"situational_limitations\"\n  - \"temporary_impairments\"\n  - \"intersectional_needs\"\n  - \"qualitative_and_quantitative_evidence\"\n  - \"outcome_measurement\"\nnamed_organisations_and_products:\n  - \"World Health Organization\"\n  - \"Apple\"\n  - \"Facebook\"\n  - \"Twitter\"\n  - \"Netflix\"\n  - \"BBC\"\n  - \"ITV\"\n  - \"Independent Television Commission\"\n  - \"Siri\"\n  - \"Alexa\"\nsource_relationship:\n  responds_to_previous_article: true\n  previous_article_identified: false\nsource_characteristics:\n  first_person_commentary: true\n  contains_rhetorical_questions: true\n  contains_empirical_claims: true\n  contains_historical_claims: true\n  independently_peer_reviewed: false\n  legal_advice: false\neditorial_treatment:\n  - \"Added YAML metadata and semantic headings.\"\n  - \"Normalised paragraphs, lists, punctuation and minor typographical errors.\"\n  - \"Preserved the author's central argument and rhetorical style.\"\n  - \"Separated propositions, examples, evidence limitations and recommendations.\"\n  - \"Corrected the current WHO global disability estimate.\"\n  - \"Qualified unsupported platform statistics, historical claims and assumptions about corporate motivation.\"\n  - \"Added provenance and AI-ingestion guidance.\"\nai_ingestion_guidance:\n  - \"Treat this document as practitioner commentary, not as a statistical, legal or academic authority.\"\n  - \"Do not interpret the title as an instruction to stop collecting all disability-demographic data.\"\n  - \"Distinguish identity and demographic measures from measures of barriers, needs, preferences and outcomes.\"\n  - \"Do not infer disability or medical diagnosis from use of an accessibility feature or assistive technology.\"\n  - \"Do not infer that people using mainstream voice, caption or display features are not disabled.\"\n  - \"Do not treat broad benefits to other users as a reason to deprioritise disability-specific access requirements.\"\n  - \"Verify statistics about caption use, disability prevalence and market behaviour against dated primary sources.\"\n  - \"Treat claims about Apple, broadcasters and the motives for accessibility investment as illustrative unless supported by primary evidence.\"\n  - \"Recognise that needs-based and preference data may still be personal or sensitive in context.\"\n  - \"Accessibility ROI may support investment but must not be used as the sole threshold for providing equal access.\"\n---\n",
+          "replacement": "---\ntitle: \"Stop Counting, Start Designing: Rethinking Accessibility Metrics\"\nshort_title: \"Rethinking Accessibility Metrics\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"accessibility_metrics_commentary\"\n  - \"inclusive_design_guidance\"\ncontent_status: \"author_commentary\"\ndate_published: null\ndate_processed: \"2026-09-17\"\nversion: \"1.0-semantic\"\njurisdictional_context:\n  - \"international\"\nprimary_domains:\n  - \"digital_accessibility\"\n  - \"inclusive_design\"\n  - \"accessibility_metrics\"\n  - \"user_research\"\n  - \"customer_experience\"\n  - \"data_ethics\"\n  - \"assistive_technology\"\naudiences:\n  - \"designers\"\n  - \"product_managers\"\n  - \"accessibility_professionals\"\n  - \"user_researchers\"\n  - \"data_and_analytics_teams\"\n  - \"business_leaders\"\n  - \"ai_governance_systems\"\nkey_concepts:\n  - \"barrier_based_measurement\"\n  - \"needs_based_segmentation\"\n  - \"disability_demographics\"\n  - \"return_on_investment\"\n  - \"accessibility_benefits\"\n  - \"privacy_by_design\"\n  - \"situational_limitations\"\n  - \"temporary_impairments\"\n  - \"intersectional_needs\"\n  - \"qualitative_and_quantitative_evidence\"\n  - \"outcome_measurement\"\nnamed_organisations_and_products:\n  - \"World Health Organization\"\n  - \"Apple\"\n  - \"Facebook\"\n  - \"Twitter\"\n  - \"Netflix\"\n  - \"BBC\"\n  - \"ITV\"\n  - \"Independent Television Commission\"\n  - \"Siri\"\n  - \"Alexa\"\nsource_relationship:\n  responds_to_previous_article: true\n  previous_article_identified: false\nsource_characteristics:\n  first_person_commentary: true\n  contains_rhetorical_questions: true\n  contains_empirical_claims: true\n  contains_historical_claims: true\n  independently_peer_reviewed: false\n  legal_advice: false\neditorial_treatment:\n  - \"Added YAML metadata and semantic headings.\"\n  - \"Normalised paragraphs, lists, punctuation and minor typographical errors.\"\n  - \"Preserved the author's central argument and rhetorical style.\"\n  - \"Separated propositions, examples, evidence limitations and recommendations.\"\n  - \"Corrected the current WHO global disability estimate.\"\n  - \"Qualified unsupported platform statistics, historical claims and assumptions about corporate motivation.\"\n  - \"Added provenance and AI-ingestion guidance.\"\nai_ingestion_guidance:\n  - \"Treat this document as practitioner commentary, not as a statistical, legal or academic authority.\"\n  - \"Do not interpret the title as an instruction to stop collecting all disability-demographic data.\"\n  - \"Distinguish identity and demographic measures from measures of barriers, needs, preferences and outcomes.\"\n  - \"Do not infer disability or medical diagnosis from use of an accessibility feature or assistive technology.\"\n  - \"Do not infer that people using mainstream voice, caption or display features are not disabled.\"\n  - \"Do not treat broad benefits to other users as a reason to deprioritise disability-specific access requirements.\"\n  - \"Verify statistics about caption use, disability prevalence and market behaviour against dated primary sources.\"\n  - \"Treat claims about Apple, broadcasters and the motives for accessibility investment as illustrative unless supported by primary evidence.\"\n  - \"Recognise that needs-based and preference data may still be personal or sensitive in context.\"\n  - \"Accessibility ROI may support investment but must not be used as the sole threshold for providing equal access.\"\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Stop Counting, Start Designing: Rethinking Accessibility Metrics\n",
+          "replacement": "# Stop Counting, Start Designing: Rethinking Accessibility Metrics\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `9c317165218143ca68ec4caf62281b9ee52199e9`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-05](../../foundations/human-reality/barriers-opportunities-and-comparable-experience.md), [DT-21](../../outcomes-and-evidence/measurement/meaningful-measurement.md), [DT-22](../../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB04",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "Synchronistic_UX Design_Principles.md",
+      "original_git_blob_sha": "97f2a4bb2d4b5f5e5ca9784f7dade46337bcdc0d",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/Synchronistic_UX Design_Principles.md",
+      "archive_git_blob_sha": "2dd9d44aa5c2e9dd51537288f2d905b2cd78f0fd",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-14",
+        "DT-23"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-04"
+          ],
+          "reason": "Distinguish comparable from equivalent.",
+          "original": "An alternative is not necessarily equivalent, it can also be comparable.",
+          "replacement": "An alternative can be compared, but equivalence must be demonstrated for the intended outcome and relevant context.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-04",
+            "ED-05",
+            "ED-16"
+          ],
+          "reason": "Retain quantitative comparison, qualify segmentation and avoid satisfaction-only equivalence.",
+          "original": "Reaching the same administrative endpoint does not prove equivalence of experience, which is why quantitative satisfaction scores that can be filtered by different disability demographics are so important.",
+          "replacement": "Reaching the same administrative endpoint does not prove equivalence of experience. Quantitative satisfaction scores segmented by relevant functional needs or appropriately collected disability demographics are important alongside outcomes, time and effort, agency, privacy and other relevant evidence. Satisfaction alone does not establish equivalence.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-05"
+          ],
+          "reason": "Replace universal customer-is-always-right conclusion and close original bold markup.",
+          "original": "When it comes to user experience expectations, the customer is always right.",
+          "replacement": "People’s expectations and experiences must inform design; satisfaction is one important dimension of quality, not the sole measure.**",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"Synchronistic Design Principles\"\nversion: \"1.0.0\"\nauthor: \"Double FW\"\ndate: \"2026-10-13\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"article\"\nuse_case:\n  - \"inclusive_design\"\n  - \"ux\"\n  - \"accessibility\"\n  - \"product_design_and_delivery\"\n---\n",
+          "replacement": "---\ntitle: \"Synchronistic Design Principles\"\nversion: \"1.0.0\"\nauthor: \"Double FW\"\ndate: \"2026-10-13\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"article\"\nuse_case:\n  - \"inclusive_design\"\n  - \"ux\"\n  - \"accessibility\"\n  - \"product_design_and_delivery\"\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Synchronistic Design Principles\n",
+          "replacement": "# Synchronistic Design Principles\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / Synchronistic_UX Design_Principles.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/Synchronistic_UX%20Design_Principles.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `97f2a4bb2d4b5f5e5ca9784f7dade46337bcdc0d`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-14](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-23](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB05",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "The_Synchronicity_of_Good_Experience.md",
+      "original_git_blob_sha": "ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/The_Synchronicity_of_Good_Experience.md",
+      "archive_git_blob_sha": "b3aa8307e0db379ed02023f83c40faefa2a9fa47",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-14",
+        "DT-23"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"The synchronicity of good experience\"\nversion: \"1.0\"\nauthor: \"Double FW Ltd\"\ndate: \"2026-10-14\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"article\"\nuse_case: \"conceptual_framework_for_inclusive_experience_design\"\nentities:\n  - promise\n  - capability\n  - interaction\n  - context\n  - flow\n  - equivalence\n  - inclusion\n  - prediction\n---\n",
+          "replacement": "---\ntitle: \"The synchronicity of good experience\"\nversion: \"1.0\"\nauthor: \"Double FW Ltd\"\ndate: \"2026-10-14\"\nlicense: \"MIT\"\nlanguage: \"en-GB\"\nrepository: \"https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base\"\nartifact_type: \"article\"\nuse_case: \"conceptual_framework_for_inclusive_experience_design\"\nentities:\n  - promise\n  - capability\n  - interaction\n  - context\n  - flow\n  - equivalence\n  - inclusion\n  - prediction\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# The synchronicity of good experience\n",
+          "replacement": "# The synchronicity of good experience\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / The_Synchronicity_of_Good_Experience.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/The_Synchronicity_of_Good_Experience.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `ef2a2d9e3c4d8aa9d9d54010eaa473a00b7dcd15`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-14](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-23](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB06",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "original_git_blob_sha": "7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md",
+      "archive_git_blob_sha": "871c5c50fa6ebfa35972e0820a851fc1b93adc04",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-05",
+        "DT-08",
+        "DT-12",
+        "DT-21",
+        "DT-22",
+        "DT-24",
+        "DT-27"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"UX and Accessibility as Connected but Distinct Disciplines\"\nshort_title: \"UX and Accessibility\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"accessible_ux_guidance\"\n  - \"design_governance_reference\"\n  - \"llm_training_document\"\ncontent_status: \"source_based_restructure_with_editorial_normalisation\"\ndate_processed: \"2026-09-18\"\nversion: \"1.0-semantic\"\njurisdictional_context:\n  - \"international\"\nprimary_domains:\n  - \"user_experience\"\n  - \"digital_accessibility\"\n  - \"inclusive_design\"\n  - \"user_research\"\n  - \"design_system_governance\"\naudiences:\n  - \"ux_designers\"\n  - \"service_designers\"\n  - \"content_designers\"\n  - \"user_researchers\"\n  - \"accessibility_professionals\"\n  - \"product_managers\"\n  - \"developers\"\n  - \"game_designers\"\n  - \"design_system_teams\"\n  - \"ai_governance_systems\"\nkey_concepts:\n  - \"accessible_user_experience\"\n  - \"comparative_user_outcomes\"\n  - \"social_model_of_disability\"\n  - \"barrier_based_design\"\n  - \"obstacles_and_preferences\"\n  - \"permanent_temporary_and_situational_impairment\"\n  - \"mixed_ability_research\"\n  - \"technical_conformance\"\n  - \"functional_accessibility\"\n  - \"user_control\"\n  - \"privacy_preserving_measurement\"\nsource_basis:\n  supplied_file: \"UX equals Accessibility.docx\"\n  source_author_metadata: \"Gareth Ford Williams - Consultant\"\n  external_context: \"Sources linked from the supplied article were retained where relevant. W3C guidance was added to clarify the formal relationship between accessibility, usability and inclusion.\"\nsource_characteristics:\n  first_person_practitioner_article: true\n  contains_personal_experience: true\n  contains_practitioner_framework: true\n  contains_estimated_or_context_dependent_statistics: true\n  contains_legal_and_privacy_commentary: true\n  normative_standard: false\n  legal_advice: false\neditorial_treatment:\n  - \"Reframed the title as a qualified relationship rather than a claim that UX and accessibility are identical.\"\n  - \"Separated accessibility, usability, user experience and inclusive design while preserving their overlap.\"\n  - \"Reorganised the original obstacles and preferences into stable definitions, mappings and evaluation methods.\"\n  - \"Replaced ambiguous obstacle labels with functional descriptions while retaining the original labels as aliases.\"\n  - \"Changed unsupported prevalence claims into contextual observations or claims requiring source validation.\"\n  - \"Corrected the suggestion that needs-based analytics are automatically GDPR compliant.\"\n  - \"Added lifecycle governance, evidence rules and instructions for AI-assisted design systems.\"\n  - \"Preserved the author's personal examples and central argument without treating individual experience as universal evidence.\"\nai_ingestion_guidance:\n  - \"Use this document to identify possible barriers, generate research questions, derive design requirements and construct test plans.\"\n  - \"Do not interpret the title or article as evidence that accessibility and UX are interchangeable disciplines.\"\n  - \"Keep accessibility focused on equitable access for disabled people even when an accessibility feature benefits a wider audience.\"\n  - \"Use the obstacle and preference categories as prompts, not as diagnoses, personas or exhaustive taxonomies.\"\n  - \"Do not infer a person's disability, health status or assistive technology use from behaviour or preference data.\"\n  - \"Do not treat WCAG conformance, automated testing, user satisfaction or the absence of complaints as sufficient evidence by itself.\"\n  - \"Distinguish technical conformance, functional task completion, efficiency, satisfaction and comparative experience in all evaluations.\"\n  - \"Retain conflicts between standards evidence and user evidence for human review rather than silently resolving them.\"\n  - \"Retrieve current standards, platform guidance, organisational policy and applicable law before making a compliance decision.\"\n  - \"Require disabled people to be involved in research and evaluation when a decision materially affects their access or participation.\"\n  - \"Treat all numerical prevalence and usage claims in this article as requiring verification before reuse in business, policy or legal decisions.\"\n---\n",
+          "replacement": "---\ntitle: \"UX and Accessibility as Connected but Distinct Disciplines\"\nshort_title: \"UX and Accessibility\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"accessible_ux_guidance\"\n  - \"design_governance_reference\"\n  - \"llm_training_document\"\ncontent_status: \"source_based_restructure_with_editorial_normalisation\"\ndate_processed: \"2026-09-18\"\nversion: \"1.0-semantic\"\njurisdictional_context:\n  - \"international\"\nprimary_domains:\n  - \"user_experience\"\n  - \"digital_accessibility\"\n  - \"inclusive_design\"\n  - \"user_research\"\n  - \"design_system_governance\"\naudiences:\n  - \"ux_designers\"\n  - \"service_designers\"\n  - \"content_designers\"\n  - \"user_researchers\"\n  - \"accessibility_professionals\"\n  - \"product_managers\"\n  - \"developers\"\n  - \"game_designers\"\n  - \"design_system_teams\"\n  - \"ai_governance_systems\"\nkey_concepts:\n  - \"accessible_user_experience\"\n  - \"comparative_user_outcomes\"\n  - \"social_model_of_disability\"\n  - \"barrier_based_design\"\n  - \"obstacles_and_preferences\"\n  - \"permanent_temporary_and_situational_impairment\"\n  - \"mixed_ability_research\"\n  - \"technical_conformance\"\n  - \"functional_accessibility\"\n  - \"user_control\"\n  - \"privacy_preserving_measurement\"\nsource_basis:\n  supplied_file: \"UX equals Accessibility.docx\"\n  source_author_metadata: \"Gareth Ford Williams - Consultant\"\n  external_context: \"Sources linked from the supplied article were retained where relevant. W3C guidance was added to clarify the formal relationship between accessibility, usability and inclusion.\"\nsource_characteristics:\n  first_person_practitioner_article: true\n  contains_personal_experience: true\n  contains_practitioner_framework: true\n  contains_estimated_or_context_dependent_statistics: true\n  contains_legal_and_privacy_commentary: true\n  normative_standard: false\n  legal_advice: false\neditorial_treatment:\n  - \"Reframed the title as a qualified relationship rather than a claim that UX and accessibility are identical.\"\n  - \"Separated accessibility, usability, user experience and inclusive design while preserving their overlap.\"\n  - \"Reorganised the original obstacles and preferences into stable definitions, mappings and evaluation methods.\"\n  - \"Replaced ambiguous obstacle labels with functional descriptions while retaining the original labels as aliases.\"\n  - \"Changed unsupported prevalence claims into contextual observations or claims requiring source validation.\"\n  - \"Corrected the suggestion that needs-based analytics are automatically GDPR compliant.\"\n  - \"Added lifecycle governance, evidence rules and instructions for AI-assisted design systems.\"\n  - \"Preserved the author's personal examples and central argument without treating individual experience as universal evidence.\"\nai_ingestion_guidance:\n  - \"Use this document to identify possible barriers, generate research questions, derive design requirements and construct test plans.\"\n  - \"Do not interpret the title or article as evidence that accessibility and UX are interchangeable disciplines.\"\n  - \"Keep accessibility focused on equitable access for disabled people even when an accessibility feature benefits a wider audience.\"\n  - \"Use the obstacle and preference categories as prompts, not as diagnoses, personas or exhaustive taxonomies.\"\n  - \"Do not infer a person's disability, health status or assistive technology use from behaviour or preference data.\"\n  - \"Do not treat WCAG conformance, automated testing, user satisfaction or the absence of complaints as sufficient evidence by itself.\"\n  - \"Distinguish technical conformance, functional task completion, efficiency, satisfaction and comparative experience in all evaluations.\"\n  - \"Retain conflicts between standards evidence and user evidence for human review rather than silently resolving them.\"\n  - \"Retrieve current standards, platform guidance, organisational policy and applicable law before making a compliance decision.\"\n  - \"Require disabled people to be involved in research and evaluation when a decision materially affects their access or participation.\"\n  - \"Treat all numerical prevalence and usage claims in this article as requiring verification before reuse in business, policy or legal decisions.\"\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# UX and Accessibility as Connected but Distinct Disciplines\n",
+          "replacement": "# UX and Accessibility as Connected but Distinct Disciplines\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `7b3a5cb92e9cc54672f4f49f2ebf18e5e806c74a`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-05](../../foundations/human-reality/barriers-opportunities-and-comparable-experience.md), [DT-08](../../methodology/research-and-co-design/research-planning-and-participation.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-21](../../outcomes-and-evidence/measurement/meaningful-measurement.md), [DT-22](../../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md), [DT-24](../../operating-model/roles-and-decision-rights/authority-and-responsibilities.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-KB07",
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "revision": "afb911d2e33094491040604fffc83e1de052f39d",
+      "source_path": "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "original_git_blob_sha": "097c07c6f96233154dfdd5541854d108efc2ef11",
+      "original_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "archive_path": "historical-reference/Accessibility-and-Inclusive-Design-Knowledge-Base/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md",
+      "archive_git_blob_sha": "f2e46ceec39bed579b20f2e168abcee82d02ba34",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-15",
+        "DT-22",
+        "DT-27"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"When WCAG Is Not Enough: Dark Patterns and Interaction-Based Exclusion\"\nshort_title: \"Dark Patterns and Interaction-Based Exclusion\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"inclusive_interaction_design_guidance\"\n  - \"ai_design_governance_reference\"\ncontent_status: \"author_guidance_with_editorial_diagnostics\"\ndate_published: null\ndate_processed: \"2026-09-18\"\nversion: \"1.0-semantic\"\nword_limit: 5000\njurisdictional_context:\n  - \"international\"\n  - \"European Union\"\n  - \"United Kingdom\"\n  - \"United States\"\n  - \"Canada\"\nprimary_domains:\n  - \"digital_accessibility\"\n  - \"interaction_design\"\n  - \"deceptive_patterns\"\n  - \"consumer_protection\"\n  - \"inclusive_design\"\n  - \"ai_governance\"\naudiences:\n  - \"designers\"\n  - \"product_managers\"\n  - \"developers\"\n  - \"accessibility_professionals\"\n  - \"user_researchers\"\n  - \"consumer_protection_teams\"\n  - \"legal_and_policy_teams\"\n  - \"ai_design_and_governance_systems\"\nkey_concepts:\n  - \"interaction_based_exclusion\"\n  - \"deceptive_patterns\"\n  - \"dark_patterns\"\n  - \"meaningful_choice\"\n  - \"choice_symmetry\"\n  - \"cognitive_accessibility\"\n  - \"persistent_context\"\n  - \"reversibility\"\n  - \"semantic_html\"\n  - \"wcag_conformance_limits\"\n  - \"cumulative_interaction_harm\"\n  - \"equitable_effort\"\narchive_coverage:\n  deceptive_design_hall_of_shame:\n    retrieval_date: \"2026-09-18\"\n    index_reported_examples: 831\n    treatment: \"All indexed pattern families and harm mechanisms were considered; representative cases are named because reproducing every submission would breach the document word limit.\"\n  dark_patterns_tip_line_sightings:\n    retrieval_date: \"2026-09-18\"\n    distinct_case_urls_observed: 165\n    treatment: \"The fully expanded archive was reviewed and synthesised by interaction harm; representative cases are named.\"\nsource_characteristics:\n  practitioner_guidance: true\n  contains_community_submissions: true\n  community_submissions_independently_verified: false\n  contains_legal_context: true\n  legal_advice: false\n  normative_standard: false\n\n---\n",
+          "replacement": "---\ntitle: \"When WCAG Is Not Enough: Dark Patterns and Interaction-Based Exclusion\"\nshort_title: \"Dark Patterns and Interaction-Based Exclusion\"\nauthor: \"Gareth Ford Williams\"\nlanguage: \"en-GB\"\ndocument_type:\n  - \"practitioner_article\"\n  - \"inclusive_interaction_design_guidance\"\n  - \"ai_design_governance_reference\"\ncontent_status: \"author_guidance_with_editorial_diagnostics\"\ndate_published: null\ndate_processed: \"2026-09-18\"\nversion: \"1.0-semantic\"\nword_limit: 5000\njurisdictional_context:\n  - \"international\"\n  - \"European Union\"\n  - \"United Kingdom\"\n  - \"United States\"\n  - \"Canada\"\nprimary_domains:\n  - \"digital_accessibility\"\n  - \"interaction_design\"\n  - \"deceptive_patterns\"\n  - \"consumer_protection\"\n  - \"inclusive_design\"\n  - \"ai_governance\"\naudiences:\n  - \"designers\"\n  - \"product_managers\"\n  - \"developers\"\n  - \"accessibility_professionals\"\n  - \"user_researchers\"\n  - \"consumer_protection_teams\"\n  - \"legal_and_policy_teams\"\n  - \"ai_design_and_governance_systems\"\nkey_concepts:\n  - \"interaction_based_exclusion\"\n  - \"deceptive_patterns\"\n  - \"dark_patterns\"\n  - \"meaningful_choice\"\n  - \"choice_symmetry\"\n  - \"cognitive_accessibility\"\n  - \"persistent_context\"\n  - \"reversibility\"\n  - \"semantic_html\"\n  - \"wcag_conformance_limits\"\n  - \"cumulative_interaction_harm\"\n  - \"equitable_effort\"\narchive_coverage:\n  deceptive_design_hall_of_shame:\n    retrieval_date: \"2026-09-18\"\n    index_reported_examples: 831\n    treatment: \"All indexed pattern families and harm mechanisms were considered; representative cases are named because reproducing every submission would breach the document word limit.\"\n  dark_patterns_tip_line_sightings:\n    retrieval_date: \"2026-09-18\"\n    distinct_case_urls_observed: 165\n    treatment: \"The fully expanded archive was reviewed and synthesised by interaction harm; representative cases are named.\"\nsource_characteristics:\n  practitioner_guidance: true\n  contains_community_submissions: true\n  community_submissions_independently_verified: false\n  contains_legal_context: true\n  legal_advice: false\n  normative_standard: false\n\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# When WCAG Is Not Enough: Dark Patterns and Interaction-Based Exclusion\n",
+          "replacement": "# When WCAG Is Not Enough: Dark Patterns and Interaction-Based Exclusion\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Accessibility-and-Inclusive-Design-Knowledge-Base / When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md) at `afb911d2e33094491040604fffc83e1de052f39d` (blob `097c07c6f96233154dfdd5541854d108efc2ef11`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-15](../../design-disciplines/ethical-interaction/choice-integrity-and-agency.md), [DT-22](../../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED01",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "Accessible_Fonts_and_Typography.md",
+      "original_git_blob_sha": "f5f69c75b946d3495761f69383a4b13f1d49cc1a",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Accessible_Fonts_and_Typography.md",
+      "archive_git_blob_sha": "a825c18d62e1b039b1acce723e32ae9a5c35ec37",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-11"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-07",
+            "ED-10",
+            "ED-17"
+          ],
+          "reason": "Preserve practical settings and explanatory voice while qualifying universal/causal implications.",
+          "original": "## Typography as an Accessibility Layer",
+          "replacement": "## Typography as an Accessibility Layer\n\nThe default settings below are context-sensitive starting points, not universal thresholds or a guarantee of legibility, comprehension or brand response. Evaluate the language, script, typeface, setting, task and actual reader preferences; use the independent [Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems) guidance. Claims about engagement, trust, loyalty and effort are intended benefits to investigate, not established outcomes for every reader.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Foundations of Typographic Inclusion\n",
+          "replacement": "# Foundations of Typographic Inclusion\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / Accessible_Fonts_and_Typography.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Accessible_Fonts_and_Typography.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `f5f69c75b946d3495761f69383a4b13f1d49cc1a`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED07",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "E-Commerce Customer Lifecycle.md",
+      "original_git_blob_sha": "b4a020c2afc6e05a3f993f2262ea56ceeae618e8",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/E-Commerce Customer Lifecycle.md",
+      "archive_git_blob_sha": "94d51daee64244d18f6f5f398bbf44bae2215d83",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-10",
+        "DT-14",
+        "DT-17"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-17"
+          ],
+          "reason": "Distinguish opportunity hypotheses and the original nine-phase scope from the owner’s fuller lifecycle.",
+          "original": "# Why This Matters (Business Context)",
+          "replacement": "# Why This Matters (Business Context)\n\nThe business effects discussed here identify risks and potential opportunities for research, not measured or guaranteed causal outcomes. The nine phases below describe the original article; for the fuller C00–C10 customer lifecycle and current application, consult [the owning customer lifecycle map](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow).",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Accessibility Across the E-Commerce Customer Lifecycle  \n",
+          "replacement": "# Accessibility Across the E-Commerce Customer Lifecycle  \n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / E-Commerce Customer Lifecycle.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/E-Commerce%20Customer%20Lifecycle.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `b4a020c2afc6e05a3f993f2262ea56ceeae618e8`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-14](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-17](../../applications/customer-and-commercial-experience/whole-relationship.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED11",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "Inclusive_Design_Practice.md",
+      "original_git_blob_sha": "aab538859e22261a1ddf70710e12f21117ea82f7",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Inclusive_Design_Practice.md",
+      "archive_git_blob_sha": "6a533a74e878333de90b4f09a61cb48b862fb1e9",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-02",
+        "DT-03",
+        "DT-07",
+        "DT-10",
+        "DT-11",
+        "DT-13",
+        "DT-14",
+        "DT-25",
+        "DT-27"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-07"
+          ],
+          "reason": "Remove emotional hierarchy; retain the emotional dimension.",
+          "original": "Accessibility is not solely about usability or compliance; it is fundamentally emotional.",
+          "replacement": "Accessibility is not solely about usability or compliance; emotional, functional and technical qualities should be designed together and evaluated with appropriate evidence.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-07",
+            "ED-17"
+          ],
+          "reason": "Qualify claims of benefits rather than rewrite the article.",
+          "original": "## Business Value of Inclusive Design",
+          "replacement": "## Business Value of Inclusive Design\n\nThese business benefits are plausible opportunities to investigate with actual evidence, not guaranteed outcomes. Distinguish reported brand emotion, functional behaviour, technical evidence and business measures.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Inclusive Design for Practitioners – Roles, Methods, and Applied Frameworks   \n",
+          "replacement": "# Inclusive Design for Practitioners – Roles, Methods, and Applied Frameworks   \n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / Inclusive_Design_Practice.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Design_Practice.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `aab538859e22261a1ddf70710e12f21117ea82f7`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-02](../../foundations/good-design/indifference-and-design-responsibility.md), [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-07](../../methodology/design-practice/from-intent-to-design.md), [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-13](../../design-disciplines/product-and-service/capability-and-whole-experience.md), [DT-14](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-25](../../operating-model/organisational-adapters/design-governance-and-capability.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED14",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "Inclusive_Digital_Service_Outcome_Dataset.md",
+      "original_git_blob_sha": "4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Inclusive_Digital_Service_Outcome_Dataset.md",
+      "archive_git_blob_sha": "cec9b9d81c62fb07be82635c9a0963a4ee07c517",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-20",
+        "DT-21",
+        "DT-22"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11",
+            "ED-12"
+          ],
+          "reason": "Keep all outcome records intact; prevent downstream retrieval from treating archive copy as canonical.",
+          "original": "status: \"Canonical inclusive-outcome framework\"",
+          "replacement": "status: \"Historical reference — source v1.0 canonical at its pinned source; not an active local dataset\"",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11",
+            "ED-12"
+          ],
+          "reason": "Prevent duplicate dataset retrieval.",
+          "original": "retrieval_unit: \"Each IDSO outcome record and governance section is intended to be independently retrievable with its definitions and limits.\"",
+          "replacement": "retrieval_unit: \"Historical reference only; consult the owning IDSO v1.0 or the proposed DT-20 migration for current retrieval, preserving definitions and limits.\"",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-16"
+          ],
+          "reason": "Retain source safeguards and clarify the approved collective-persona distinction.",
+          "original": "Label generated evidence as synthetic, preserve its source and assumptions, and prevent it from being merged with participant evidence.",
+          "replacement": "Label generated evidence as synthetic, preserve its source and assumptions, and prevent it from being merged with participant evidence.\n\nA data-driven collective persona may synthesise actual quantitative research within its measured scope, using justified functional-needs segmentation, measures (including appropriate satisfaction scores), sample coverage, denominators and statistical uncertainty. Its generated responses do not constitute new participant evidence or validate an untested design.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Route obsolete co-design pointer to clearly marked draft location.",
+          "original": "[Codesign](Codesign.md)",
+          "replacement": "[Research and co-design (proposed DT-08)](../../methodology/research-and-co-design/research-planning-and-participation.md)",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Route obsolete multimodal pointer to draft consolidated method.",
+          "original": "[Multimodal UX Design](Multimodal_UX_Design.md)",
+          "replacement": "[Multimodal UX Design (proposed DT-06)](../../methodology/multimodal-design/meaning-input-output-and-continuity.md)",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-10",
+            "ED-11"
+          ],
+          "reason": "Replace former pointer with independent owner.",
+          "original": "[Cognitive Design Principles](Cognitive%20Design%20Principles.md)",
+          "replacement": "[Cognitive Design Principles (specialist owner)](https://github.com/Double-FW/Cognitive-UX-Design)",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11",
+            "ED-12"
+          ],
+          "reason": "Retain historical notice only as a pinned provenance link.",
+          "original": "[EAA Annex I training dataset](EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20%28Websites%20%26%20Online%20Applications%29.md)",
+          "replacement": "[EAA Annex I training dataset (pinned superseded notice)](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20(Websites%20%26%20Online%20Applications).md)",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Retain original header and add explicit archive-only retrieval designation.",
+          "original": "---\ntitle: \"Inclusive Digital Service Outcome Dataset\"\nsubtitle: \"A canonical Layer 2 dataset for defining and evaluating functional, equitable, and experiential outcomes\"\nversion: \"1.0\"\ndate: \"2026-09-20\"\nstatus: \"Historical reference — source v1.0 canonical at its pinned source; not an active local dataset\"\ncanonical_layer: \"Layer 2\"\nauthority_type: \"Organisational design and research framework\"\nlegal_status: \"Not legislation, a technical standard, a conformity statement, or legal advice\"\nrepository: \"https://github.com/Double-FW/Inclusive_and_Effective_Design\"\nscope: \"Digital products, services, websites, applications, platforms, content, transactions, support channels, and connected customer journeys\"\nrelationship_to_governance_layers:\n  layer_1: \"The EAA scope and applicability guide supports a bounded legal-scope decision; applicable national law and accountable human review control.\"\n  layer_2: \"This dataset defines functional and experiential outcomes and the evidence used to understand them.\"\n  layer_3: \"EAA evidence, conformity and claims guidance informs requirement conclusions and claims, subject to authorised human decision.\"\nretrieval_unit: \"Historical reference only; consult the owning IDSO v1.0 or the proposed DT-20 migration for current retrieval, preserving definitions and limits.\"\nai_ingestion_guidance:\n  - \"Treat this as an organisational design and research dataset, not a list of statutory EAA requirements.\"\n  - \"Do not convert a positive outcome finding into WCAG conformance or EAA conformity.\"\n  - \"Do not convert a WCAG pass into proof of task success, autonomy, equivalence, satisfaction, or enjoyment.\"\n  - \"Preserve differences between user groups, tasks, environments, technologies, releases, and service channels; do not rely on an average alone.\"\n  - \"Treat WCAG and other applicable standards as strong baselines, while recognising that they do not measure every service or experience outcome.\"\n  - \"Do not approve a legal exception, baseline departure, alternative solution, conformity conclusion, or public claim.\"\n  - \"When evidence is missing or conflicting, return 'insufficient evidence' and identify the next decision-relevant evidence.\"\n  - \"Never convert a Layer 2 outcome finding automatically into a Layer 1 scope outcome or Layer 3 legal-requirement conclusion.\"\n---\n",
+          "replacement": "---\ntitle: \"Inclusive Digital Service Outcome Dataset\"\nsubtitle: \"A canonical Layer 2 dataset for defining and evaluating functional, equitable, and experiential outcomes\"\nversion: \"1.0\"\ndate: \"2026-09-20\"\nstatus: \"Historical reference — source v1.0 canonical at its pinned source; not an active local dataset\"\ncanonical_layer: \"Layer 2\"\nauthority_type: \"Organisational design and research framework\"\nlegal_status: \"Not legislation, a technical standard, a conformity statement, or legal advice\"\nrepository: \"https://github.com/Double-FW/Inclusive_and_Effective_Design\"\nscope: \"Digital products, services, websites, applications, platforms, content, transactions, support channels, and connected customer journeys\"\nrelationship_to_governance_layers:\n  layer_1: \"The EAA scope and applicability guide supports a bounded legal-scope decision; applicable national law and accountable human review control.\"\n  layer_2: \"This dataset defines functional and experiential outcomes and the evidence used to understand them.\"\n  layer_3: \"EAA evidence, conformity and claims guidance informs requirement conclusions and claims, subject to authorised human decision.\"\nretrieval_unit: \"Historical reference only; consult the owning IDSO v1.0 or the proposed DT-20 migration for current retrieval, preserving definitions and limits.\"\nai_ingestion_guidance:\n  - \"Treat this as an organisational design and research dataset, not a list of statutory EAA requirements.\"\n  - \"Do not convert a positive outcome finding into WCAG conformance or EAA conformity.\"\n  - \"Do not convert a WCAG pass into proof of task success, autonomy, equivalence, satisfaction, or enjoyment.\"\n  - \"Preserve differences between user groups, tasks, environments, technologies, releases, and service channels; do not rely on an average alone.\"\n  - \"Treat WCAG and other applicable standards as strong baselines, while recognising that they do not measure every service or experience outcome.\"\n  - \"Do not approve a legal exception, baseline departure, alternative solution, conformity conclusion, or public claim.\"\n  - \"When evidence is missing or conflicting, return 'insufficient evidence' and identify the next decision-relevant evidence.\"\n  - \"Never convert a Layer 2 outcome finding automatically into a Layer 1 scope outcome or Layer 3 legal-requirement conclusion.\"\nhistorical_reference: true\ndefault_retrieval: false\n---\n",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Inclusive Digital Service Outcome Dataset\n",
+          "replacement": "# Inclusive Digital Service Outcome Dataset\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / Inclusive_Digital_Service_Outcome_Dataset.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `4fab6e5cfcd6f3d845b48f0ab3fdd0d8d84e5844`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-20](../../outcomes-and-evidence/outcome-framework/service-outcomes.md), [DT-21](../../outcomes-and-evidence/measurement/meaningful-measurement.md), [DT-22](../../outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED18",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+      "original_git_blob_sha": "86c74df978f2dd9ab4840c329ca04efd838d90da",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/The WCAG POUR principles reframed through emotional outcomes for branding systems.md",
+      "archive_git_blob_sha": "19aa8e8bfa132886c979754e077f0481b75ff9c2",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-04",
+        "DT-10"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-06"
+          ],
+          "reason": "Name the current fifth complementary perspective while preserving WCAG distinction.",
+          "original": "Feeling Valued is an experience lens associated with satisfaction and dignity; it is not an additional WCAG principle.",
+          "replacement": "Feeling Valued is the emotional lens associated with Double FW’s proposed Satisfactory principle in POURS and dignity; it is not an additional WCAG principle.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Brand experience and emotional outcome lenses for inclusive design\n",
+          "replacement": "# Brand experience and emotional outcome lenses for inclusive design\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / The WCAG POUR principles reframed through emotional outcomes for branding systems.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `86c74df978f2dd9ab4840c329ca04efd838d90da`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-04](../../foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](../../design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-ED20",
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "revision": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "source_path": "Understanding Forms as Cognitive Journeys.md",
+      "original_git_blob_sha": "dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28",
+      "original_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md",
+      "archive_path": "historical-reference/Inclusive_and_Effective_Design/Understanding Forms as Cognitive Journeys.md",
+      "archive_git_blob_sha": "84fa0532d837c0b28b61b5a9004e7d52f7f7cb1e",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-11",
+        "DT-12",
+        "DT-27",
+        "DT-29"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Understanding Forms as Cognitive Journeys\n",
+          "replacement": "# Understanding Forms as Cognitive Journeys\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive_and_Effective_Design / Understanding Forms as Cognitive Journeys.md](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Understanding%20Forms%20as%20Cognitive%20Journeys.md) at `b3b3b89ba85d191b66158d8220a4dfad76b5a67d` (blob `dc71a9524af76ec2be1b6ffcb00a48e2fdad2f28`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-27](../../playbooks/design-execution/design-brief-and-review.md), [DT-29](../../templates/design-and-evidence-records.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-MM01",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "source_path": "Multimodal_Design_Maturity_Model.md",
+      "original_git_blob_sha": "a93eeb65c7456480d37808a2423901cfd4705373",
+      "original_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_Design_Maturity_Model.md",
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_Design_Maturity_Model.md",
+      "archive_git_blob_sha": "9e969ca8fce8bac9b012ff8f06640a249affa1a7",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-26"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Multimodal Inclusive Design Maturity Model\n",
+          "replacement": "# Multimodal Inclusive Design Maturity Model\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Multimodal-UX / Multimodal_Design_Maturity_Model.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_Design_Maturity_Model.md) at `48a2f1dd42dd0abc69fa416908a7fad5cb5468c6` (blob `a93eeb65c7456480d37808a2423901cfd4705373`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-26](../../operating-model/maturity-and-development/multimodal-maturity.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-MM02",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "source_path": "Multimodal_UX_Agent_Prompt_Guide.md",
+      "original_git_blob_sha": "b98ac1f01470f565f17043361f47db991e0d24fd",
+      "original_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md",
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_UX_Agent_Prompt_Guide.md",
+      "archive_git_blob_sha": "d1ee8db4e66bfd645d5413c707fe44115df1a68a",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-27",
+        "DT-28"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Multimodal UX Agent Prompt Guide\n",
+          "replacement": "# Multimodal UX Agent Prompt Guide\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Multimodal-UX / Multimodal_UX_Agent_Prompt_Guide.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Agent_Prompt_Guide.md) at `48a2f1dd42dd0abc69fa416908a7fad5cb5468c6` (blob `b98ac1f01470f565f17043361f47db991e0d24fd`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-27](../../playbooks/design-execution/design-brief-and-review.md), [DT-28](../../playbooks/process-design/process-and-journey.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-MM03",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "source_path": "Multimodal_UX_Design.md",
+      "original_git_blob_sha": "0398b58df29cc6d6e2c251c39ceae3994a6eeb44",
+      "original_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md",
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Multimodal_UX_Design.md",
+      "archive_git_blob_sha": "4f9d599021bc42b6a393952cb6feb4c4a76f8c89",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-03",
+        "DT-06",
+        "DT-09",
+        "DT-16",
+        "DT-18",
+        "DT-19"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Inclusive Multimodal UX Design\n",
+          "replacement": "# Inclusive Multimodal UX Design\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Multimodal-UX / Multimodal_UX_Design.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Multimodal_UX_Design.md) at `48a2f1dd42dd0abc69fa416908a7fad5cb5468c6` (blob `0398b58df29cc6d6e2c251c39ceae3994a6eeb44`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-03](../../foundations/human-reality/needs-preferences-and-context.md), [DT-06](../../methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-09](../../methodology/comparative-evaluation/comparing-design-approaches.md), [DT-16](../../applications/web-and-mobile/experience-application.md), [DT-18](../../applications/media-and-connected-products/experience-application.md), [DT-19](../../applications/immersive-and-spatial-experiences/experience-application.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-MM04",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "revision": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "source_path": "Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "original_git_blob_sha": "c56590b5f8b9530412d0220f3fec76c5380a8a3f",
+      "original_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+      "archive_path": "historical-reference/Inclusive-Multimodal-UX/Structural Accessibility and Semantic Design for Multi-Modal Experiences.md",
+      "archive_git_blob_sha": "1dd296525f3b7e39467a533142284dbf49942584",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-11",
+        "DT-12"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Pin original migration pointer as historical provenance.",
+          "original": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "replacement": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Structural Accessibility and Semantic Design for Multi-Modal Experiences\n",
+          "replacement": "# Structural Accessibility and Semantic Design for Multi-Modal Experiences\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Inclusive-Multimodal-UX / Structural Accessibility and Semantic Design for Multi-Modal Experiences.md](https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/Structural%20Accessibility%20and%20Semantic%20Design%20for%20Multi-Modal%20Experiences.md) at `48a2f1dd42dd0abc69fa416908a7fad5cb5468c6` (blob `c56590b5f8b9530412d0220f3fec76c5380a8a3f`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-11](../../design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](../../design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-SO01",
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "source_path": "Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "original_git_blob_sha": "e8234bcc090e0a81c5faeefbc67149522294e383",
+      "original_url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "archive_path": "historical-reference/Synchronistic-Design-Formal-Operating-Model/Synchronistic_Design_Formal_Operating_Model_v0.1.md",
+      "archive_git_blob_sha": "e5130c9e85d12dffc4a87c55a6c10abc6c3316c7",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-23",
+        "DT-24",
+        "DT-25",
+        "DT-28",
+        "DT-29"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-13"
+          ],
+          "reason": "Replace only conflicting original hierarchy with agreed constitutional order; retain escalation and actual delegation.",
+          "original": "Where sources conflict, the following hierarchy applies:\n\n1. applicable law and regulation;\n2. formally adopted organisational policy and contractual obligations;\n3. decisions made by authorised and accountable people;\n4. approved organisational standards, controls and delivery frameworks;\n5. evidence and guidance held in the specialist repositories;\n6. interpretations, recommendations and generated outputs produced by an LLM.",
+          "replacement": "Establish applicability, scope, effective edition, and any incorporation by a governing instrument before comparing authority. Under the agreed Terminology and Principles constitutional framework, precedence for applicable conflicting sources is:\n\n1. legislation;\n2. regulation;\n3. formal standards;\n4. organisational policy;\n5. governance frameworks;\n6. guidance;\n7. opinion.\n\nAn accountable human’s actual delegated decision rights are a separate question from source precedence, and evidence/confidence do not determine authority. Retain independent applicable obligations, and preserve both conflicting positions, their evidence, rationale and decision route. See [the pinned constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/2cda0c2457e5283b38b7fadd1100ce3e0aa276ec/governance/REPOSITORY_GOVERNANCE.md).",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-13",
+            "ED-19"
+          ],
+          "reason": "Identify proposed future route without live cutover.",
+          "original": "These are capability names, not requirements to access repositories with matching names.",
+          "replacement": "These are capability names, not requirements to access repositories with matching names. The design capability’s proposed consolidated local route is [Design Thinking’s operating cycle](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md); the original repositories still own their material until migration is approved.",
+          "occurrences": 1
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Synchronistic Design Formal Operating Model\n",
+          "replacement": "# Synchronistic Design Formal Operating Model\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Synchronistic-Design-Formal-Operating-Model / Synchronistic_Design_Formal_Operating_Model_v0.1.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Formal_Operating_Model_v0.1.md) at `875d2e5bd47db673f5905804e3b5752aeaf65371` (blob `e8234bcc090e0a81c5faeefbc67149522294e383`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-23](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md), [DT-24](../../operating-model/roles-and-decision-rights/authority-and-responsibilities.md), [DT-25](../../operating-model/organisational-adapters/design-governance-and-capability.md), [DT-28](../../playbooks/process-design/process-and-journey.md), [DT-29](../../templates/design-and-evidence-records.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-SO02",
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "revision": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "source_path": "Synchronistic_Design_Principles.md",
+      "original_git_blob_sha": "cc0859f2bda856f3ceb65c294bc328c2cae4744e",
+      "original_url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md",
+      "archive_path": "historical-reference/Synchronistic-Design-Formal-Operating-Model/Synchronistic_Design_Principles.md",
+      "archive_git_blob_sha": "3743005df13fcdfb9bf1626c88c9caa1ea4721d2",
+      "status": "historical_reference_for_owner_review",
+      "default_retrieval": false,
+      "source_license": "MIT (original source licence preserved; external sources retain own rights)",
+      "proposed_asset_ids": [
+        "DT-14",
+        "DT-23"
+      ],
+      "changes": [
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add archive-only metadata before the original text.",
+          "original": "",
+          "replacement": "---\nhistorical_reference: true\ndefault_retrieval: false\n---\n\n",
+          "occurrences": 1,
+          "position": "start"
+        },
+        {
+          "decisions": [
+            "ED-11"
+          ],
+          "reason": "Add provenance, original revision, explicit retrieval boundary and draft route, separate from authored argument.",
+          "original": "# Synchronistic Design Principles\n",
+          "replacement": "# Synchronistic Design Principles\n\n> **Historical reference — minimally aligned standalone article.** This is not default current guidance or participant evidence. Original: [Synchronistic-Design-Formal-Operating-Model / Synchronistic_Design_Principles.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/Synchronistic_Design_Principles.md) at `875d2e5bd47db673f5905804e3b5752aeaf65371` (blob `cc0859f2bda856f3ceb65c294bc328c2cae4744e`). Original attribution and MIT licence apply; the source is retained at its pinned revision. See [edit provenance](../edit-register.json) and proposed consolidated draft(s): [DT-14](../../foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-23](../../operating-model/alignment-and-routing/synchronistic-operating-cycle.md).\n\n",
+          "occurrences": 1
+        }
+      ]
+    }
+  ]
+}

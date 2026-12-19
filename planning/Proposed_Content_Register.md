@@ -1,8 +1,8 @@
 # Proposed content register
 
-**Version 0.6.0 · 19 December 2026 · 34 drafts (foundations, methodology, outcomes/evidence, disciplines, applications, operating model and playbooks); 4 proposed assets**
+**Version 0.7.0 · 19 December 2026 · 34 drafts (foundations, methodology, outcomes/evidence, disciplines, applications, operating model and playbooks); 4 infrastructure/archive drafts**
 
-These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. Paths for the thirty-four drafts exist; all other paths remain proposals. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
+These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md). IDs beginning DT- are local planning IDs. They are not new constitutional principle IDs, outcome definitions or legal requirements. All 38 proposed asset paths exist; 34 guide drafts and four infrastructure/archive drafts. Drafts are not approved current guidance. The 19 editorial decisions have been agreed; this candidate register can evolve during detailed audit and implementation review. Each source ID links to a pinned original; specialist names identify the owning repository to consult rather than duplicate. Dependencies identify useful source-reading relationships, not a mandatory sequential delivery process.
 
 ## Build order
 
@@ -10,7 +10,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 2. Develop multimodal and design methodology, research/co-design, comparative evaluation, IDSO outcome framework, measurement and evidence (DT-06–DT-09, DT-20–DT-22; Batch 2 drafts).
 3. Develop discipline and application assets (DT-10–DT-13, DT-15–DT-19, DT-31–DT-33), starting with brand and communication (Batch 3 drafts).
 4. Develop operating model and playbooks (DT-23–DT-30, DT-34; Batch 4 drafts).
-5. Prepare the approved knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
+5. Prepare the draft knowledge registry, schemas, validation/tooling and archive (DT-35–DT-38) in parallel with content, without default retrieval of draft material.
 
 ## Assets
 
@@ -424,7 +424,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-35
 
-**Knowledge routing registry** — infrastructure · Proposed
+**Knowledge routing registry** — infrastructure · Draft for review
 
 - **Path:** `knowledge/registry/task-routing.json`
 - **Purpose:** Versioned task/discipline/context routes; source and section identity with review status; no free-standing duplicate guidance.
@@ -435,7 +435,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-36
 
-**Local record contract and validation** — infrastructure · Proposed
+**Local record contract and validation** — infrastructure · Draft for review
 
 - **Path:** `knowledge/schemas/README.md`
 - **Purpose:** Pin constitutional framework, select schemas, specify local source/guide metadata and scoped extensions, no new rival ontology.
@@ -446,7 +446,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-37
 
-**Retrieval, publishing and validation design** — infrastructure · Proposed
+**Retrieval, publishing and validation design** — infrastructure · Draft for review
 
 - **Path:** `tooling/README.md`
 - **Purpose:** Propose deterministic indexes, section chunks, exact MCP resources, archive exclusion, evidence limits and public-source export allowlist. No deployed server.
@@ -457,7 +457,7 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ### DT-38
 
-**Standalone article collection and historical provenance** — infrastructure · Proposed
+**Standalone article collection and historical provenance** — infrastructure · Draft for review
 
 - **Path:** `historical-reference/README.md`
 - **Purpose:** Retain 26 substantive standalone source articles in one folder, minimally amended under ED-11 to remove agreed contradictions, align terminology and correct outdated framework references. Preserve original argument, style, authorship, source commit/path/blob, edit rationale, attribution and supersession metadata. Exclude from default current retrieval; keep pointers separate.
@@ -468,8 +468,8 @@ These 38 proposed assets operationalise the [architecture](../SPECIFICATION.md).
 
 ## Root and knowledge-system assets
 
-The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; a [reference cutover plan](Reference_Migration_Plan.md) and eventual verified inbound-link register; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern draft development and review; production adoption and validated structured routing remain later work. No production data objects, schema adoption, tool deployment or Hugging Face integration are delivered by this register.
+The repository additionally needs an approved README, AGENTS, specification, constitutional repository manifest with pinned version, CHANGELOG, licence and attribution notices; source and conflict registers; a [reference cutover plan](Reference_Migration_Plan.md) and eventual verified inbound-link register; examples and tests; generated indexes and retrieval/export contracts. Existing README and AGENTS in the five sources inform these, but do not independently define new guidance. The present README and AGENTS govern draft development and review; local draft routing and schema validation are available; production adoption remains later work. No approved production data objects, formal schema adoption, tool deployment or Hugging Face integration are delivered by this register.
 
 ## Coverage and status
 
-Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31–DT-33 were proposed as specialist application or derived learning, DT-34 as derived governance, and DT-35–DT-38 as infrastructure or archive proposals. DT-31–DT-33 have pinned specialist source relationships in Batch 3; DT-34 has merger operating-model and specialist source relationships in Batch 4. DT-35–DT-38 remain proposed infrastructure and archive work; review and validation remain necessary before release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 
+Every one of the 40 substantive or pointer Markdown documents in the pinned source root has at least one proposed destination. DT-31–DT-33 were proposed as specialist application or derived learning, DT-34 as derived governance, and DT-35–DT-38 as infrastructure or archive proposals. DT-31–DT-33 have pinned specialist source relationships in Batch 3; DT-34 has merger operating-model and specialist source relationships in Batch 4. DT-35–DT-38 have been drafted in Batch 5. Local validation supports review, not approval or production release. The register is complete for source-document dispositions, not proof that every source assertion has been migrated. 

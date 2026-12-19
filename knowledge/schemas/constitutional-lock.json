@@ -1,0 +1,159 @@
+{
+  "repository": "Double-FW/Terminology-and-Principles",
+  "revision": "2cda0c2457e5283b38b7fadd1100ce3e0aa276ec",
+  "ontology_version": "3.0.0",
+  "principle_registry_version": "1.0.0",
+  "adoption_status": "proposed_for_owner_review_metadata_only",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06",
+      "sha256": "718328364da5d7ba8e2fe2b00e16126f46714ef2d2e9d16b04cf2706d48142f1"
+    },
+    {
+      "path": "data/terms.jsonl",
+      "git_blob_sha": "23c66809c9052ec0766239af2961afe2b3bdffa1",
+      "sha256": "7c190d47fa2fef4addd496d31bdda34821d227c1cf2a118cfbed8444bc3790cc"
+    },
+    {
+      "path": "governance/KNOWLEDGE_OBJECT_SPECIFICATION.md",
+      "git_blob_sha": "8a1964983f10079dd8b00d4bdcd972f211a41761",
+      "sha256": "31d8f16c9dc552a96dd946c5c68c0121034035018b582a06d1eed99013d8efe6"
+    },
+    {
+      "path": "governance/MCP_REFERENCE_MODEL.md",
+      "git_blob_sha": "d43b49c561534134a8db775b86585c885e036598",
+      "sha256": "847830b0202b153135975b2065c5bbcee99aa713d9c55b35fbf1fb781e300ea6"
+    },
+    {
+      "path": "governance/ONTOLOGY.md",
+      "git_blob_sha": "e8f1f96d4bb9a59112ce1ef288dd3a592ca12b8d",
+      "sha256": "4c9d92a58f98ab4157596822738298e638ad63bf2531296f5e83fc4448d2fce2"
+    },
+    {
+      "path": "governance/PRINCIPLE_REGISTRY.md",
+      "git_blob_sha": "628c530a75d98cc10384bfbcc8eb3b4b66353dee",
+      "sha256": "f8b59c23f9e7da6628adbab20557a011bccb8237b402d27b3ae828037e8c1d67"
+    },
+    {
+      "path": "governance/REPOSITORY_GOVERNANCE.md",
+      "git_blob_sha": "c9647549fbd733bc5f36ba3dff61acffee198fec",
+      "sha256": "32265cbabb429f8901f142ebf5dd2a5d93dd71dd1a9f2fb80eb5280ecf5af4b1"
+    },
+    {
+      "path": "governance/VALIDATION_TESTS.md",
+      "git_blob_sha": "7922734c8dc7c7e9601c947ea70eec36f4755185",
+      "sha256": "1cd323c24e37ac69d679c13fd00ab64d5c9dbc167271fa47b3afdf1a50303592"
+    },
+    {
+      "path": "governance/mcp-tools.json",
+      "git_blob_sha": "9de6ba80d19bc6e8942469e374b3101d9f9f201e",
+      "sha256": "3b48a6abee0fa41bdcc23a2beed287379af5a5fedbc26dd905efdbe907e8fdd2"
+    },
+    {
+      "path": "governance/ontology.json",
+      "git_blob_sha": "b9e78e9b4b3c457d1f8fea69aa58145e23be6562",
+      "sha256": "7ec05ffc9e036c78a75e93e6f1b1dcd7de9c4bb1e4b670b3b08da714b8b70b47"
+    },
+    {
+      "path": "governance/principles.json",
+      "git_blob_sha": "8df7eaf9397867dc843b56ad7106a85c476a8123",
+      "sha256": "be522723232183ea52349ccbc7a600127409c61f6fde94957aa2ce9467ad40fe"
+    },
+    {
+      "path": "governance/requirements.txt",
+      "git_blob_sha": "083ac9bf8d74939d8286549caaebf0626e7d51ec",
+      "sha256": "37caf5bff910fbd7dda44433b92df25fbfd989aea829e9bc4ce37e70df1f1782"
+    },
+    {
+      "path": "repository.yaml",
+      "git_blob_sha": "99a0ca168600205b2ac987096716389cd58278af",
+      "sha256": "407031ebf4c5ab9179d18be883e73cf48ffd934e45b828700b75a38d222eb73a"
+    },
+    {
+      "path": "review/decisions.json",
+      "git_blob_sha": "fa455a6f8b753c3408eb294d6eee74b32a3f4088",
+      "sha256": "da8fafe7ae3ce04f1a65115266afd9d349dc20f89218f088d0d880b1a19f70f0"
+    },
+    {
+      "path": "schemas/assessment.schema.json",
+      "git_blob_sha": "f6997d2472689615bb1bbf66a492ae8e1292907b",
+      "sha256": "f6445315eeb5f40e944571d74783372c78ec364707aa892580f8ce82a32d348a"
+    },
+    {
+      "path": "schemas/bundle.schema.json",
+      "git_blob_sha": "1bf7d2315d9feaf777b1656e18336c6d114be388",
+      "sha256": "f523c35ad4baec137aef2e47e4a7a2ab96d2449d33e2a2fe307ce6d8b5415ebc"
+    },
+    {
+      "path": "schemas/claim.schema.json",
+      "git_blob_sha": "16802629efad52a940389db6827794e2a0f886e6",
+      "sha256": "d8ec11c7ac5a4cf9db9aae05b37ab6d2618b53aa72f65e6be9a824ccbfc67087"
+    },
+    {
+      "path": "schemas/comparable_experience.schema.json",
+      "git_blob_sha": "7b01353e5e8f0b0d5bc6321f8cb5a67289dab7c7",
+      "sha256": "2029c126d5968bd1b68134845c3e4efe6d45c584c4322c4ddc2d862d892726c1"
+    },
+    {
+      "path": "schemas/control.schema.json",
+      "git_blob_sha": "cd50ec50d969a78c65c1c9289ce3b9252a912185",
+      "sha256": "7148e8316a147e7a02c4d4510722fcaedd0422bd359afbf7991c9a71635007eb"
+    },
+    {
+      "path": "schemas/decision.schema.json",
+      "git_blob_sha": "3f9d848b2308422161c13a86a5e1e850ce8d37cf",
+      "sha256": "7aefd4b4f2f1ef1602b454ab13dea22a9f9ee89ef5551873ba4130a31c08afe8"
+    },
+    {
+      "path": "schemas/evidence.schema.json",
+      "git_blob_sha": "b442e25bb5e28e67a9a471615db8f990c3aef9af",
+      "sha256": "8b692a4f356f18014885f946bdacf28408921281692ce3201ec92d6a4d8ef225"
+    },
+    {
+      "path": "schemas/finding.schema.json",
+      "git_blob_sha": "16830a06ce2c9536383144839e04e0ace8b6415b",
+      "sha256": "6f694cee37d13427454fef7ca3bbb509b95dfb3432391280b3fadc41c99e290d"
+    },
+    {
+      "path": "schemas/outcome.schema.json",
+      "git_blob_sha": "9e23454e66b283086cb6cc2aeb3914f36bb9e524",
+      "sha256": "9c770aee250fb15fdf226da4a717448dad3c8ef37a20295601e7afdf5b2e7e97"
+    },
+    {
+      "path": "schemas/principle.schema.json",
+      "git_blob_sha": "a7d3602c53cded0e9d8650660efaf0a2d20e89a9",
+      "sha256": "bf079d94d4037017f062de69c65d50f7f4d424df604a4d4cc190255fe1a9fb25"
+    },
+    {
+      "path": "schemas/recommendation.schema.json",
+      "git_blob_sha": "185855e3e92978b0abfdcff2935a41ef9003de58",
+      "sha256": "83b3b355f257694905ca0aedfcae1946087a7a404871db7e3dd3a1f95e1aca5e"
+    },
+    {
+      "path": "schemas/repository.schema.json",
+      "git_blob_sha": "878aaa01361c231b1618f36bdcd5d127bd707832",
+      "sha256": "d74ed1d56941993bf34d73a1b8dd647803b7f8a0077fcaac21709a8807bee495"
+    },
+    {
+      "path": "schemas/risk.schema.json",
+      "git_blob_sha": "c980018c775771496c2d6647d7602d5afa16ea1f",
+      "sha256": "a1eb237b45e1af19ca84ac1cf95d42888904b7f5390f41180bdc910fe71c13d8"
+    },
+    {
+      "path": "scripts/check_constitution.py",
+      "git_blob_sha": "57aaac7b85849e2c19e3852f603f0265a853b7e6",
+      "sha256": "9e01bf394f2fa7e6d0adca923eedc7d029999ddb26469787ace44ef978e3086b"
+    },
+    {
+      "path": "scripts/check_glossary.py",
+      "git_blob_sha": "e5be360646b6f66ce4e1f5917cb529814fb9debc",
+      "sha256": "b0fbdf5c3f7d465fc189ad417d82c36ef70d6f880002aeda697541e5c7012e1c"
+    },
+    {
+      "path": "terminology/controlled_vocabulary.md",
+      "git_blob_sha": "c354fbd0cc8df0d08008279f1d05eb89da5c5293",
+      "sha256": "6a9ad83fe63012b92b081cb09782ad307e11a31665bbb48ed94c7e3287cc0923"
+    }
+  ]
+}
