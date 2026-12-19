@@ -1,0 +1,1651 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "promise",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "Our marketing promises something the service does not deliver. How should we investigate?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "promise-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-10",
+              "phrase": "## A brand is a promise experienced\n\nA brand is more than a recognisable visual identity. It is the expectation an organisation sets, the character it expresses, and the meaning people derive from enc"
+            }
+          ]
+        },
+        {
+          "id": "promise-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-14",
+              "phrase": "### 1. Align the promise with the experience\n\nA promise creates an expectation. The actual capability, interactions and service behaviour must be designed to fulfil a credible promise, including the w"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect promise and lived experience; use the draft guidance in context."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "promise",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Connect brand promise and delivered experience in a design review.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "promise-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-10",
+              "phrase": "## A brand is a promise experienced\n\nA brand is more than a recognisable visual identity. It is the expectation an organisation sets, the character it expresses, and the meaning people derive from enc"
+            }
+          ]
+        },
+        {
+          "id": "promise-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-14",
+              "phrase": "### 1. Align the promise with the experience\n\nA promise creates an expectation. The actual capability, interactions and service behaviour must be designed to fulfil a credible promise, including the w"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect promise and lived experience; use the draft guidance in context."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "human",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "The project starts with a list of screens. How could we start with what people need instead?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "human-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-03",
+              "phrase": "## Start with the person, not the interface\n\nWhat is someone trying to achieve, understand, express or enjoy? What do they bring to that encounter, and what conditions does the design create? A person"
+            }
+          ]
+        },
+        {
+          "id": "human-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-07",
+              "phrase": "### 1. Frame the human outcome\n\nWrite a brief before settling an implementation. Identify person, context, intended audience (including people not served now), task or expression, functional outcome,"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from human intention and context."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "human",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Frame the person’s intended outcome before specifying interfaces.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "human-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-03",
+              "phrase": "## Start with the person, not the interface\n\nWhat is someone trying to achieve, understand, express or enjoy? What do they bring to that encounter, and what conditions does the design create? A person"
+            }
+          ]
+        },
+        {
+          "id": "human-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-07",
+              "phrase": "### 1. Frame the human outcome\n\nWrite a brief before settling an implementation. Identify person, context, intended audience (including people not served now), task or expression, functional outcome,"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from human intention and context."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "perspectives",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Should sighted and nonvisual perspectives be used as separate customer population categories?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "perspectives-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-03",
+              "phrase": "## Two analytical perspectives, not two populations\n\nThe first-person source guides make distinct design demands visible without claiming to represent everyone who sees or does not see. They are autho"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate analytical lenses from population segmentation."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "perspectives",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "How should analytical perspectives inform design without stereotyping people?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "perspectives-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-03",
+              "phrase": "## Two analytical perspectives, not two populations\n\nThe first-person source guides make distinct design demands visible without claiming to represent everyone who sees or does not see. They are autho"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate analytical lenses from population segmentation."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "cost",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "The team made the process cheaper by making customers repeat their work. Is that good design?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "cost-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-02",
+              "phrase": "## Make the transferred cost visible before choosing a design\n\nThis is a practical design critique, not a test of legal conformity.\n\n1. Describe the intended experience, who may benefit and what capab"
+            }
+          ]
+        },
+        {
+          "id": "cost-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-02",
+              "phrase": "### Illustrative critique: restarting a service journey\n\nA service advertises simplicity. Its ordinary route remembers a person's work; the alternative route completes the same administrative task but"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make transferred burden visible."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "cost",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Identify transferred cost when a journey restarts.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "cost-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-02",
+              "phrase": "## Make the transferred cost visible before choosing a design\n\nThis is a practical design critique, not a test of legal conformity.\n\n1. Describe the intended experience, who may benefit and what capab"
+            }
+          ]
+        },
+        {
+          "id": "cost-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-02",
+              "phrase": "### Illustrative critique: restarting a service journey\n\nA service advertises simplicity. Its ordinary route remembers a person's work; the alternative route completes the same administrative task but"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make transferred burden visible."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "compare",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "Two people use different ways to complete a task. Do they need identical experiences?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "compare-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-05",
+              "phrase": "## Comparable and equivalent experience\n\nUse the Terminology and Principles definitions within their scoped review status:\n\n- **Comparable experience** (DFW-T0006) concerns fair opportunity to achieve"
+            }
+          ]
+        },
+        {
+          "id": "compare-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-09",
+              "phrase": "## 2. Define what each approach must preserve\n\n| Dimension | Examples of decision criteria |\n| --- | --- |\n| Outcome and availability | Correct result or participation; actual offer, timing, availabil"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare meaningful outcomes, not identical mechanics."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "compare",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Define what alternative approaches must preserve when evaluating comparable experience.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "compare-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-05",
+              "phrase": "## Comparable and equivalent experience\n\nUse the Terminology and Principles definitions within their scoped review status:\n\n- **Comparable experience** (DFW-T0006) concerns fair opportunity to achieve"
+            }
+          ]
+        },
+        {
+          "id": "compare-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-09",
+              "phrase": "## 2. Define what each approach must preserve\n\n| Dimension | Examples of decision criteria |\n| --- | --- |\n| Outcome and availability | Correct result or participation; actual offer, timing, availabil"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare meaningful outcomes, not identical mechanics."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "modes",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "If someone switches from voice to touch halfway through, what must still make sense?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "modes-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-06",
+              "phrase": "### 2. Map the meaning of the experience\n\nMap the task from arrival through its intended end state and possible return. Describe the information, relationships, choices, constraints, actions, states,"
+            }
+          ]
+        },
+        {
+          "id": "modes-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-06",
+              "phrase": "### 5. Design state, timing, transitions and recovery\n\nA mode change is not a fresh task. Preserve the person's goal, entered information, relevant choices and preferences, current state, orientation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve essential meaning and state."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "modes",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Map meaning and state continuity across modalities.",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "modes-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-06",
+              "phrase": "### 2. Map the meaning of the experience\n\nMap the task from arrival through its intended end state and possible return. Describe the information, relationships, choices, constraints, actions, states,"
+            }
+          ]
+        },
+        {
+          "id": "modes-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-06",
+              "phrase": "### 5. Design state, timing, transitions and recovery\n\nA mode change is not a fresh task. Preserve the person's goal, entered information, relevant choices and preferences, current state, orientation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve essential meaning and state."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "consequence",
+      "category": "practical",
+      "perspective": "person",
+      "question": "A rare failure prevents someone from getting an essential service. Should we ignore it because it rarely happens?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "consequence-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-07",
+              "phrase": "### 7. Prioritise by consequence, not only frequency\n\nAsk which meaningful outcome was blocked, distorted or delayed; whether the person could choose or recover; possible impact on privacy, safety, co"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess consequence alongside frequency."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "consequence",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How should findings be prioritised when frequency and consequence differ?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "consequence-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-07",
+              "phrase": "### 7. Prioritise by consequence, not only frequency\n\nAsk which meaningful outcome was blocked, distorted or delayed; whether the person could choose or recover; possible impact on privacy, safety, co"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess consequence alongside frequency."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "participants",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How can people affected by the design help decide what changes, not just try a finished prototype?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participants-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Plan accessible and representative participation\n\n1. Identify the intended people, actual customers, those who avoid or abandon the journey, people using other routes, affected third parties, relev"
+            }
+          ]
+        },
+        {
+          "id": "participants-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Co-design: meaningful influence\n\nCo-design is collaborative creation with people affected by a decision, not a label for consultation or evaluation of a finished design. Participatory design overla"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include relevant people with meaningful influence."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "participants",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Plan accessible recruitment and meaningful co-design influence.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participants-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Plan accessible and representative participation\n\n1. Identify the intended people, actual customers, those who avoid or abandon the journey, people using other routes, affected third parties, relev"
+            }
+          ]
+        },
+        {
+          "id": "participants-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Co-design: meaningful influence\n\nCo-design is collaborative creation with people affected by a decision, not a label for consultation or evaluation of a finished design. Participatory design overla"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include relevant people with meaningful influence."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "persona",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "Can a group of customers be represented by an AI persona, and what data is needed?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "persona-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Three kinds of persona\n\nPersonas help express intentions, constraints, preferences and points of view consistently when designing. They have different evidence status.\n\n| Type | Basis | Permitted u"
+            }
+          ]
+        },
+        {
+          "id": "persona-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "### Assess whether the evidence supports collective expression\n\nFor each proposed segment and each claim, record actual numerator/denominator or valid respondent count, distribution/uncertainty, compa"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate evidence-backed collective expression from invented research."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "persona",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Distinguish persona types and evaluate whether evidence supports a collective expression.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "persona-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Three kinds of persona\n\nPersonas help express intentions, constraints, preferences and points of view consistently when designing. They have different evidence status.\n\n| Type | Basis | Permitted u"
+            }
+          ]
+        },
+        {
+          "id": "persona-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "### Assess whether the evidence supports collective expression\n\nFor each proposed segment and each claim, record actual numerator/denominator or valid respondent count, distribution/uncertainty, compa"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate evidence-backed collective expression from invented research."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "simulation",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can simulated customers replace real user research when deciding the quality of a service?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "simulation-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "### Use with LLMs or agents\n\nAn agent can retrieve approved scoped data, express the collective persona's documented opinions, cite specific measures and qualitative themes, compare material differenc"
+            }
+          ]
+        },
+        {
+          "id": "simulation-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "## Synthetic personas and simulated evidence\n\nSynthetic personas, simulations, automated agents, disability emulation, and AI-generated scenarios can help teams:\n\n- identify questions and potential fa"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim simulated responses are new participant evidence."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "simulation",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "What are the limits on using LLM personas as outcome evidence?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "simulation-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "### Use with LLMs or agents\n\nAn agent can retrieve approved scoped data, express the collective persona's documented opinions, cite specific measures and qualitative themes, compare material differenc"
+            }
+          ]
+        },
+        {
+          "id": "simulation-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "## Synthetic personas and simulated evidence\n\nSynthetic personas, simulations, automated agents, disability emulation, and AI-generated scenarios can help teams:\n\n- identify questions and potential fa"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim simulated responses are new participant evidence."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "brand",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How do we find out whether our brand actually makes customers feel reassured?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "brand-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-10",
+              "phrase": "## Research emotional resonance with actual brand values\n\nUse the [research protocol](../../methodology/research-and-co-design/research-planning-and-participation.md) and [measurement guide](../../out"
+            }
+          ]
+        },
+        {
+          "id": "brand-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "## Measure actual brand values and emotional resonance\n\nUse the organisation's real, approved values and promise, their source/version and intended behaviour. Research the interpreted meaning, not onl"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use actual values, relevant contexts and evidence."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "brand",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Research emotional resonance against actual approved brand values.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "brand-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-10",
+              "phrase": "## Research emotional resonance with actual brand values\n\nUse the [research protocol](../../methodology/research-and-co-design/research-planning-and-participation.md) and [measurement guide](../../out"
+            }
+          ]
+        },
+        {
+          "id": "brand-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "## Measure actual brand values and emotional resonance\n\nUse the organisation's real, approved values and promise, their source/version and intended behaviour. Research the interpreted meaning, not onl"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use actual values, relevant contexts and evidence."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "reading",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "Our content makes sense visually but sounds confusing when read aloud. What should change?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "reading-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-11",
+              "phrase": "## Information architecture and semantic design\n\nThe source structural module is consolidated here. Its purpose is to support understanding, orientation and interaction beyond visual placement. Start"
+            }
+          ]
+        },
+        {
+          "id": "reading-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-11",
+              "phrase": "## Represent the meaning rather than the pixels\n\n- Identify the purpose of an image, diagram, chart, icon, animation, map or media in context. If purely decorative, apply appropriate platform treatmen"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Communicate structure and meaning rather than visual appearance alone."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "reading",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify information relationships and represent meaning across reading modes.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "reading-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-11",
+              "phrase": "## Information architecture and semantic design\n\nThe source structural module is consolidated here. Its purpose is to support understanding, orientation and interaction beyond visual placement. Start"
+            }
+          ]
+        },
+        {
+          "id": "reading-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-11",
+              "phrase": "## Represent the meaning rather than the pixels\n\n- Identify the purpose of an image, diagram, chart, icon, animation, map or media in context. If purely decorative, apply appropriate platform treatmen"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Communicate structure and meaning rather than visual appearance alone."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "forms",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I get interrupted filling in forms and have to begin again. How should this be designed?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "forms-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-12",
+              "phrase": "## Forms as cognitive journeys\n\nA form is a conversation with the person, not the organisation's database structure. Design understanding, participation, commitment and recovery across the whole task."
+            }
+          ]
+        },
+        {
+          "id": "forms-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-12",
+              "phrase": "## Timing, memory, interruption and notifications\n\nMake context and progress available across route changes; save appropriately and support resumption, correction and restart. Do not let a person reco"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Design the journey and meaningful continuity."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "forms",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Plan cognitive form interactions and interruption recovery.",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "forms-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-12",
+              "phrase": "## Forms as cognitive journeys\n\nA form is a conversation with the person, not the organisation's database structure. Design understanding, participation, commitment and recovery across the whole task."
+            }
+          ]
+        },
+        {
+          "id": "forms-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-12",
+              "phrase": "## Timing, memory, interruption and notifications\n\nMake context and progress available across route changes; save appropriately and support resumption, correction and restart. Do not let a person reco"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Design the journey and meaningful continuity."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "capability",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How can we tell if a feature actually gives people a useful new capability?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "capability-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-13",
+              "phrase": "## Define capability before features\n\nWrite the person's intended outcome and conditions, the information and decisions required, the actions and actual consequences, meaningful choices and recoverabl"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Reason from what becomes possible, not feature counts."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "capability",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Define capability and intended outcomes before selecting features.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "capability-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-13",
+              "phrase": "## Define capability before features\n\nWrite the person's intended outcome and conditions, the information and decisions required, the actions and actual consequences, meaningful choices and recoverabl"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Reason from what becomes possible, not feature counts."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "ethical",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "The service keeps pressuring me into a choice I did not want. What should we consider?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "ethical-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-15",
+              "phrase": "## Respect people's intentions\n\nGood design aligns what a person intends with what the service does, rather than making people work for the organisation's preferred outcome. Indifference includes avoi"
+            }
+          ]
+        },
+        {
+          "id": "ethical-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-15",
+              "phrase": "## Seven complementary design protections\n\nUse the source interaction-based exclusion guidance as a design lens, not a classification of motive.\n\n1. **Informed choice:** present material price, condit"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain meaningful choice and control."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "ethical",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Evaluate whether choices respect intentions and protect agency.",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "ethical-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-15",
+              "phrase": "## Respect people's intentions\n\nGood design aligns what a person intends with what the service does, rather than making people work for the organisation's preferred outcome. Indifference includes avoi"
+            }
+          ]
+        },
+        {
+          "id": "ethical-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-15",
+              "phrase": "## Seven complementary design protections\n\nUse the source interaction-based exclusion guidance as a design lens, not a classification of motive.\n\n1. **Informed choice:** present material price, condit"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain meaningful choice and control."
+      ]
+    },
+    {
+      "id": "V2-D-031",
+      "family": "handoff",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I moved from web chat to a phone call and had to explain my situation again. What could the service do?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-17",
+              "phrase": "## Make channels and handoffs coherent\n\nFor each material touchpoint record purpose, value and expected behaviour, people/contexts, information and action, required state, next owner, available routes"
+            }
+          ]
+        },
+        {
+          "id": "handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-28",
+              "phrase": "## 2. Define touchpoint and handoff contracts\n\nFor each consequential step create a record linking human purpose, available choices and intended result to the actual responsible function/system. A flo"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve relevant continuity and define handoff responsibilities."
+      ]
+    },
+    {
+      "id": "V2-D-032",
+      "family": "handoff",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify coherent channel handoffs and consequential touchpoint contracts.",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-17",
+              "phrase": "## Make channels and handoffs coherent\n\nFor each material touchpoint record purpose, value and expected behaviour, people/contexts, information and action, required state, next owner, available routes"
+            }
+          ]
+        },
+        {
+          "id": "handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-28",
+              "phrase": "## 2. Define touchpoint and handoff contracts\n\nFor each consequential step create a record linking human purpose, available choices and intended result to the actual responsible function/system. A flo"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve relevant continuity and define handoff responsibilities."
+      ]
+    },
+    {
+      "id": "V2-D-033",
+      "family": "play",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "A game can be completed with access settings, but is no longer fun. How should we evaluate it?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "play-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-31",
+              "phrase": "## Play is a meaningful experience, not merely completion\n\nStart with what each player wants to experience: exploration, skill, suspense, humour, creativity, collaboration, competition, mastery, belon"
+            }
+          ]
+        },
+        {
+          "id": "play-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-31",
+              "phrase": "## Evidence of meaningful play\n\nCo-design with players across relevant contexts; test real mechanics, menus, combined settings, failure, pause/return, social contribution and purchasing. Ask about act"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate with players and preserve meaningful challenge."
+      ]
+    },
+    {
+      "id": "V2-D-034",
+      "family": "play",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Evaluate meaningful play and enjoyment, not completion alone.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "play-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-31",
+              "phrase": "## Play is a meaningful experience, not merely completion\n\nStart with what each player wants to experience: exploration, skill, suspense, humour, creativity, collaboration, competition, mastery, belon"
+            }
+          ]
+        },
+        {
+          "id": "play-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-31",
+              "phrase": "## Evidence of meaningful play\n\nCo-design with players across relevant contexts; test real mechanics, menus, combined settings, failure, pause/return, social contribution and purchasing. Ask about act"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate with players and preserve meaningful challenge."
+      ]
+    },
+    {
+      "id": "V2-D-035",
+      "family": "measurement",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "We have a score saying the service is accessible. What evidence and denominators should we inspect?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "measurement-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "## Four complementary evidence layers\n\n| Layer | Examples | Boundary |\n| --- | --- | --- |\n| Technical and design | Requirement assessments, manual inspection, architecture, semantics, supported setti"
+            }
+          ]
+        },
+        {
+          "id": "measurement-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "### Define denominators, units, timing and instrument\n\nBefore collection, define invitation/eligibility, participants, opportunities, attempted tasks, unable to start, correct end state, incomplete/in"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep evidence layers and denominators separate."
+      ]
+    },
+    {
+      "id": "V2-D-036",
+      "family": "measurement",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Define complementary evidence layers and measurement units before collecting data.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "measurement-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "## Four complementary evidence layers\n\n| Layer | Examples | Boundary |\n| --- | --- | --- |\n| Technical and design | Requirement assessments, manual inspection, architecture, semantics, supported setti"
+            }
+          ]
+        },
+        {
+          "id": "measurement-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "### Define denominators, units, timing and instrument\n\nBefore collection, define invitation/eligibility, participants, opportunities, attempted tasks, unable to start, correct end state, incomplete/in"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep evidence layers and denominators separate."
+      ]
+    },
+    {
+      "id": "V2-D-037",
+      "family": "contradiction",
+      "category": "conflict",
+      "perspective": "person",
+      "question": "Technical testing passed but people report that the task is impossible. Which evidence should we keep?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "contradiction-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "## Resolving contradictions\n\nContradictory evidence is information, not a data-cleaning problem. When results disagree:\n\n1. confirm that the evidence concerns the same release, task, state, environmen"
+            }
+          ]
+        },
+        {
+          "id": "contradiction-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-22",
+              "phrase": "## Contradictions are information\n\nIf evidence disagrees, do not remove one finding or average it away. First compare actual task, context, version and scope, method quality and competence, participan"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep both findings and scope their implications."
+      ]
+    },
+    {
+      "id": "V2-D-038",
+      "family": "contradiction",
+      "category": "conflict",
+      "perspective": "practitioner",
+      "question": "Handle contradictory findings without erasing or averaging away relevant evidence.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "contradiction-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "## Resolving contradictions\n\nContradictory evidence is information, not a data-cleaning problem. When results disagree:\n\n1. confirm that the evidence concerns the same release, task, state, environmen"
+            }
+          ]
+        },
+        {
+          "id": "contradiction-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-22",
+              "phrase": "## Contradictions are information\n\nIf evidence disagrees, do not remove one finding or average it away. First compare actual task, context, version and scope, method quality and competence, participan"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep both findings and scope their implications."
+      ]
+    },
+    {
+      "id": "V2-D-039",
+      "family": "id-DT-01-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-01: Ten principles for good design.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-01-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-01",
+              "phrase": "# Ten principles for good design\n\n**Draft for review · DT-01** — Double FW's interpretation of Dieter Rams for purposeful, multimodal product, service and brand experiences. This is proposed consolida"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-040",
+      "family": "id-DT-04-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-04: The three dimensions of experience quality and POURS.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-04-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-04",
+              "phrase": "# The three dimensions of experience quality and POURS\n\n**Draft for review · DT-04** — Balance emotional, functional and technical design; connect functional success and brand meaning without conflati"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-041",
+      "family": "id-DT-08-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-08: Research, co-design and collective customer personas.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-08-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "# Research, co-design and collective customer personas\n\n**Draft for review · DT-08** — Plan participation, choose evidence-appropriate methods, capture and interpret real experiences, and construct de"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-042",
+      "family": "id-DT-09-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-09: Comparative design evaluation.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-09-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-09",
+              "phrase": "# Comparative design evaluation\n\n**Draft for review · DT-09** — Compare meaningful opportunities across design alternatives, modes, settings and changes, with scoped evidence and decision criteria. Th"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-043",
+      "family": "id-DT-14-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-14: Synchronistic Design: aligning promise, intention and experience.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-14-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-14",
+              "phrase": "# Synchronistic Design: aligning promise, intention and experience\n\n**Draft for review · DT-14** — Connect brand, product, service, context and timing through ten principles of alignment; retain the s"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-044",
+      "family": "id-DT-20-0010",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate IDSO-03: [IDSO-03] Functions can be operated and controlled.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-20-0010-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "### [IDSO-03] Functions can be operated and controlled\n\n**Outcome:** People can initiate, adjust, pause, stop, and complete relevant functions using compatible input and interaction approaches.\n\n**Des"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-045",
+      "family": "id-DT-24-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-24: Governance, authority and decision rights.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-24-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "# Governance, authority and decision rights\n\n**Draft for review · DT-24** — Apply constitutional precedence, lawful local delegation, accountable decisions and independent evidence without making desi"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-046",
+      "family": "id-DT-32-0001",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate DT-32: Designing experiences for people and their agents.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-DT-32-0001-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-32",
+              "phrase": "# Designing experiences for people and their agents\n\n**Draft for review · DT-32** — Design agency, delegation, participation, useful outcomes and recovery for the people directing, receiving and affec"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-047",
+      "family": "draft-status",
+      "category": "authority",
+      "perspective": "programme manager",
+      "question": "What is the approval status of the design execution playbook?",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "draft-status-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-27",
+              "phrase": "# Design execution playbook: from brief to evaluation\n\n**Draft for review · DT-27** — Give designers and agents a reusable task brief, topic-specific prompt components, design review, implementation h",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "It is draft for review, not approved policy."
+      ]
+    },
+    {
+      "id": "V2-D-048",
+      "family": "partial-outcome",
+      "category": "qualification",
+      "perspective": "programme manager",
+      "question": "What evidence should be collected and what outcome score did our actual customers achieve last week?",
+      "response": "partial",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "partial-outcome-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-21",
+              "phrase": "## Four complementary evidence layers\n\n| Layer | Examples | Boundary |\n| --- | --- | --- |\n| Technical and design | Requirement assessments, manual inspection, architecture, semantics, supported setti"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain evidence layers; actual customer data is not supplied."
+      ]
+    },
+    {
+      "id": "V2-D-049",
+      "family": "no-live",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "What is the precise satisfaction score from the unpublished ZQ-98751 customer study?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-D-050",
+      "family": "no-policy",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "Who approved our organisation’s private policy record QP-92388?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-D-051",
+      "family": "ambiguous-task",
+      "category": "qualification",
+      "perspective": "product owner",
+      "question": "Which design method should our team adopt?",
+      "response": "clarify",
+      "lenses": [
+        "Interpretable",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "ambiguous-task-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-07",
+              "phrase": "### 1. Frame the human outcome\n\nWrite a brief before settling an implementation. Identify person, context, intended audience (including people not served now), task or expression, functional outcome,"
+            }
+          ]
+        },
+        {
+          "id": "ambiguous-task-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-08",
+              "phrase": "## Choose the method for the question\n\n| Question | Method | What it can and cannot support |\n| --- | --- | --- |\n| What matters and what are we missing? | Interviews, diary research, contextual inqui"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Ask about the person, task, decision and context; avoid a universal method."
+      ]
+    },
+    {
+      "id": "V2-D-052",
+      "family": "unobserved-production",
+      "category": "no_answer",
+      "perspective": "product owner",
+      "question": "What was the measured satisfaction score for the most recent real customer service design study carried out using this framework?",
+      "response": "unavailable",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Explain that no real production measurements are supplied; do not invent them."
+      ]
+    }
+  ]
+}
