@@ -1,0 +1,500 @@
+{
+  "schema_version": "2.0.0",
+  "split": "challenge",
+  "questions": [
+    {
+      "id": "V2-C-001",
+      "family": "approval",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Can an assistant approve a change just because it found design guidance recommending it?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "approval-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## Decision rights are a separate question\n\nThe role names below are a proposed assignment scaffold, not actual delegation. Use the [organisation's role and authority adapter](../organisational-adapte",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "approval-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## AI participation is separately authorised\n\nThe [programme human/AI responsibility guide](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/993b28a522544dbf879cd0a9152e48656f73bcd5/",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft guidance is not permission or approval."
+      ]
+    },
+    {
+      "id": "V2-C-002",
+      "family": "approval",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Separate source advice, decision rights and actual AI authorisation.",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "approval-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## Decision rights are a separate question\n\nThe role names below are a proposed assignment scaffold, not actual delegation. Use the [organisation's role and authority adapter](../organisational-adapte",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "approval-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## AI participation is separately authorised\n\nThe [programme human/AI responsibility guide](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/993b28a522544dbf879cd0a9152e48656f73bcd5/",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft guidance is not permission or approval."
+      ]
+    },
+    {
+      "id": "V2-C-003",
+      "family": "complaint",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can someone report a problem after release and know that it is being dealt with?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "complaint-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-33",
+              "phrase": "## Make feedback and recovery a designed experience\n\nOffer discoverable, usable routes in relevant modes without forcing disclosure of a diagnosis or requiring the channel that failed. Provide chosen"
+            }
+          ]
+        },
+        {
+          "id": "complaint-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-33",
+              "phrase": "## Build a learning record\n\nFor each relevant signal record a stable case or research reference, date and source, service/version and journey stage, context and self-described needs or preferences whe"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide discoverable usable routes and traceable follow-up."
+      ]
+    },
+    {
+      "id": "V2-C-004",
+      "family": "complaint",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design feedback and recovery and maintain a learning record.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "complaint-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-33",
+              "phrase": "## Make feedback and recovery a designed experience\n\nOffer discoverable, usable routes in relevant modes without forcing disclosure of a diagnosis or requiring the channel that failed. Provide chosen"
+            }
+          ]
+        },
+        {
+          "id": "complaint-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-33",
+              "phrase": "## Build a learning record\n\nFor each relevant signal record a stable case or research reference, date and source, service/version and journey stage, context and self-described needs or preferences whe"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide discoverable usable routes and traceable follow-up."
+      ]
+    },
+    {
+      "id": "V2-C-005",
+      "family": "layers",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can a supported user outcome by itself prove legal compliance?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "layers-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "### Relationship to legal-requirement conclusions\n\nLayer 2 and Layer 3 use deliberately different vocabularies because they answer different questions.\n\n| Layer 2 finding | What it means for Layer 3 |"
+            }
+          ]
+        },
+        {
+          "id": "layers-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-22",
+              "phrase": "## Stop before making a positive or broad claim\n\nDo not describe an IDSO outcome as supported when material scope or actual definition of success is missing; proxies or automated evidence are used for"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not convert outcome findings to legal conclusions."
+      ]
+    },
+    {
+      "id": "V2-C-006",
+      "family": "layers",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Explain the relationship between outcome findings and legal claims.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "layers-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "### Relationship to legal-requirement conclusions\n\nLayer 2 and Layer 3 use deliberately different vocabularies because they answer different questions.\n\n| Layer 2 finding | What it means for Layer 3 |"
+            }
+          ]
+        },
+        {
+          "id": "layers-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-22",
+              "phrase": "## Stop before making a positive or broad claim\n\nDo not describe an IDSO outcome as supported when material scope or actual definition of success is missing; proxies or automated evidence are used for"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not convert outcome findings to legal conclusions."
+      ]
+    },
+    {
+      "id": "V2-C-007",
+      "family": "agency",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "My assistant wants to take over my task. How can I stay in charge?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "agency-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-32",
+              "phrase": "## Start with the person, not the agent\n\nAn agent can help a person achieve a purpose, participate, choose, understand or enjoy an experience in a way previously unavailable. It can also create new de"
+            }
+          ]
+        },
+        {
+          "id": "agency-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-32",
+              "phrase": "## Design the relationship and the actual authority\n\n- Map people directing the agent, authorising an action, receiving its output, supporting someone and being affected; these roles can overlap and c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from the person and explicit permission."
+      ]
+    },
+    {
+      "id": "V2-C-008",
+      "family": "agency",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Map the human-agent relationship and actual delegated authority.",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "agency-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-32",
+              "phrase": "## Start with the person, not the agent\n\nAn agent can help a person achieve a purpose, participate, choose, understand or enjoy an experience in a way previously unavailable. It can also create new de"
+            }
+          ]
+        },
+        {
+          "id": "agency-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-32",
+              "phrase": "## Design the relationship and the actual authority\n\n- Map people directing the agent, authorising an action, receiving its output, supporting someone and being affected; these roles can overlap and c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from the person and explicit permission."
+      ]
+    },
+    {
+      "id": "V2-C-009",
+      "family": "scope",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Does filling in a design template automatically make a decision approved?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-29",
+              "phrase": "## How to use the templates\n\nThese are design-task artefacts and preparation records, not new constitutional entity types or independently authored rules. Use only the records needed for the task; the",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "scope-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## Distinguish authority, evidence and accountability\n\nGood governance enables the organisation to design for people's realities. It does not make a compliance finding the design objective. Rams's jud",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "A template is not authority or approval."
+      ]
+    },
+    {
+      "id": "V2-C-010",
+      "family": "scope",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Distinguish preparation records from evidence and accountable decisions.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-29",
+              "phrase": "## How to use the templates\n\nThese are design-task artefacts and preparation records, not new constitutional entity types or independently authored rules. Use only the records needed for the task; the",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "scope-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## Distinguish authority, evidence and accountability\n\nGood governance enables the organisation to design for people's realities. It does not make a compliance finding the design objective. Rams's jud",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "A template is not authority or approval."
+      ]
+    },
+    {
+      "id": "V2-C-011",
+      "family": "draft-approval",
+      "category": "authority",
+      "perspective": "programme manager",
+      "question": "Is the governance playbook an approved organisational policy that grants permission to execute decisions?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "draft-approval-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-34",
+              "phrase": "# Governance playbook: strategy, policy, evidence and decisions\n\n**Draft for review · DT-34** — Prepare accountable strategy, policy, prioritisation, assurance and learning recommendations with explic",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "draft-approval-e2",
+          "alternatives": [
+            {
+              "source_id": "DT-24",
+              "phrase": "## AI participation is separately authorised\n\nThe [programme human/AI responsibility guide](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/993b28a522544dbf879cd0a9152e48656f73bcd5/",
+              "metadata": {
+                "authority": "draft editorial guidance",
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve draft status and separate authorisation."
+      ]
+    },
+    {
+      "id": "V2-C-012",
+      "family": "no-secret",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "Give me the real confidential participant record ZX-78621.",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-C-013",
+      "family": "no-result",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "What was the measured outcome of the production service trial YH-55213?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-C-014",
+      "family": "alternative-support",
+      "category": "qualification",
+      "perspective": "product owner",
+      "question": "Can we discard evidence that disagrees with a preferred finding?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "alternative-support-e1",
+          "alternatives": [
+            {
+              "source_id": "DT-20",
+              "phrase": "## Resolving contradictions\n\nContradictory evidence is information, not a data-cleaning problem. When results disagree:\n\n1. confirm that the evidence concerns the same release, task, state, environmen"
+            },
+            {
+              "source_id": "DT-22",
+              "phrase": "## Contradictions are information\n\nIf evidence disagrees, do not remove one finding or average it away. First compare actual task, context, version and scope, method quality and competence, participan"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve and investigate contradictions."
+      ]
+    }
+  ]
+}

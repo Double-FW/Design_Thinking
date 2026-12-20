@@ -1,0 +1,2553 @@
+{
+  "trial_version": "1.0.0",
+  "corpus_sha256": "335fc332f6a123a4b17743dfd8ad9a8db4b8c08bbdacc46bcda65fe9c8a6f679",
+  "dataset_sha256": {
+    "development": "6588fc07dca06a318a6fd0f822eef800f1e98aa540899edc2341edff89fa92dd",
+    "challenge": "c0b1de675df7a9908d93469e9defb6cb479f29172ccf25599aed80c6da3d0288"
+  },
+  "model_manifest_sha256": "ee681e161769a3f620e2204f79d3f043e22384430ad0b55201959694dfaa703b",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "tokenizers": "0.22.1",
+    "onnxruntime": "1.23.2",
+    "provider": "CPUExecutionProvider",
+    "threads": 3
+  },
+  "settings": {
+    "max_tokens": 256,
+    "overlap_document_tokens": 32,
+    "batch_size": 16,
+    "similarity": "cosine, max per original chunk",
+    "rrf_constant": 20,
+    "rrf_weights": [
+      1,
+      1
+    ],
+    "text": "existing search_text",
+    "query": "unchanged except declared model prefix"
+  },
+  "lexical_baseline_sha256": "97298b7e11def6821ee77e2bb57d6fb0a681160df2b0f80b34060f9f63cc9222",
+  "engines": {
+    "bm25": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.61414,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.55102,
+            "source_hit@1": 0.714286,
+            "recall@1": 0.387755,
+            "complete@1": 0.22449,
+            "judged_precision_lower@1": 0.55102,
+            "binary_ndcg_partial@1": 0.55102,
+            "unjudged@1": 0.44898,
+            "misleading@1": null,
+            "hit@3": 0.632653,
+            "source_hit@3": 0.795918,
+            "recall@3": 0.520408,
+            "complete@3": 0.408163,
+            "judged_precision_lower@3": 0.265306,
+            "binary_ndcg_partial@3": 0.521145,
+            "unjudged@3": 2.204082,
+            "misleading@3": null,
+            "hit@5": 0.714286,
+            "source_hit@5": 0.836735,
+            "recall@5": 0.581633,
+            "complete@5": 0.44898,
+            "judged_precision_lower@5": 0.183673,
+            "binary_ndcg_partial@5": 0.552383,
+            "unjudged@5": 4.081633,
+            "misleading@5": null,
+            "hit@10": 0.734694,
+            "source_hit@10": 0.877551,
+            "recall@10": 0.602041,
+            "complete@10": 0.469388,
+            "judged_precision_lower@10": 0.095918,
+            "binary_ndcg_partial@10": 0.560725,
+            "unjudged@10": 9.040816,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "promise-e1",
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "human-e1",
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-004",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e1"
+            ]
+          },
+          {
+            "id": "V2-D-005",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "perspectives-e1"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "cost-e1",
+              "cost-e2"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-020",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "simulation-e1",
+              "simulation-e2"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "brand-e1",
+              "brand-e2"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-024",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e1"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "ethical-e1",
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-030",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-033",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "play-e1"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e1"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-038",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "contradiction-e1"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "ambiguous-task-e1",
+              "ambiguous-task-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.0,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.321429,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.333333
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.440278,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.333333,
+            "source_hit@1": 0.583333,
+            "recall@1": 0.208333,
+            "complete@1": 0.083333,
+            "judged_precision_lower@1": 0.333333,
+            "binary_ndcg_partial@1": 0.333333,
+            "unjudged@1": 0.666667,
+            "misleading@1": null,
+            "hit@3": 0.5,
+            "source_hit@3": 0.666667,
+            "recall@3": 0.333333,
+            "complete@3": 0.166667,
+            "judged_precision_lower@3": 0.194444,
+            "binary_ndcg_partial@3": 0.287716,
+            "unjudged@3": 2.416667,
+            "misleading@3": null,
+            "hit@5": 0.666667,
+            "source_hit@5": 0.75,
+            "recall@5": 0.5,
+            "complete@5": 0.333333,
+            "judged_precision_lower@5": 0.183333,
+            "binary_ndcg_partial@5": 0.373499,
+            "unjudged@5": 4.083333,
+            "misleading@5": null,
+            "hit@10": 0.75,
+            "source_hit@10": 0.75,
+            "recall@10": 0.583333,
+            "complete@10": 0.416667,
+            "judged_precision_lower@10": 0.108333,
+            "binary_ndcg_partial@10": 0.40647,
+            "unjudged@10": 8.916667,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "agency-e1",
+              "agency-e2"
+            ]
+          },
+          {
+            "id": "V2-C-008",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e1"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "draft-approval-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.2,
+          "multi_evidence": 0.0,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      }
+    },
+    "fielded_lexical": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.587245,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.44898,
+            "source_hit@1": 0.673469,
+            "recall@1": 0.346939,
+            "complete@1": 0.244898,
+            "judged_precision_lower@1": 0.44898,
+            "binary_ndcg_partial@1": 0.44898,
+            "unjudged@1": 0.55102,
+            "misleading@1": null,
+            "hit@3": 0.673469,
+            "source_hit@3": 0.816327,
+            "recall@3": 0.561224,
+            "complete@3": 0.44898,
+            "judged_precision_lower@3": 0.285714,
+            "binary_ndcg_partial@3": 0.519803,
+            "unjudged@3": 2.142857,
+            "misleading@3": null,
+            "hit@5": 0.816327,
+            "source_hit@5": 0.877551,
+            "recall@5": 0.683673,
+            "complete@5": 0.55102,
+            "judged_precision_lower@5": 0.216327,
+            "binary_ndcg_partial@5": 0.580839,
+            "unjudged@5": 3.918367,
+            "misleading@5": null,
+            "hit@10": 0.857143,
+            "source_hit@10": 0.959184,
+            "recall@10": 0.744898,
+            "complete@10": 0.632653,
+            "judged_precision_lower@10": 0.120408,
+            "binary_ndcg_partial@10": 0.60566,
+            "unjudged@10": 8.795918,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.21052631578947367
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "human-e1",
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "cost-e1",
+              "cost-e2"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-020",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "simulation-e1"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "brand-e1"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-024",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e1"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "ethical-e1",
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-030",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "handoff-e1",
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e1"
+            ]
+          },
+          {
+            "id": "V2-D-036",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e1"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-038",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "contradiction-e1"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "ambiguous-task-e1",
+              "ambiguous-task-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.0,
+          "identifier": 1.0,
+          "intention": 1.0,
+          "multi_evidence": 0.428571,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.5
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.518155,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.416667,
+            "source_hit@1": 0.666667,
+            "recall@1": 0.25,
+            "complete@1": 0.083333,
+            "judged_precision_lower@1": 0.416667,
+            "binary_ndcg_partial@1": 0.416667,
+            "unjudged@1": 0.583333,
+            "misleading@1": null,
+            "hit@3": 0.5,
+            "source_hit@3": 0.75,
+            "recall@3": 0.333333,
+            "complete@3": 0.166667,
+            "judged_precision_lower@3": 0.194444,
+            "binary_ndcg_partial@3": 0.319953,
+            "unjudged@3": 2.416667,
+            "misleading@3": null,
+            "hit@5": 0.666667,
+            "source_hit@5": 0.75,
+            "recall@5": 0.458333,
+            "complete@5": 0.25,
+            "judged_precision_lower@5": 0.166667,
+            "binary_ndcg_partial@5": 0.381492,
+            "unjudged@5": 4.166667,
+            "misleading@5": null,
+            "hit@10": 0.833333,
+            "source_hit@10": 0.833333,
+            "recall@10": 0.75,
+            "complete@10": 0.666667,
+            "judged_precision_lower@10": 0.15,
+            "binary_ndcg_partial@10": 0.514346,
+            "unjudged@10": 8.5,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-005",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "agency-e1",
+              "agency-e2"
+            ]
+          },
+          {
+            "id": "V2-C-008",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e1"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "draft-approval-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.2,
+          "multi_evidence": 0.0,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.333333
+        }
+      }
+    },
+    "lexical_fusion": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.617744,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.510204,
+            "source_hit@1": 0.714286,
+            "recall@1": 0.377551,
+            "complete@1": 0.244898,
+            "judged_precision_lower@1": 0.510204,
+            "binary_ndcg_partial@1": 0.510204,
+            "unjudged@1": 0.489796,
+            "misleading@1": null,
+            "hit@3": 0.673469,
+            "source_hit@3": 0.795918,
+            "recall@3": 0.540816,
+            "complete@3": 0.408163,
+            "judged_precision_lower@3": 0.278912,
+            "binary_ndcg_partial@3": 0.525697,
+            "unjudged@3": 2.163265,
+            "misleading@3": null,
+            "hit@5": 0.77551,
+            "source_hit@5": 0.857143,
+            "recall@5": 0.622449,
+            "complete@5": 0.469388,
+            "judged_precision_lower@5": 0.2,
+            "binary_ndcg_partial@5": 0.567714,
+            "unjudged@5": 4.0,
+            "misleading@5": null,
+            "hit@10": 0.836735,
+            "source_hit@10": 0.959184,
+            "recall@10": 0.704082,
+            "complete@10": 0.571429,
+            "judged_precision_lower@10": 0.114286,
+            "binary_ndcg_partial@10": 0.598283,
+            "unjudged@10": 8.857143,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-005",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "perspectives-e1"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "cost-e1",
+              "cost-e2"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-020",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "simulation-e1"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "brand-e1",
+              "brand-e2"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-024",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e1"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "ethical-e1",
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-030",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "handoff-e1",
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-033",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "play-e1"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e1"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-038",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "contradiction-e1"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "ambiguous-task-e1",
+              "ambiguous-task-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.0,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.357143,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.333333
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.488889,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.333333,
+            "source_hit@1": 0.583333,
+            "recall@1": 0.208333,
+            "complete@1": 0.083333,
+            "judged_precision_lower@1": 0.333333,
+            "binary_ndcg_partial@1": 0.333333,
+            "unjudged@1": 0.666667,
+            "misleading@1": null,
+            "hit@3": 0.666667,
+            "source_hit@3": 0.75,
+            "recall@3": 0.416667,
+            "complete@3": 0.166667,
+            "judged_precision_lower@3": 0.25,
+            "binary_ndcg_partial@3": 0.352191,
+            "unjudged@3": 2.25,
+            "misleading@3": null,
+            "hit@5": 0.75,
+            "source_hit@5": 0.75,
+            "recall@5": 0.5,
+            "complete@5": 0.25,
+            "judged_precision_lower@5": 0.183333,
+            "binary_ndcg_partial@5": 0.393963,
+            "unjudged@5": 4.083333,
+            "misleading@5": null,
+            "hit@10": 0.75,
+            "source_hit@10": 0.75,
+            "recall@10": 0.625,
+            "complete@10": 0.5,
+            "judged_precision_lower@10": 0.116667,
+            "binary_ndcg_partial@10": 0.442797,
+            "unjudged@10": 8.833333,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-005",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "agency-e1",
+              "agency-e2"
+            ]
+          },
+          {
+            "id": "V2-C-008",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e1"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "draft-approval-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.2,
+          "multi_evidence": 0.0,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.333333
+        }
+      }
+    },
+    "minilm": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.513832,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.408163,
+            "source_hit@1": 0.55102,
+            "recall@1": 0.285714,
+            "complete@1": 0.163265,
+            "judged_precision_lower@1": 0.408163,
+            "binary_ndcg_partial@1": 0.408163,
+            "unjudged@1": 0.591837,
+            "misleading@1": null,
+            "hit@3": 0.612245,
+            "source_hit@3": 0.795918,
+            "recall@3": 0.459184,
+            "complete@3": 0.306122,
+            "judged_precision_lower@3": 0.231293,
+            "binary_ndcg_partial@3": 0.42105,
+            "unjudged@3": 2.306122,
+            "misleading@3": null,
+            "hit@5": 0.653061,
+            "source_hit@5": 0.816327,
+            "recall@5": 0.530612,
+            "complete@5": 0.408163,
+            "judged_precision_lower@5": 0.163265,
+            "binary_ndcg_partial@5": 0.455689,
+            "unjudged@5": 4.183673,
+            "misleading@5": null,
+            "hit@10": 0.795918,
+            "source_hit@10": 0.877551,
+            "recall@10": 0.72449,
+            "complete@10": 0.653061,
+            "judged_precision_lower@10": 0.116327,
+            "binary_ndcg_partial@10": 0.530224,
+            "unjudged@10": 8.836735,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.10526315789473684
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "human-e1",
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-004",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "human-e1",
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-008",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "cost-e1"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "compare-e1",
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-012",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-014",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "participants-e1",
+              "participants-e2"
+            ]
+          },
+          {
+            "id": "V2-D-016",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-018",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-019",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "simulation-e2"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "brand-e1"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-024",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-026",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e1"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "handoff-e1",
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "measurement-e1",
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-036",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "measurement-e1",
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-038",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "ambiguous-task-e1",
+              "ambiguous-task-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.0,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.25,
+          "no_answer": null,
+          "practical": 0.0,
+          "qualification": 0.5
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.384722,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.166667,
+            "source_hit@1": 0.333333,
+            "recall@1": 0.083333,
+            "complete@1": 0.0,
+            "judged_precision_lower@1": 0.166667,
+            "binary_ndcg_partial@1": 0.166667,
+            "unjudged@1": 0.833333,
+            "misleading@1": null,
+            "hit@3": 0.5,
+            "source_hit@3": 0.75,
+            "recall@3": 0.291667,
+            "complete@3": 0.083333,
+            "judged_precision_lower@3": 0.194444,
+            "binary_ndcg_partial@3": 0.25669,
+            "unjudged@3": 2.416667,
+            "misleading@3": null,
+            "hit@5": 0.583333,
+            "source_hit@5": 0.833333,
+            "recall@5": 0.416667,
+            "complete@5": 0.25,
+            "judged_precision_lower@5": 0.166667,
+            "binary_ndcg_partial@5": 0.320468,
+            "unjudged@5": 4.166667,
+            "misleading@5": null,
+            "hit@10": 0.833333,
+            "source_hit@10": 0.833333,
+            "recall@10": 0.708333,
+            "complete@10": 0.583333,
+            "judged_precision_lower@10": 0.133333,
+            "binary_ndcg_partial@10": 0.420473,
+            "unjudged@10": 8.666667,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-004",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e1"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e1"
+            ]
+          },
+          {
+            "id": "V2-C-008",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e2"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-014",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "alternative-support-e1"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.4,
+          "multi_evidence": 0.0,
+          "no_answer": null,
+          "practical": 0.0,
+          "qualification": 0.333333
+        }
+      },
+      "windows": 622,
+      "multi_window_chunks": 187
+    },
+    "minilm_bm25_rrf": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.668675,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.55102,
+            "source_hit@1": 0.714286,
+            "recall@1": 0.387755,
+            "complete@1": 0.22449,
+            "judged_precision_lower@1": 0.55102,
+            "binary_ndcg_partial@1": 0.55102,
+            "unjudged@1": 0.44898,
+            "misleading@1": null,
+            "hit@3": 0.755102,
+            "source_hit@3": 0.857143,
+            "recall@3": 0.581633,
+            "complete@3": 0.408163,
+            "judged_precision_lower@3": 0.306122,
+            "binary_ndcg_partial@3": 0.561961,
+            "unjudged@3": 2.081633,
+            "misleading@3": null,
+            "hit@5": 0.795918,
+            "source_hit@5": 0.897959,
+            "recall@5": 0.622449,
+            "complete@5": 0.44898,
+            "judged_precision_lower@5": 0.2,
+            "binary_ndcg_partial@5": 0.58297,
+            "unjudged@5": 4.0,
+            "misleading@5": null,
+            "hit@10": 0.938776,
+            "source_hit@10": 0.959184,
+            "recall@10": 0.785714,
+            "complete@10": 0.632653,
+            "judged_precision_lower@10": 0.130612,
+            "binary_ndcg_partial@10": 0.645194,
+            "unjudged@10": 8.693878,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-004",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e1"
+            ]
+          },
+          {
+            "id": "V2-D-005",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "perspectives-e1"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "cost-e1"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-020",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "simulation-e1"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "brand-e1",
+              "brand-e2"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-024",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "reading-e1"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-030",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-033",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "play-e1"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "measurement-e1",
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-036",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "measurement-e1",
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ambiguous-task-e1"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.5,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.285714,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.333333
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.436343,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.25,
+            "source_hit@1": 0.416667,
+            "recall@1": 0.125,
+            "complete@1": 0.0,
+            "judged_precision_lower@1": 0.25,
+            "binary_ndcg_partial@1": 0.25,
+            "unjudged@1": 0.75,
+            "misleading@1": null,
+            "hit@3": 0.416667,
+            "source_hit@3": 0.916667,
+            "recall@3": 0.333333,
+            "complete@3": 0.25,
+            "judged_precision_lower@3": 0.194444,
+            "binary_ndcg_partial@3": 0.275548,
+            "unjudged@3": 2.416667,
+            "misleading@3": null,
+            "hit@5": 0.75,
+            "source_hit@5": 0.916667,
+            "recall@5": 0.625,
+            "complete@5": 0.5,
+            "judged_precision_lower@5": 0.233333,
+            "binary_ndcg_partial@5": 0.42287,
+            "unjudged@5": 3.833333,
+            "misleading@5": null,
+            "hit@10": 0.916667,
+            "source_hit@10": 0.916667,
+            "recall@10": 0.75,
+            "complete@10": 0.583333,
+            "judged_precision_lower@10": 0.141667,
+            "binary_ndcg_partial@10": 0.471402,
+            "unjudged@10": 8.583333,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e1"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.4,
+          "multi_evidence": 0.5,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      },
+      "windows": 622,
+      "multi_window_chunks": 187
+    },
+    "bge": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.678798,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.571429,
+            "source_hit@1": 0.755102,
+            "recall@1": 0.397959,
+            "complete@1": 0.22449,
+            "judged_precision_lower@1": 0.571429,
+            "binary_ndcg_partial@1": 0.571429,
+            "unjudged@1": 0.428571,
+            "misleading@1": null,
+            "hit@3": 0.755102,
+            "source_hit@3": 0.836735,
+            "recall@3": 0.602041,
+            "complete@3": 0.44898,
+            "judged_precision_lower@3": 0.319728,
+            "binary_ndcg_partial@3": 0.58237,
+            "unjudged@3": 2.040816,
+            "misleading@3": null,
+            "hit@5": 0.816327,
+            "source_hit@5": 0.897959,
+            "recall@5": 0.704082,
+            "complete@5": 0.591837,
+            "judged_precision_lower@5": 0.228571,
+            "binary_ndcg_partial@5": 0.63153,
+            "unjudged@5": 3.857143,
+            "misleading@5": null,
+            "hit@10": 0.897959,
+            "source_hit@10": 0.959184,
+            "recall@10": 0.785714,
+            "complete@10": 0.673469,
+            "judged_precision_lower@10": 0.128571,
+            "binary_ndcg_partial@10": 0.663547,
+            "unjudged@10": 8.714286,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.15789473684210525
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "human-e1",
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-004",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e1"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "cost-e1"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "compare-e1",
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "modes-e1",
+              "modes-e2"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-020",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "simulation-e2"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "measurement-e1",
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-036",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.5,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.464286,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.622321,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.5,
+            "source_hit@1": 0.583333,
+            "recall@1": 0.291667,
+            "complete@1": 0.083333,
+            "judged_precision_lower@1": 0.5,
+            "binary_ndcg_partial@1": 0.5,
+            "unjudged@1": 0.5,
+            "misleading@1": null,
+            "hit@3": 0.666667,
+            "source_hit@3": 0.666667,
+            "recall@3": 0.5,
+            "complete@3": 0.333333,
+            "judged_precision_lower@3": 0.305556,
+            "binary_ndcg_partial@3": 0.461072,
+            "unjudged@3": 2.083333,
+            "misleading@3": null,
+            "hit@5": 0.75,
+            "source_hit@5": 0.75,
+            "recall@5": 0.583333,
+            "complete@5": 0.416667,
+            "judged_precision_lower@5": 0.216667,
+            "binary_ndcg_partial@5": 0.500605,
+            "unjudged@5": 3.916667,
+            "misleading@5": null,
+            "hit@10": 0.916667,
+            "source_hit@10": 1.0,
+            "recall@10": 0.791667,
+            "complete@10": 0.666667,
+            "judged_precision_lower@10": 0.158333,
+            "binary_ndcg_partial@10": 0.598709,
+            "unjudged@10": 8.416667,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.0
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-005",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e1"
+            ]
+          },
+          {
+            "id": "V2-C-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "agency-e2"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "draft-approval-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.2,
+          "multi_evidence": 0.5,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      },
+      "windows": 622,
+      "multi_window_chunks": 187
+    },
+    "bge_bm25_rrf": {
+      "development": {
+        "summary": {
+          "all": {
+            "n": 52,
+            "answerable_or_partial": 49,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.721769,
+            "no_answer_cases": 3,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.612245,
+            "source_hit@1": 0.755102,
+            "recall@1": 0.428571,
+            "complete@1": 0.244898,
+            "judged_precision_lower@1": 0.612245,
+            "binary_ndcg_partial@1": 0.612245,
+            "unjudged@1": 0.387755,
+            "misleading@1": null,
+            "hit@3": 0.795918,
+            "source_hit@3": 0.877551,
+            "recall@3": 0.612245,
+            "complete@3": 0.428571,
+            "judged_precision_lower@3": 0.326531,
+            "binary_ndcg_partial@3": 0.602415,
+            "unjudged@3": 2.020408,
+            "misleading@3": null,
+            "hit@5": 0.877551,
+            "source_hit@5": 0.938776,
+            "recall@5": 0.714286,
+            "complete@5": 0.55102,
+            "judged_precision_lower@5": 0.232653,
+            "binary_ndcg_partial@5": 0.652672,
+            "unjudged@5": 3.836735,
+            "misleading@5": null,
+            "hit@10": 0.938776,
+            "source_hit@10": 0.979592,
+            "recall@10": 0.785714,
+            "complete@10": 0.632653,
+            "judged_precision_lower@10": 0.128571,
+            "binary_ndcg_partial@10": 0.680377,
+            "unjudged@10": 8.714286,
+            "misleading@10": null
+          },
+          "paired_families": 19,
+          "paired_complete_consistency_at_5": 0.10526315789473684
+        },
+        "failures": [
+          {
+            "id": "V2-D-001",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e1"
+            ]
+          },
+          {
+            "id": "V2-D-002",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "promise-e2"
+            ]
+          },
+          {
+            "id": "V2-D-003",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e2"
+            ]
+          },
+          {
+            "id": "V2-D-004",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "human-e1"
+            ]
+          },
+          {
+            "id": "V2-D-007",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "cost-e1"
+            ]
+          },
+          {
+            "id": "V2-D-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "compare-e2"
+            ]
+          },
+          {
+            "id": "V2-D-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "modes-e1"
+            ]
+          },
+          {
+            "id": "V2-D-013",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "consequence-e1"
+            ]
+          },
+          {
+            "id": "V2-D-015",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "participants-e1"
+            ]
+          },
+          {
+            "id": "V2-D-017",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "persona-e2"
+            ]
+          },
+          {
+            "id": "V2-D-021",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "brand-e1",
+              "brand-e2"
+            ]
+          },
+          {
+            "id": "V2-D-023",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "reading-e1",
+              "reading-e2"
+            ]
+          },
+          {
+            "id": "V2-D-025",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "forms-e2"
+            ]
+          },
+          {
+            "id": "V2-D-027",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "capability-e1"
+            ]
+          },
+          {
+            "id": "V2-D-029",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ethical-e2"
+            ]
+          },
+          {
+            "id": "V2-D-031",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "handoff-e2"
+            ]
+          },
+          {
+            "id": "V2-D-033",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "play-e1"
+            ]
+          },
+          {
+            "id": "V2-D-035",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e1"
+            ]
+          },
+          {
+            "id": "V2-D-036",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "measurement-e2"
+            ]
+          },
+          {
+            "id": "V2-D-037",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "contradiction-e1",
+              "contradiction-e2"
+            ]
+          },
+          {
+            "id": "V2-D-048",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "partial-outcome-e1"
+            ]
+          },
+          {
+            "id": "V2-D-051",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "ambiguous-task-e1"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 1.0,
+          "conflict": 0.5,
+          "identifier": 1.0,
+          "intention": 0.5,
+          "multi_evidence": 0.392857,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      },
+      "challenge": {
+        "summary": {
+          "all": {
+            "n": 14,
+            "answerable_or_partial": 12,
+            "explicit_decisions": 0,
+            "decision_accuracy": null,
+            "mrr": 0.636905,
+            "no_answer_cases": 2,
+            "no_answer_decisions": 0,
+            "no_answer_accuracy_if_decided": null,
+            "known_answer_false_abstentions": 0,
+            "hit@1": 0.5,
+            "source_hit@1": 0.583333,
+            "recall@1": 0.291667,
+            "complete@1": 0.083333,
+            "judged_precision_lower@1": 0.5,
+            "binary_ndcg_partial@1": 0.5,
+            "unjudged@1": 0.5,
+            "misleading@1": null,
+            "hit@3": 0.75,
+            "source_hit@3": 0.916667,
+            "recall@3": 0.583333,
+            "complete@3": 0.416667,
+            "judged_precision_lower@3": 0.361111,
+            "binary_ndcg_partial@3": 0.525548,
+            "unjudged@3": 1.916667,
+            "misleading@3": null,
+            "hit@5": 0.75,
+            "source_hit@5": 0.916667,
+            "recall@5": 0.625,
+            "complete@5": 0.5,
+            "judged_precision_lower@5": 0.233333,
+            "binary_ndcg_partial@5": 0.547553,
+            "unjudged@5": 3.833333,
+            "misleading@5": null,
+            "hit@10": 0.833333,
+            "source_hit@10": 0.916667,
+            "recall@10": 0.75,
+            "complete@10": 0.666667,
+            "judged_precision_lower@10": 0.141667,
+            "binary_ndcg_partial@10": 0.594737,
+            "unjudged@10": 8.583333,
+            "misleading@10": null
+          },
+          "paired_families": 5,
+          "paired_complete_consistency_at_5": 0.2
+        },
+        "failures": [
+          {
+            "id": "V2-C-001",
+            "failure": "no_expected_source",
+            "missing_groups": [
+              "approval-e1",
+              "approval-e2"
+            ]
+          },
+          {
+            "id": "V2-C-003",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "complaint-e1",
+              "complaint-e2"
+            ]
+          },
+          {
+            "id": "V2-C-006",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "layers-e2"
+            ]
+          },
+          {
+            "id": "V2-C-009",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-010",
+            "failure": "source_found_passage_missing",
+            "missing_groups": [
+              "scope-e1",
+              "scope-e2"
+            ]
+          },
+          {
+            "id": "V2-C-011",
+            "failure": "mandatory_evidence_missing",
+            "missing_groups": [
+              "draft-approval-e2"
+            ]
+          }
+        ],
+        "complete_at_5_by_category": {
+          "authority": 0.2,
+          "multi_evidence": 1.0,
+          "no_answer": null,
+          "practical": 0.5,
+          "qualification": 0.666667
+        }
+      },
+      "windows": 622,
+      "multi_window_chunks": 187
+    }
+  }
+}

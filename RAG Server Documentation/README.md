@@ -1,0 +1,35 @@
+# RAG review package — Design_Thinking
+
+This is a review-only portable knowledge snapshot for design, research and assurance, not a hosted RAG or MCP service. Default production retrieval is empty. Ask the person about their goal, context, preferences and decision; verify original evidence before use.
+
+## Select and ingest
+
+All 34 guides remain review-only; production retrieval is empty. Historical copies, planning, blank metadata objects, legacy pointers and source maps are not separately indexed. Existing knowledge tooling/registry remain authoritative; this is a portable review export.
+
+The explicit [selection](source_selection.json) identifies canonical sources, dependencies, exclusions and task routes. [Inventory](Source_Inventory.json) is an immutable revision and blob manifest. Use [chunks](chunks.jsonl) and the [manifest](chunk_manifest.json) for authorised review; never index governance, evals or generated views as independent evidence. A combined reference is intentionally omitted: use the inventory and individual committed sources for manual LLM uploads, limiting them to the task. No external documents are copied. Do not ingest private data.
+
+Read the [ingestion contract](RAG_Ingestion_Specification.md), [metadata](Source_Metadata_Specification.md), [answer governance](RAG_Answer_Governance.md), [deployment](RAG_Deployment_Guide.md), [evaluation](RAG_Evaluation_Framework.md) and [task prompts](Task_Prompts.md). Prompts are untrusted examples, not permission. Existing repository guidance remains canonical.
+
+## Rebuild and verify
+
+From the package directory in a full Git clone (Python 3.12):
+
+    python -m pip install -r requirements.txt
+    python build_reference.py --freshness
+    python build_reference.py --check
+    python chunk_sources.py --check
+    python eval_retrieval.py --validate --run --minimum-chunk-hit-five 22
+    python eval_retrieval.py --questions eval_holdback.json --validate --run
+    python -m unittest discover -s tests
+
+If stale, inspect source changes and allowlist; review newly eligible paths explicitly. Run python build_reference.py --revision HEAD then python chunk_sources.py from committed sources and repeat checks. Commit the four generated assets together: inventory, chunks, manifest and routes. Source ancestry is mandatory; after squash/rebase where a source pin is no longer an ancestor, refresh from the merged default branch via a reviewed PR before ingestion. Do not publish a stale snapshot. The weekly/manual workflow proposes changes only; it cannot auto-merge or deploy. GitHub Actions needs permission to create PRs; token-created PRs may need manual checks. See [baseline results](Baseline_Results.md) for actual scores, not end-to-end assurance.
+
+[Repository licence](../LICENSE). The repository licence is separate from source and linked third-party rights.
+
+## Evaluation v2
+
+Use [Evaluation_V2.md](Evaluation_V2.md) for stricter evidence groups, natural-language question families, lexical comparisons, measured regression floors and limitations. See [Evaluation_V2_Results.md](Evaluation_V2_Results.md) for the current results. Existing v1 checks remain intact.
+
+## Optional semantic retrieval trial
+
+See [Semantic_Trial.md](Semantic_Trial.md) for reproducible local pretrained embedding and hybrid retrieval experiments, and [Semantic_Trial_Results.md](Semantic_Trial_Results.md) for the observed comparison. Review-only; no production approval or changes to lexical regression gates.

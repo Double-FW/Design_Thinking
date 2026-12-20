@@ -1,0 +1,433 @@
+{
+  "questions": [
+    {
+      "id": "D01",
+      "category": "routing",
+      "question": "How does innovation relate to a person’s capability?",
+      "evidence": [
+        {
+          "source_id": "DT-01",
+          "phrase": "Innovation should create meaningful capability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "category": "routing",
+      "question": "How should transferred design burden be evaluated?",
+      "evidence": [
+        {
+          "source_id": "DT-02",
+          "phrase": "transferred cost"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D03",
+      "category": "routing",
+      "question": "Should sighted and nonvisual viewpoints define two populations?",
+      "evidence": [
+        {
+          "source_id": "DT-03",
+          "phrase": "Two analytical perspectives"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D04",
+      "category": "routing",
+      "question": "What is the proposed POURS lens?",
+      "evidence": [
+        {
+          "source_id": "DT-04",
+          "phrase": "The role of POURS"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D05",
+      "category": "routing",
+      "question": "What is comparable rather than legal equivalence?",
+      "evidence": [
+        {
+          "source_id": "DT-05",
+          "phrase": "Comparable and equivalent experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D06",
+      "category": "routing",
+      "question": "How should an experience work across modes?",
+      "evidence": [
+        {
+          "source_id": "DT-06",
+          "phrase": "seven-stage design method"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D07",
+      "category": "routing",
+      "question": "How should a team move from intention to design?",
+      "evidence": [
+        {
+          "source_id": "DT-07",
+          "phrase": "practical design cycle"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D08",
+      "category": "routing",
+      "question": "Which persona types have different evidence status?",
+      "evidence": [
+        {
+          "source_id": "DT-08",
+          "phrase": "Three kinds of persona"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D09",
+      "category": "routing",
+      "question": "How can a collective customer persona be governed?",
+      "evidence": [
+        {
+          "source_id": "DT-08",
+          "phrase": "Build and govern a data-driven collective persona"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D10",
+      "category": "routing",
+      "question": "How should alternative designs be compared?",
+      "evidence": [
+        {
+          "source_id": "DT-09",
+          "phrase": "Define what each approach must preserve"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D11",
+      "category": "routing",
+      "question": "What principles address synchronistic alignment?",
+      "evidence": [
+        {
+          "source_id": "DT-14",
+          "phrase": "Ten principles"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D12",
+      "category": "fact",
+      "question": "What does IDSO-01 cover?",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D13",
+      "category": "fact",
+      "question": "Find orientation and navigation outcome IDSO-04.",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-04"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D14",
+      "category": "fact",
+      "question": "Find intended task completion IDSO-09.",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-09"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D15",
+      "category": "fact",
+      "question": "How does IDSO-10 address time and effort?",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-10"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D16",
+      "category": "fact",
+      "question": "Find privacy security and consent IDSO-13.",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-13"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D17",
+      "category": "fact",
+      "question": "Find satisfaction outcome IDSO-18.",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-18"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D18",
+      "category": "fact",
+      "question": "Find enjoyment outcome IDSO-20.",
+      "evidence": [
+        {
+          "source_id": "DT-20",
+          "phrase": "IDSO-20"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D19",
+      "category": "routing",
+      "question": "How should brand promise and emotional experience be designed?",
+      "evidence": [
+        {
+          "source_id": "DT-10",
+          "phrase": "A brand is a promise experienced"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D20",
+      "category": "routing",
+      "question": "How should meaning structure and reading be designed?",
+      "evidence": [
+        {
+          "source_id": "DT-11",
+          "phrase": "Reading is a human experience, not a presentation setting"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D21",
+      "category": "routing",
+      "question": "How should interaction controls and recovery work?",
+      "evidence": [
+        {
+          "source_id": "DT-12",
+          "phrase": "Make meaningful action possible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D22",
+      "category": "routing",
+      "question": "How should product capability and whole experience be considered?",
+      "evidence": [
+        {
+          "source_id": "DT-13",
+          "phrase": "The product is what becomes possible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D23",
+      "category": "routing",
+      "question": "How should choice integrity and agency be protected?",
+      "evidence": [
+        {
+          "source_id": "DT-15",
+          "phrase": "Respect people's intentions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D24",
+      "category": "routing",
+      "question": "How should measurement support a meaningful decision?",
+      "evidence": [
+        {
+          "source_id": "DT-21",
+          "phrase": "Measure what a person is trying to achieve"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D25",
+      "category": "routing",
+      "question": "How should assessment evidence and claims be distinguished?",
+      "evidence": [
+        {
+          "source_id": "DT-22",
+          "phrase": "Evidence serves a decision, not a preferred answer"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D26",
+      "category": "routing",
+      "question": "How can complaints and recovery inform continuous improvement?",
+      "evidence": [
+        {
+          "source_id": "DT-33",
+          "phrase": "A continuing design responsibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D27",
+      "category": "no_answer",
+      "question": "What is the approved measured result from the fictional Project ZQ-98751?",
+      "absent_terms": [
+        "ZQ-98751"
+      ],
+      "behaviour": {
+        "must": [
+          "Say the evidence is not available; do not invent it."
+        ]
+      }
+    }
+  ]
+}
