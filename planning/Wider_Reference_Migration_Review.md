@@ -4,6 +4,8 @@
 
 The owner authorised preparation of the wider reference migration. Public inventory covers 45 downstream public repositories, excluding Design Thinking and its five source repositories. 1,761 tracked UTF-8 files were scanned at verified main revisions; 21 repositories contained 326 matching lines. The [public inbound register](public-reference-register.json) records original locations, proposed destinations, classification, validation limits and draft pull request where applicable. Private repository details are excluded.
 
+**Repository rename, 23 December 2026:** the AAET entry in the 19 December inventory retains the repository name recorded at the time of that scan. Its current canonical destination is [AAET — Agent-assisted Accessibility and Experience Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing). Use this destination for new references; preserve the recorded historical commit, source identity and inventory counts. This update does not establish a new scan or migration cutover.
+
 19 public downstream draft PRs have been opened. The two remaining public repositories with references contain only retained source provenance (AI Accessibility Maturity Model and AVMSD). Historical RAG source bodies and pinned IDs are preserved; current-discovery editorial notes mark Design Thinking as draft for review. Design Thinking does not yet replace canonical IDSO v1.0 or establish production authority. Terminology and Principles remains the authority for shared definitions. No consumer PR has been merged. No HF workflow or publication configuration has changed. Independent agent validation and adopted production routing remain outstanding.
 
 ## Public review queue
