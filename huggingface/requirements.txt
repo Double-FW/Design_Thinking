@@ -1,0 +1,2 @@
+-r ../tooling/requirements.txt
+huggingface_hub>=0.30,<2.0
